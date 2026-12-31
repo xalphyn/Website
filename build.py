@@ -28,10 +28,10 @@ OUT.mkdir()
 shutil.copytree(ROOT / 'src' / 'assets', OUT / 'assets')
 shutil.copy2(OUT/'assets/favicon.ico', OUT/'favicon.ico')
 
-nav_items = [('', 'Home'), ('profile', 'Profile'), ('persona', 'Persona'), ('about', 'About'), ('articles', 'Articles'), ('communities', 'Communities'), ('qa', 'FAQ')]
+nav_items = [('', 'Home'), ('profile', 'Profile'), ('persona', 'Persona'), ('about', 'About'), ('articles', 'Articles'), ('writing', 'Writing'), ('communities', 'Communities'), ('qa', 'FAQ')]
 assets=OUT/'assets'
 (assets/'search.json').write_text(ui.search_data(pages))
-version=hashlib.sha256(b''.join((assets/k).read_bytes() for k in ['site.css','site.js','search.json','xalphyn-pfp.webp'])).hexdigest()[:12]
+version=hashlib.sha256(b''.join((assets/k).read_bytes() for k in ['site.css','site.js','terminal.js','intro.js','search.json','xalphyn-pfp.webp'])).hexdigest()[:12]
 for file in ROOT.glob('google*.html'):
     shutil.copy2(file,OUT/file.name)
 
@@ -41,7 +41,7 @@ def social_json():
 def nav(slug):
     elements = []
     for href, label in nav_items:
-        active = slug == href or (href == 'articles' and slug.startswith('articles/'))
+        active = slug == href or (href == 'articles' and (slug.startswith('articles/') or slug=='xverse'))
         classes = 'nav-link' + (' is-active' if active else '')
         aria = ' aria-current="page"' if active else ''
         elements.append(f'<a class="{classes}" href="/{href + "/" if href else ""}"{aria}>{label}</a>')
@@ -69,7 +69,7 @@ def layout(page, main):
     site_id = url_of('') + '#website'
     person_id = url_of('profile') + '#artist'
     person_data = {'@context':'https://schema.org','@type':'Person','@id':person_id,
-        'name':'XALPHYN','alternateName':'@XALPHYN','description':'Fictional digital persona, emerging synthwave artist and founder of SynthBeatsWaves and Programming Hub.',
+        'name':'XALPHYN','alternateName':['@XALPHYN','XALPHYN XINO'],'description':'Fictional digital persona, emerging synthwave artist and founder of SynthBeatsWaves and Programming Hub.',
         'url':url_of('profile'),'image':SITE_URL+'/assets/xalphyn-pfp.webp',
         'knowsAbout':['synthwave','SynthBeatsWaves','Programming Hub'],
         **({'sameAs':social_json()} if social_json() else {})} if SITE_URL and slug in ('','profile') else None
@@ -84,6 +84,11 @@ def layout(page, main):
         'author':{'@type':'Person','@id':person_id,'name':SITE_NAME,'url':url_of('profile')}} if SITE_URL and (slug.startswith('articles/') or slug in ('about', 'persona')) else None
     if article_data and slug=='persona':
         article_data['about']={'@type':'Person','@id':url_of('persona')+'#character','name':'XALPHYN','description':'Fictional digital character. A fifteen-year-old boy fascinated by technology.','image':SITE_URL+'/assets/xalphyn-pfp.webp'}
+    writings=None
+    if SITE_URL and slug=='writing':
+        writings={'@context':'https://schema.org','@type':'ItemList','name':'XALPHYN on Medium',
+               'itemListElement':[{'@type':'ListItem','position':n,'name':e['title']+' · '+e['display'],'url':e['url']}
+                   for n,e in enumerate(config['medium_articles'],1)]}
     faq_data = None
     if SITE_URL and slug == 'qa':
         faq_pairs=[(i['q'],ui.plain(i['a'])) for i in ui.faq]
@@ -96,7 +101,10 @@ def layout(page, main):
             crumbs.append({'@type':'ListItem','position':2,'name':'Articles','item':url_of('articles')})
         crumbs.append({'@type':'ListItem','position':len(crumbs)+1,'name':page['title'].split(' | ')[0],'item':url_of(slug)})
         breadcrumb_data={'@context':'https://schema.org','@type':'BreadcrumbList','itemListElement':crumbs}
-    ld = '\n'.join('<script type="application/ld+json">'+json.dumps(d,ensure_ascii=False).replace('<','\\u003c')+'</script>' for d in (site_data,person_data,profile_data,article_data,faq_data,breadcrumb_data) if d)
+    if slug=='persona':
+        article_data['about']['subjectOf']={'@type':'CreativeWork','name':'XALPHYN on Character.AI','url':ui.chat['details']}
+    ld = '\n'.join('<script type="application/ld+json">'+json.dumps(d,ensure_ascii=False).replace('<','\\u003c')+'</script>' for d in (site_data,person_data,profile_data,article_data,writings,faq_data,breadcrumb_data) if d)
+    extra_script=f'<script defer src="/assets/terminal.js?v={version}"></script>' if slug=='xverse' else ''
     preload = '<link rel="preload" href="/assets/xalphyn-pfp.webp" as="image" fetchpriority="high">' if slug in ('','profile','persona') else ''
     return f'''<!doctype html>
 <html lang="en">
@@ -127,9 +135,10 @@ def layout(page, main):
 {preload}
 <link rel="stylesheet" href="/assets/site.css?v={version}">
 {ld}
-<script defer src="/assets/site.js?v={version}"></script>
+<script defer src="/assets/site.js?v={version}"></script>{extra_script}
 </head>
 <body data-section="{slug.split('/')[0] or 'home'}">
+{ui.preloader() if not slug else ''}
 <a class="skip-link" href="#main">Skip to content</a>
 <div class="scroll-progress" aria-hidden="true"></div>
 {ui.mast(nav(slug))}

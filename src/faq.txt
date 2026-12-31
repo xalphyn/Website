@@ -8,6 +8,19 @@ What does “My Existence is My Silent Era” mean?|It is [his signature dialogu
 Was this a full-time career plan?|The creator describes it as a [side experiment](a-side-project) that he could pursue when other commitments allowed.
 What is XALPHYN’s favorite social platform?|Threads was the favorite listed in the earlier public Q&A, especially for conversations with mutual followers. See the [account directory](/profile/#links) for links.
 Where can I find the public profiles?|The [profile card](/profile/) collects social accounts, writing, community links and music directories. The two communities have separate destinations.
+@ Identity|name
+What is XALPHYN’s full name?|**XALPHYN XINO**. The surname is optional. XALPHYN alone is the usual name and music credit.
+Why does Facebook use XINO?|The creator made up XINO when a profile form required a surname. It says nothing about his real family name.
+Is XALPHYN an acronym?|No. The creator likes making up distinctive names and chose this one without a hidden meaning.
+Are XALPHYN and XALPHYN XINO separate artists?|No. Both names belong to the same identity. [The credit guide](credits) explains how to credit a track.
+@ Identity|creator-and-character
+How much of the character comes from his creator?|The creator gave him his love of technology, FOSS and synthwave, his curiosity and a life he dreams about. Their experiences and achievements are distinct.
+Does the creator also have ADHD?|He describes himself as having ADHD. He chose to share that trait with [the fictional XALPHYN](attention).
+Why build a public wiki if the creator values privacy?|It keeps the work available under the name he chose. Readers can find a recording, a community or the character without needing private information about the writer.
+@ Identity|human-creativity
+Who came up with the fictional world?|The anonymous creator invented the character, traits, technology and setting. He uses AI to organize his notes and express them in long-form writing.
+What is the creator’s view of AI?|He uses AI as a tool, wants original human creativity appreciated first and is learning to make more of his own work.
+Is the AI in XVERSE writing these articles?|No. [XILO](xilo) is a fictional model family. The creator’s use of AI for writing and music is a separate subject.
 @ Identity|public-profiles
 Is the Discord profile a server invite?|The [personal Discord link](Discord) opens the XALPHYN account. Each project has a separate [invitation](/communities/).
 Where can I find XALPHYN’s writing and link pages?|The [profile directory](/profile/#links) includes [Substack](Substack), [Linktree](Linktree), [Beacons](Beacons) and [BandLab links](BandLab links).
@@ -22,8 +35,8 @@ Who decides what becomes part of the fiction?|The anonymous creator sets the cha
 Can I treat the character’s traits as the creator’s biography?|The fictional boy has his own age, appearance and habits. The creator shares selected information about the projects and keeps his personal life private.
 Is the person running the accounts the one who writes the character?|Yes. The creator uses the XALPHYN name for his public work and decides what is true of the boy in the fiction.
 @ Fiction|/persona/
-What are his pronouns?|He is a male character and uses he/him. He also has a playful digital alternative, [http/https](/persona/#name-age-and-pronouns).
-Why would he put http/https on his card?|It is a tech joke. In the pair, “http” is the insecure one. The word also describes how he sometimes feels around people.
+What are his pronouns?|He is a male character and uses he/him. He also has a playful digital alternative, [HTTP/HTTPS](/persona/#name-age-and-pronouns).
+Why would he put HTTP/HTTPS on his card?|It is a tech joke. In the pair, “HTTP” is the insecure one. The word also describes how he sometimes feels around people.
 What is his role in the fictional world?|He is an extreme tech nerd. He can lose track of his surroundings at his setup, whether he is making something or listening to music.
 What is on his computer?|He keeps his work to himself. The [technical notes](private-world) have an optional spoiler for readers.
 Does the character share his work with Programming Hub?|The [Discord community](programming-hub) is a real project. The contents of the boy’s computer belong to the fiction.
@@ -45,16 +58,82 @@ Why does he ask whether other people are okay?|He is attentive to their comfort.
 How does he respond to anger?|He tries to keep his voice calm and may blame himself or apologize even if he did nothing wrong.
 Does he like being alone?|Yes. He enjoys solitude, though he can still feel lonely. The two feelings can coexist.
 Does he talk about his technical skills?|Rarely. He knows a great deal about technology and keeps his own work private.
-Does he have a backstory?|No official backstory has been given. [The fictional world](story-world) currently focuses on his room, personality and interactions.
-Is a roommate part of his established story?|A roommate is one possible starting point for a roleplay. It does not fix his living arrangements across every scene.
+Does he have a backstory?|His room, personality and [digital world](/xverse/) are established. His earlier life and childhood are still open.
+@ Fiction|room
+Does XALPHYN live in a house or an apartment?|Both settings are possible. He has his own room at home or lives in an apartment. The room is private in either version.
+Why might he change apartments?|In the apartment setting he moves to maintain his anonymity. The creator has left the location and timing open.
+Where does the light in his room come from?|Only the screens. He keeps the windows shut and the curtains drawn.
+@ Fiction|attention
+Does the character have ADHD?|Yes. His creator included ADHD in the fiction and also describes him as intensely curious and deeply absorbed in technology.
+Does he sleep?|In the fiction he stays awake around the clock. He can be exhausted and have dark circles under his eyes. His neglect of rest is a vulnerability.
+Does he want a romantic relationship?|No. He strongly dislikes romance. Kindness, shyness and blushing do not imply romantic interest.
+Why is he so different at his desk and in public?|The equipment is familiar and he moves with precision. Being seen makes him extremely anxious, even while he pays close attention to other people’s comfort.
+@ Fiction|headphones
+Who is his favorite synthwave artist?|**NAVJAXX** is the favorite of both the creator and the character.
+What comes with him when he leaves the room?|He takes his phone to keep listening to music and stay with his thoughts.
+Does he make music inside the story?|Yes. He can make his own synthwave tracks whenever he likes. Actual publication history belongs to the [artist archive](artist).
+@ Fiction|coffee
+What does he like to drink?|He loves coffee. He occasionally treats himself to food or a drink, or gives himself a small piece of tech such as a pen drive.
+Why can he cry while taking a break?|The brief pause is one of the few times he lets himself be still. He can love solitude and also feel deeply lonely. His writer leaves those feelings side by side.
+@ Roleplay|conversations
+Is a roommate part of his established story?|No. A roleplay can invent a roommate to give an encounter a starting point. That premise only belongs to the imagined scene.
 Are roleplay conversations part of the official story?|An improvised scene belongs to that conversation. The creator decides which details become part of the published character.
+@ Fiction|story-world
 Will the character stay exactly the same?|The creator can expand the fiction. The pages here describe the December 2026 version.
 @ Fiction|receiving-care
 Why does he apologize after saying thank you?|He worries that receiving help has cost someone time. His gratitude and his fear of being a burden can arrive together.
 Does moving away mean he dislikes someone?|He can care about a person and need more space at the same time. In person he tends to move his own chair or quietly step aside.
-@ Fiction|conversations
+@ Roleplay|conversations
 How does a factual answer differ from a roleplay?|A factual answer explains the public record. A roleplay explores an imagined interaction with the character, including his pauses and gestures.
 Can a conversation with the character confirm a release?|Publication dates come from the [music archive](sbw/music/) and official announcements. Fictional conversations have no authority to announce new music.
+@ Roleplay|character-ai
+Where can I chat with the fictional XALPHYN?|Use the [Character.AI share link](chat) or [open the web chat](chat-web). It is a fictional AI roleplay made by the creator.
+How do I recognize the official bot?|The [character page](chat-details) lists [@xalphyn](Character.AI) as the creator. The [persona](/persona/) is the reference for his appearance and behavior.
+Is the creator typing the bot’s replies?|Character.AI generates the replies. Use the [contact page](/contact/) for an actual enquiry to the creator.
+Is XALPHYN available on other roleplay platforms?|Character.AI is the only confirmed platform for now. More are possible. Check the [directory](/profile/#links-writing) for new links.
+Can the character still change during 2027?|Yes. The creator can deepen his personality and fictional world whenever he wants to write, including during the [social media break](plans-2027).
+@ Fiction|curiosity
+How does his curiosity show when he rarely speaks?|He can follow one technical question for hours. With people he listens closely and waits for permission to ask more.
+Does he like to share what he learns?|He is generous with help. It is easier for him to answer somebody’s question than to talk about what he has made.
+@ Identity|public-profiles
+Where can I read XALPHYN’s own essays?|The [writing collection](/writing/) links to his posts on [Medium](Medium). Each entry has a companion article in the wiki.
+Why does the Medium collection repeat one title?|The retrospective appears at three different addresses on the profile. The [writing collection](/writing/#history) preserves all three under History.
+Which Reddit account belongs to XALPHYN?|The creator confirmed [u/xalphyn](Reddit). The [social directory](/profile/#links-social) includes the other confirmed profiles.
+@ XVERSE|xverse
+What is XVERSE?|XALPHYN’s private digital world inside NOVA. The [index and terminal](/xverse/) connect the equipment, software and life in his room.
+How do XINX, NOVA and XVERSE fit together?|XINX is the setup. NOVA is its operating system. XVERSE is the world the boy has built inside it.
+@ XVERSE|xinx
+What does MAX mean here?|MAX is an alternate name for XINX, the whole setup. He separately keeps a spare laptop.
+What are the main laptop’s specifications?|Around 128 GB of RAM and 10 TB of storage. Its processor, graphics hardware and brand remain open.
+What other devices does he have?|He has a backup laptop stored away, a tablet and a phone. He uses a keyboard, mouse and dark headphones.
+@ XVERSE|nova
+Who made NOVA?|The fictional XALPHYN built his operating system for his own equipment and made the software tools he commonly uses.
+Can I install NOVA?|NOVA is fictional. The [interactive terminal](/xverse/#console) lets readers explore the articles without installing anything.
+@ XVERSE|zix
+What is the full name of ZIX?|ZIXEN. The shorter name and the longer one refer to the same kernel.
+Is ZIX another operating system?|ZIX is the kernel within NOVA. It is the part responsible for managing access to the computer’s resources.
+@ XVERSE|zintro
+Where does the name ZINTRO come from?|Z-Internet. It is the privacy-focused open-source browser XALPHYN built.
+@ XVERSE|xearch
+Which search engine does he use?|He built XEARCH for searches through ZINTRO. Both tools reflect his interest in privacy.
+Does the website run XEARCH?|No. This wiki searches the published pages. XEARCH belongs to the fictional world.
+@ XVERSE|gemma
+Did NEO or GEMMA come first?|NEO came first. GEMMA is the second version of the programming language he created.
+Is GEMMA a model in this story?|Here GEMMA is the language he used to build his model work. The family of models is called [XILO](xilo).
+@ XVERSE|xilo
+What does XILO stand for?|**XALPHYN Internal Languages Origin**. It names his family of large language models.
+Where does XILO run?|Locally on XINX, within NOVA. The author has left the training details and model sizes open.
+@ XVERSE|assistant
+How does he control the assistant?|He speaks or types. The assistant is the front end for his models and coordinates smaller background agents.
+What do the agents do?|They help with work the assistant organizes. He can delegate heavy tasks and keep several things going while he concentrates on one himself.
+Is the assistant the Character.AI bot?|No. The assistant works for the fictional boy. The [roleplay character](character-ai) is a separate public bot.
+@ XVERSE|terminal
+What is his favorite way to use the computer?|He loves the terminal and command-line tools. His technical vocabulary sometimes slips into unrelated subjects and jokes.
+Can he speak in binary?|His creator describes him as fluent enough to speak in assembly and binary. This is part of the deliberately extraordinary fiction.
+What can I type in the wiki terminal?|Try **ls**, **status**, **cat max**, **cat zixen**, **find browser** or **open nova**. Use **help** for the commands and **clear** to reset. [Open the terminal](/xverse/#console).
+Are the terminal commands sent to a server?|The command list is interpreted in the page. History is held only in memory. Opening a result navigates to the selected article.
+@ XVERSE|foss
+What does FOSS mean to XALPHYN?|Free and open-source software. The creator and the character share a fascination with how tools work and how to make their own.
 @ Music|artist
 What was the first upload?|[Neon Dreams](song/neon-dreams) appeared on July 10, 2025. It marks the start of SynthBeatsWaves.
 Where is the full track list?|[SynthBeatsWaves](sbw/music/) maintains the recordings, their different versions and the links to each video. The [SBW wiki](sbw/wiki/) gives their history.
@@ -63,19 +142,24 @@ Why is the artist name different from the channel name?|XALPHYN is the artist. S
 Does a music profile mean there has been a formal debut?|An account lets you find the identity on a service. The creator [reserves formal distribution](ai-and-distribution) for music he produces himself. That milestone is still ahead.
 Where can I listen offline?|Open [SBW Player](sbw/app/) and save recordings on that device while connected. The [catalog](sbw/music/) also has downloads.
 Can I use the music in an edit?|Read [SBW’s current usage guide](sbw/usage/) for the recording and its credit. Check any film footage separately.
+@ Publishing|three-channels
+Are all the videos on YouTube, Instagram and Threads now?|Yes. As of December 31, 2026, all 27 music videos are on all three platforms. Each recording in the [SBW catalog](sbw/music/) has the three links.
+Will new videos go up on all three platforms together?|Yes. Whenever a new video is ready, SBW will publish it on [YouTube](channel-youtube), [Instagram](channel-instagram) and [Threads](channel-threads) together. There is no fixed upload schedule.
+Why can the dates of older videos still differ?|Some older recordings reached Instagram and Threads after YouTube. The [timeline](timeline) keeps the first YouTube date so a later upload retains its place in the original history.
+Do I need to follow the personal accounts to see a new release?|The music videos will appear through [SynthBeatsWaves](sbw/) during the break. A new SBW upload does not require a post on the individual XALPHYN accounts.
 @ Publishing|ai-and-distribution
 Did XALPHYN use AI for the catalog?|Yes. The creator describes the current catalog as AI-generated music experiments.
-What counts as a release here?|A public music-video upload. YouTube came first, with later publication on Instagram and Threads.
+What counts as a release here?|A public music-video upload. YouTube came first. Every video is now on [all three platforms](three-channels).
 Why is XALPHYN still described as upcoming?|The creator reserves formal distribution for music he produces himself. As of December 2026 that debut has yet to happen.
 Is there an official distribution date?|No date for an independently produced debut has been announced.
 Is the Spotify link an artist page?|It leads to [a Spotify user profile](Spotify). The [SBW catalog](sbw/music/) is the place to find the published recordings.
 Why did some older uploads name SBW as artist?|Some early posts used the publishing name in the artist field. The [current credit](credits) is XALPHYN as artist and SynthBeatsWaves as presenter.
-Why were Instagram posts delayed?|Some older visuals were held back because the creator was unhappy with their quality. Revisiting them took time alongside making new uploads.
-Why were some posts shared again on Threads?|Earlier credits needed correcting and some posts could no longer be edited in place. A corrected post does not create a new recording.
+Why were Instagram posts delayed?|The backlog is [complete](three-channels). Some older visuals were held back because the creator was unhappy with their quality. Revisiting them took time alongside making new uploads.
+Why were some posts shared again on Threads?|Earlier credits needed correcting and some posts could no longer be edited in place. Threads now has the [full collection](three-channels). A corrected post does not create a new recording.
 What happened on Audiomack?|The [earlier account](history) describes removing uploads credited under an SBW-associated identity and preparing to restore material under XALPHYN.
 Was the video work done on a phone?|Much of the editing, organization and posting was done on a smartphone. [The publishing history](publishing-gaps) describes the practical limits.
 @ Publishing|credits
-Why does the same video appear on three platforms?|YouTube was the original home of the videos. Later posts on Instagram and Threads brought the same recordings to new audiences and helped clarify their credits.
+Why does the same video appear on three platforms?|The [three video archives](three-channels) now match. The same video gives a listener three places to watch one release.
 Where can I find the updated Dreamy Souls video on Threads?|[Open the Threads post](https://www.threads.com/share/D3oPVTjIH) or compare it with the [original video](https://youtu.be/7IuGjLrPK0o).
 @ Publishing|timeline
 Which month had the most uploads?|September 2025 had nine recordings, one third of the December 2026 archive.
@@ -88,9 +172,20 @@ How do I join the music community?|Use the [SBW Discord invitation](discord-musi
 Where is the Telegram channel?|The community channel is [SynthBeatsWaves on Telegram](https://t.me/synthbeatswaves).
 When did Programming Hub begin?|It started privately on July 28, 2026, and opened publicly on August 4, 2026.
 Is Programming Hub getting its own website?|No separate site is planned. The community is on [Discord](discord-hub), and its history lives [here](programming-hub).
+@ Music|bandlab
+Did he complete his original project by December 31?|No. He wanted to finish at least one original track and had an album in mind. The project remains in progress without a promised date.
+Why use BandLab?|It gave him a possible way to make music on a phone while he was without his laptop.
+Would a 2027 upload confirm the album is ready?|No. SBW might publish a video from material already in reserve. A self-produced release would have its own credits and announcement.
+@ 2027 and contact|plans-2027
+Where are the five XALPHYN announcements?|The [original posts](/articles/plans-2027/#the-original-announcements) are linked for Threads, X, Facebook, YouTube and Instagram.
+Did the label also announce the break?|Yes. Read the [SBW announcement](sbw/articles/2027-a-quieter-chapter/) with its posts on YouTube, Threads and Instagram.
+What made December difficult?|Limited access to his laptop, other commitments and, in his own account, distraction and procrastination reduced what he could finish before the break.
+What did the creator finish before the break?|He brought the archive and profiles together and expanded the fictional world. All the music videos are now on [the three channels](three-channels).
+Does the break set a date for his return?|There is no announced return date. The creator may develop the fiction during the break without resuming regular posting.
+
 @ 2027 and contact|plans-2027
 Why has XALPHYN been inconsistent?|Studies, personal work and the time needed to finish each music video have limited posting. [The history of those gaps](publishing-gaps) gives more detail.
-What is planned for 2027?|The person behind XALPHYN is taking a social media break to focus on studies and other personal work. Further details are private.
+What is planned for 2027?|The person behind XALPHYN has taken 2027 off social media to focus on studies and other personal work. Further details are private.
 Will the personal accounts be active?|Expect little to no activity. Any additional music videos during the break are intended for SBW’s platforms.
 Will there be new tracks in 2027?|XALPHYN keeps some tracks as backups. [SynthBeatsWaves](synthbeatswaves) may post those recordings as music videos. There is no promise of an upload or a regular schedule.
 Would a new SBW upload mean XALPHYN is back?|A prepared video can be shared while the personal accounts remain inactive. A single upload does not signal a return.

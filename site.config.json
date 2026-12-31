@@ -68,7 +68,7 @@
       "handle": "@xalphyn",
       "url": "https://substack.com/@xalphyn",
       "icon": "substack",
-      "group": "Social",
+      "group": "Writing",
       "schema": true
     },
     {
@@ -156,19 +156,26 @@
       "handle": "u/xalphyn",
       "url": "https://www.reddit.com/user/xalphyn/",
       "icon": "reddit",
-      "group": "Earlier profiles",
-      "schema": false
+      "group": "Social",
+      "schema": true
     },
     {
       "name": "Medium",
       "handle": "@xalphyn",
       "url": "https://medium.com/@xalphyn",
       "icon": "medium",
-      "group": "Earlier profiles",
-      "schema": false
+      "group": "Writing",
+      "schema": true
+    },
+    {
+      "name": "Character.AI",
+      "handle": "@xalphyn",
+      "url": "https://character.ai/profile/xalphyn",
+      "group": "Writing",
+      "schema": true
     }
   ],
-  "social_url_review_note": "Profile destinations supplied by the artist or listed on the artist’s public pages. The two earlier handles remain unconfirmed.",
+  "social_url_review_note": "The creator confirmed Reddit and Medium. Character.AI is a fictional roleplay. The chat itself is separate from the creator profile.",
   "pfp_asset": "xalphyn-pfp.webp",
   "social_preview_asset": "icon-512.png",
   "favicon_asset": "favicon.ico",
@@ -178,7 +185,7 @@
       "name": "SynthBeatsWaves",
       "role": "Music community and independent label",
       "discord_invite": "https://discord.gg/22UH8gGYhE",
-      "status": "Archive online. Limited activity planned for 2027."
+      "status": "Archive online. Founder on a social media break for 2027."
     },
     {
       "name": "Programming Hub",
@@ -186,11 +193,91 @@
       "started": "2026-08-04",
       "created": "2026-07-28",
       "discord_invite": "https://discord.gg/5tRSK3bShB",
-      "status": "Discord only. Limited activity planned for 2027."
+      "status": "Discord only. Founder on a social media break for 2027."
     }
   ],
-  "medium_articles": [],
-  "medium_article_note": "Published Medium story URLs have not been independently retrieved. Add owner-verified story permalinks to medium_articles to display direct cards.",
+  "medium_articles": [
+    {
+      "id": "history",
+      "title": "The story behind the music",
+      "display": "Additional edition",
+      "url": "https://medium.com/@xalphyn/xalphyn-and-synthbeatswaves-the-story-behind-the-music-the-journey-so-far-and-a-new-chapter-609fc985d153",
+      "summary": "The history of the first video, the transition to film edits and the gaps that appeared between uploads.",
+      "related": "timeline"
+    },
+    {
+      "id": "nov-13",
+      "title": "The story behind the music",
+      "display": "November 13",
+      "url": "https://medium.com/@xalphyn/xalphyn-and-synthbeatswaves-the-story-behind-the-music-the-journey-so-far-and-a-new-chapter-5fc79c88dba4",
+      "summary": "The November retrospective on making videos, working with contributors and keeping the original recordings together.",
+      "related": "the-complete-story-of-xalphyn-and-synthbeatswaves"
+    },
+    {
+      "id": "nov-12",
+      "title": "The story behind the music",
+      "display": "November 12",
+      "url": "https://medium.com/@xalphyn/xalphyn-and-synthbeatswaves-the-story-behind-the-music-the-journey-so-far-and-a-new-chapter-8a514f13c196",
+      "summary": "An earlier posting of the retrospective. Read it alongside the updated account of the three platform archives.",
+      "related": "publishing-gaps"
+    },
+    {
+      "id": "identity",
+      "title": "XALPHYN, an independent digital identity",
+      "display": "November 10",
+      "url": "https://medium.com/@xalphyn/xalphyn-5afacad31fd4",
+      "summary": "The decisions behind a public name, the music project and the second community, Programming Hub.",
+      "related": "digital-identity"
+    },
+    {
+      "id": "creators",
+      "title": "SynthBeatsWaves for artists and creators",
+      "display": "October 29",
+      "url": "https://medium.com/@xalphyn/synthbeatswaves-sbw-an-independent-music-community-for-artists-and-content-creators-469e2a44e4ca",
+      "summary": "Who the community was built for, from musicians to the people looking for soundtracks for their own work.",
+      "related": "synthbeatswaves"
+    },
+    {
+      "id": "vision",
+      "title": "The idea behind SynthBeatsWaves",
+      "display": "October 29",
+      "url": "https://medium.com/@xalphyn/introducing-synthbeatswaves-sbw-my-vision-for-an-independent-music-community-c496b40fc6bb",
+      "summary": "A first-person account of why the founder wanted an independent home for music across genres.",
+      "related": "artist"
+    },
+    {
+      "id": "introduction",
+      "title": "Introducing the music community",
+      "display": "October 29",
+      "url": "https://medium.com/@xalphyn/synthbeatswaves-official-introduction-community-article-79e845d718dc",
+      "summary": "The label’s early approach to making music accessible. Check the current SBW usage guide before using a recording.",
+      "related": "credits"
+    },
+    {
+      "id": "meet",
+      "title": "Meet XALPHYN",
+      "display": "July 30",
+      "url": "https://medium.com/@xalphyn/meet-xalphyn-an-artist-and-the-mind-behind-synthbeatswaves-7dd94777720f",
+      "summary": "How curiosity led the person behind the name to experiment with sound and start a music community.",
+      "related": "a-side-project"
+    },
+    {
+      "id": "music",
+      "title": "The journey toward original music",
+      "display": "July 26",
+      "url": "https://medium.com/@xalphyn/introducing-xalphyn-the-artist-behind-synthbeatswaves-and-a-journey-towards-original-music-15e64a52a11a",
+      "summary": "An early account of the difference between experimenting with music and making a first original release.",
+      "related": "ai-and-distribution"
+    },
+    {
+      "id": "creative",
+      "title": "Music, technology and digital art",
+      "display": "July 26",
+      "url": "https://medium.com/@xalphyn/introducing-xalphyn-building-a-creative-future-through-music-technology-and-digital-art-1d2ea1cc0fc0",
+      "summary": "The creative interests that first came together under the XALPHYN name.",
+      "related": "person-behind-xalphyn"
+    }
+  ],
   "google_site_verification": "FXvEpDRPbKvmfXgxNOnh-hV_SBQ85dkaPlu-XgmfFho",
   "directories": {
     "MusicBrainz artist": "https://musicbrainz.org/artist/c60cfd9b-b037-4301-8e59-88dca687f906",
@@ -212,5 +299,24 @@
   "bass_playlist": "https://youtube.com/playlist?list=PLUBSz3vPIh8X0Tmosxzqx1dnqTEYOIvEv&si=QjfHrHmsOKWYn87u",
   "channel_profiles": {
     "Facebook": "https://www.facebook.com/profile.php?id=61591900074272"
+  },
+  "roleplay": {
+    "share": "https://share.character.ai/Wv9R/m65fo0fh",
+    "web": "https://character.ai/chat/ffBz1aKyfIvt9pcZhY1zcR4KwqT2Bdm2waFWTbcgQ3Q",
+    "details": "https://character.ai/character/xBift0h6"
+  },
+  "announcements": {
+    "x": {
+      "Threads": "https://www.threads.com/share/J4EJRb83Y",
+      "X": "https://x.com/xalphyn/status/2137931915227484487",
+      "Facebook": "https://www.facebook.com/share/p/1JFcTuNKoW/",
+      "YouTube": "https://youtube.com/post/UgkxiRyjZTCvRobgXDaeyxEbshQqdplL-HQF",
+      "Instagram": "https://www.instagram.com/p/DhnkiH6MWYR/?dmpr=M2Y1NTczNjM2eHJ4"
+    },
+    "sbw": {
+      "YouTube": "https://youtube.com/post/UgkxNuE2VZnn3OGvENcXA5p9EN8AqjgsB6Ea",
+      "Threads": "https://www.threads.com/share/ENyXnUHfD",
+      "Instagram": "https://www.instagram.com/p/Dhnn4w2IxjT/?jplx=cnJvYTFzazI1ZzR5"
+    }
   }
 }

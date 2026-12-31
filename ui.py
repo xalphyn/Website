@@ -9,6 +9,9 @@ config=json.loads((root/'site.config.json').read_text())
 sbw=config['sbw_site_url']
 bio=(root/'src/bio.txt').read_text().strip().splitlines()
 avatar='/assets/xalphyn-pfp.webp'
+chat=config['roleplay']
+external={'chat': chat['share'], 'chat-web':chat['web'], 'chat-details':chat['details'],
+          **{'channel-'+k.lower():v for k,v in config['sbw_socials'].items()}}
 
 archive='the-complete-story-of-xalphyn-and-synthbeatswaves'
 accounts={i['name']:i['url'] for i in config['socials']}
@@ -46,7 +49,7 @@ def resolve(key):
     if key.startswith('sbw/'):return sbw+key[3:]
     if key.startswith('song/'):return sbw+'/music/'+key[5:]+'/'
     return {'history':article_url(archive),'discord-music':invitations[0],'discord-hub':invitations[1],
-        'boost':config['bass_playlist'],'ngl':config['ngl_url'],**accounts}.get(key,article_url(key))
+        'boost':config['bass_playlist'],'ngl':config['ngl_url'],**accounts,**external}.get(key,article_url(key))
 def fmt(s):
     s=re.sub(r'\[([^\]]+)\]\(([^)]+)\)',lambda m:a(resolve(unescape(m[2])),unescape(m[1])),h(s))
     return re.sub(r'\*\*([^*]+)\*\*',r'<strong>\1</strong>',s)
@@ -66,16 +69,32 @@ def profile_links(names):
 def destinations():
     def item(label,detail,url):
         return f'<a href="{h(url)}"{ext(url)}><span><strong>{h(label)}</strong><small>{h(detail)}</small></span>{icon("out")}</a>'
-    groups=[('Social','Social profiles',''),('Music','Music profiles',''),('Links','Link pages',''),
-            ('Directories','Music directories',''),('Earlier profiles','Earlier links','These two handles appeared on the previous website. They are still unconfirmed.')]
+    groups=[('Social','Social profiles'),('Writing','Writing & roleplay'),('Music','Music profiles'),
+            ('Links','Link pages'),('Directories','Music directories'),('More','More project links')]
     sections=''
-    for group,title,note in groups:
+    for group,title in groups:
         rows=''.join(item(p['name'],p['handle'],p['url']) for p in config['socials'] if p['group']==group)
         if group=='Directories':
             rows=''.join(item(k,'Artist entry' if k=='MusicBrainz artist' else 'Public profile',v) for k,v in config['directories'].items())
-        description=f'<p>{note}</p>' if note else ''
-        sections+=f'<section class="link-group"><h3>{title}</h3>{description}<div class="destination-list">{rows}</div></section>'
+        if group=='More':
+            rows=''.join(item(*row) for row in [
+                ('Character page','XALPHYN on Character.AI',chat['details']),
+                ('Artist profile','SynthBeatsWaves',sbw+'/community/xalphyn/'),
+                ('Facebook','Direct profile',config['channel_profiles']['Facebook']),
+                ('Website source','GitHub · XALPHYN','https://github.com/xalphyn/Website'),
+                ('SBW website source','GitHub · SynthBeatsWaves',config['sbw_socials']['GitHub']+'/Website'),
+                ('Medium','About XALPHYN',accounts['Medium']+'/about')])
+        sections+=f'<section id="links-{group.lower()}" class="link-group"><h3>{title}</h3><div class="destination-list">{rows}</div></section>'
     return sections
+
+def preloader():
+    return f"""<div class="intro-film" hidden aria-hidden="true">
+       <div class="intro-emblem"><img src="{avatar}" width="132" height="132" alt="">
+        <svg viewBox="0 0 144 144" aria-hidden="true"><circle cx="72" cy="72" r="69" pathLength="100"/><circle cx="72" cy="72" r="65" pathLength="100"/></svg>
+       </div>
+       <strong>XALPHYN</strong>
+       <span>My Existence is My Silent Era</span>
+    </div><script>{(root/"src/assets/intro.js").read_text()}</script>"""
 
 def logo():
     return f'<a class="brand" href="/" aria-label="XALPHYN home"><img src="{avatar}" width="44" height="44" alt="">XALPHYN</a>'
@@ -93,8 +112,8 @@ def footer():
     return f"""<footer><div class="wrap">
     <div class="foot"><a href="/profile/" class="foot-name"><img src="/assets/xalphyn-pfp.webp" width="44" height="44" loading="lazy" alt="">XALPHYN</a>
     <div class="socials" id="social-links">{profile_links(['YouTube','Instagram','Threads','Discord','Linktree'])}</div></div>
-    <div class="fine"><span>© <span data-year>2026</span> XALPHYN</span>
-    <a href="/profile/#links">All profiles</a><a href="{sbw}/">SynthBeatsWaves</a><a href="/communities/#programming-hub">Programming Hub</a><a href="/privacy/">Privacy</a><a href="#main">Back to top</a></div></div></footer>
+    <div class="fine"><span>© <span data-year>2027</span> XALPHYN</span>
+    <a href="/profile/#links">All profiles</a><a href="/xverse/">XVERSE</a><a href="/writing/">Writing</a><a href="{sbw}/">SynthBeatsWaves</a><a href="/communities/#programming-hub">Programming Hub</a><a href="/privacy/">Privacy</a><a href="#main">Back to top</a></div></div></footer>
     <dialog id="finder" aria-label="Search site"><div class="dialogtop">{icon('search')}<input type="search" aria-label="Search site" placeholder="Search the XALPHYN wiki" autocomplete="off">{b("close","Close search","close")}</div><div class="hits"></div></dialog>
     <div class="copy-toast" role="status" aria-live="polite"></div>"""
 
@@ -140,7 +159,13 @@ def historical():
 
 def figure(img,alt,caption):
     return f'<figure><img src="/assets/{img}.webp" loading="lazy" alt="{h(alt)}"><figcaption>{h(caption)}</figcaption></figure>'
+def announcements(source,who):
+    links = ''.join(a(url, name, 'btn', 'out') for name,url in config['announcements'][source].items())
+    return f'<div class="news-links" role="group" aria-label="{who} announcements"><b>{who}</b>{links}</div>'
+
 extras={
+ '!personalnews':announcements('x','XALPHYN'),
+ '!labelnews':announcements('sbw','SynthBeatsWaves'),
  '!avatar':figure('xalphyn-pfp','XALPHYN leaning forward in a black top','The profile picture used across the XALPHYN identity.'),
  '!archive':historical(),
  '!inside':'<details class="spoiler" id="inside"><summary>What has he built in the fiction?</summary><div>',
@@ -166,13 +191,44 @@ def reading(slug,title,dek,body,category,related,minutes):
     toc=''.join(a('#'+k,plain(v)) for k,v in re.findall('<h2 id="(.*?)">(.*?)</h2>',body))
     toc=f'<details class="contents"><summary>On this page</summary><div>{toc}</div></details>'
     nextlinks=''.join(a(article_url(k),stories[k]['title']) for k in related)
-    if slug not in ('about','persona') and category=='Fiction':
+    if category in ('XVERSE','Fiction'):
+        nextlinks=a('/xverse/','XVERSE · World index and terminal')+nextlinks
+    if slug not in ('about','persona') and category in ('Fiction','Roleplay','XVERSE'):
         nextlinks=a('/persona/','The complete persona')+nextlinks
-    lead=(root/'src/pages/persona.html').read_text() if slug=='persona' else ''
+    # Keep previously shared section URLs working after headings and examples move.
+    aliases = {
+        'plans-2027': {'a-december-2026-update':'from-july-10-2025-to-december-31-2026'},
+        archive: {'december-2026-update':'december-31-2026-update'},
+        'private-world': {'three-places-technology-comes-up':'where-the-reader-can-go'},
+        'story-world': {'the-difference-between-a-scene-and-a-fact':'what-counts-as-a-detail-of-his-world'}
+    }
+    for prior,new in aliases.get(slug,{}).items():
+        tag = f'<h2 id="{new}">'
+        assert tag in body
+        body = body.replace(tag, tag+f'<span id="{prior}"></span>')
+    if slug=='story-world':
+        nextlinks+='<a id="two-ways-to-speak-with-the-persona" href="/articles/conversations/#entering-a-scene">Roleplay and fictional scenes</a>'
+    lead=''
+    if slug=='persona':
+        lead=(root/'src/pages/persona.html').read_text()
+    references=[]
+    for entry in config['medium_articles']:
+        if entry['related']==slug:
+            references.append(a('/writing/#'+entry['id'],entry['title']+' · '+entry['display']))
+    if references:
+        nextlinks+='<h3>From Medium</h3>'+''.join(references)
+    if category=='Roleplay' or slug=='persona':
+        nextlinks+='<h3>Roleplay on Character.AI</h3>'
+        if slug!='character-ai' and 'character-ai' not in related:
+            nextlinks+=a('/articles/character-ai/','How the bot and its scenes work')
+        if slug=='persona':
+            nextlinks+='<a id="the-wrong-door" href="/articles/listening/#the-wrong-room">The wrong door · Illustrative scene</a>'
+        nextlinks+=a(chat['share'],'Meet XALPHYN on Character.AI','chat-link','out')
+    trail = a('/xverse/','XVERSE') if category=='XVERSE' else (a('/articles/?topic='+category,category) if slug!='about' else h(category))
     return f"""<div class="wrap reading">
-      <div class="readhead"><div class="eyebrow">{a('/articles/','Articles')} <span>/</span> {h(category)}</div>
+      <div class="readhead"><div class="eyebrow">{a('/articles/','Articles')} <span>/</span> {trail}</div>
       <h1>{h(title)}</h1><p class="lead">{h(dek)}</p>
-      <div class="readmeta"><img src="/assets/xalphyn-pfp.webp" width="34" height="34" alt=""><a href="/profile/">XALPHYN</a><span>{'Nov 2026 · Archived' if slug==archive else 'Dec 2026'}</span><span>{minutes} min read</span></div></div>
+      <div class="readmeta"><img src="/assets/xalphyn-pfp.webp" width="34" height="34" alt=""><a href="/profile/">XALPHYN</a><span>{'Nov 2026 · Archived' if slug==archive else 'Jan 2027'}</span><span>{minutes} min read</span></div></div>
       {lead}<div class="readgrid"><aside>
         <div class="actions">{b('mark','Save article on this device','mark','aria-pressed="false"') if slug not in ('about','persona') else ''}{b('copy-page','Copy link','link')}{b('size','Larger text','type','aria-pressed="false"')}</div>
         {toc}</aside>
@@ -200,15 +256,76 @@ def faqs():
         out+=f"""<details data-item="{q['id']}" class="question" id="{q['id']}" data-category="{q['topic']}"><summary>{h(q['q'])}</summary><p>{q['a']}</p>
         <div>{a(resolve(q['link']),label)}{b('permalink','Copy link to this answer','link')}</div></details>"""
     return out
+def writings():
+    entries=config['medium_articles']
+    markup=choices(['History','Identity','Community','Music'],'Search Medium posts')
+    for n,entry in enumerate(entries,1):
+        related=entry['related']
+        group={'synthbeatswaves':'Community','artist':'Community','credits':'Community','ai-and-distribution':'Music',
+               'a-side-project':'Music','person-behind-xalphyn':'Identity','digital-identity':'Identity'}.get(related,'History')
+        label=entry['title']
+        if group=='History':
+            label+=' · '+entry['display']
+        else:
+            label+=' · '+entry['display']+', 2026'
+        markup+=f"""<article id="{entry['id']}" data-category="{group}" data-item="{entry['id']}" class="writing-entry">
+          <span class="eyebrow"><span>{n:02}</span> {group}</span><div>
+          <h2><a href="{h(entry['url'])}"{ext(entry['url'])}>{h(label)} {icon('out')}</a></h2>
+          <p>{h(entry['summary'])}</p>
+          <a class="wiki-companion" href="{article_url(related)}"><span>In the wiki</span>{h(stories[related]['title'])} {icon('arrow')}</a></div>
+        </article>"""
+    return markup
+world_groups=[
+    ('The room',[
+        ('xverse','XVERSE','World inside NOVA','world'),
+        ('room','The room','Closed curtains and screen light','home'),
+        ('xinx','XINX','The setup · also called MAX','max hardware setup laptop'),
+        ('headphones','Headphones','Music and NAVJAXX','music navjaxx'),
+    ]),
+    ('The system',[
+        ('nova','NOVA','His operating system','os system'),
+        ('zix','ZIX','The kernel · short for ZIXEN','zixen kernel'),
+        ('terminal','Terminal','The command line','cli shell binary assembly'),
+        ('foss','FOSS','Free and open-source software','opensource'),
+    ]),
+    ('The web',[
+        ('zintro','ZINTRO','Privacy-focused browser','browser z-internet'),
+        ('xearch','XEARCH','His search engine','search engine'),
+    ]),
+    ('Code and AI',[
+        ('gemma','GEMMA','Second version of NEO','neo language code'),
+        ('xilo','XILO','His local family of models','llm models ai'),
+        ('assistant','Assistant','Voice, text and background agents','agents agent voice'),
+    ]),
+    ('The boy',[
+        ('name','XALPHYN XINO','How he got his name','xalphyn xino'),
+        ('attention','Attention','Concentration and social anxiety','focus'),
+        ('coffee','Coffee','A few minutes of quiet','solitude'),
+        ('character','The character','His life away from the keyboard','persona'),
+    ]),
+]
+
+def world_index():
+    result=''
+    for number,(group,items) in enumerate(world_groups,1):
+        result+=f'<section class="world-part"><h3><span>{number:02}</span>{h(group)}</h3><div>'
+        for key,label,detail,aliases in items:
+            url=article_url(key)
+            result+=(f'<a href="{url}" data-subject="{key}" data-alias="{h(aliases)}" data-description="{h(stories[key]["desc"])}">'
+                     f'<strong>{h(label)}</strong><span>{h(detail)}</span>{icon("arrow")}</a>')
+        result+='</div></section>'
+    return result
+
 def menu_pages():
     return {
+     '{{WORLD}}':world_index(),
      '{{SOCIALS}}':profile_links(['YouTube','Instagram','Threads','Discord','Linktree']),
      '{{BIO}}':'\n'.join(f'<span>{h(line)}</span>' for line in bio),
      '{{DESTINATIONS}}':destinations(),
      '{{SBW}}':sbw,'{{SBW_CHAT}}':invitations[0],'{{HUB_CHAT}}':invitations[1],
      '{{NGL_URL}}':config['ngl_url'],'{{COPY}}':icon('copy'),'{{PERSON}}':icon('person'),'{{BOOK}}':icon('book'),
      '{{ARROW}}':icon('arrow'),'{{OUT}}':icon('out'),
-     '{{INDEX}}':index(),'{{FAQ}}':faqs(),
+     '{{CHAT}}':chat['share'],'{{WRITING}}':writings(),'{{MEDIUM}}':accounts['Medium'],'{{INDEX}}':index(),'{{FAQ}}':faqs(),
     }
 tokens=menu_pages()
 def fragment(page,host):
@@ -216,7 +333,7 @@ def fragment(page,host):
     if slug.startswith('articles/'):return story_html(slug.split('/')[1])
     s=(root/'src/pages'/page['src']).read_text()
     if slug=='persona':
-        return reading('persona','The XALPHYN Persona','He can lose himself in a screen for hours. Once he notices you, he’s more concerned about whether you have enough room.',persona,'Fiction',['character','private-world','listening','story-world'],max(1,round(len(plain(persona).split())/210)))
+        return reading('persona','The XALPHYN Persona','At fifteen, XALPHYN XINO lives in a room lit only by his screens. The world inside them is almost entirely his own work.',persona,'Fiction',['character','creator-and-character','attention','coffee','room','private-world','story-world'],max(1,round(len(plain(persona).split())/210)))
     if slug=='about':
         s=s.replace('{{SBW}}',sbw)
         return reading('about','About XALPHYN','A digital identity, a fictional boy and a music project that began with one video in July 2025.',s,'About me',['digital-identity','artist','character','person-behind-xalphyn','plans-2027'],max(1,round(len(plain(s).split())/210)))
@@ -232,7 +349,7 @@ def search_data(pages):
     for p in pages:
         if p.get('noindex'):continue
         k=p['slug']
-        story=stories.get(k.split('/')[-1])
+        story=stories.get(k.split('/')[-1]) if k.startswith('articles/') else None
         link='/'+k+'/' if k else '/'
         if story:
             body=plain(re.sub(r'<details class="spoiler".*?</details>', '', story['body'], flags=re.S))
@@ -241,7 +358,11 @@ def search_data(pages):
             body=p['description']
             if k=='persona':body+=' '+plain(persona)+' '+plain((root/'src/pages/persona.html').read_text())
             if k=='profile':body+=' '+plain(destinations())+' My Existence is My Silent Era Alone by Choice Introvert Alpha OverThinker 5-Teen'
+            if k=='xverse':body+=' '+plain(world_index())
+            if k=='writing':body+=' Medium essays by XALPHYN'
             if k=='about':body+=' '+plain((root/'src/pages/about.html').read_text())
             rows.append([link,p['title'].split(' | ')[0],'Page',body])
+    for entry in config['medium_articles']:
+        rows.append(['/writing/#'+entry['id'],entry['title']+' · '+entry['display'],'Medium',entry['summary']+' 2026'])
     for q in faq:rows.append(['/qa/#'+q['id'],q['q'],'FAQ',plain(q['a'])])
     return json.dumps(rows,ensure_ascii=False)

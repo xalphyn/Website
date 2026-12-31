@@ -5,7 +5,8 @@
   if (year) year.textContent = String(new Date().getFullYear());
 
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const reveals = document.querySelectorAll('[data-reveal]');
+  const reveals = document.querySelectorAll('.world-part,.world-gate,.paths>div,.home-story,.reading-list,.update-note,.duo,.projects>section,.link-group,.writing-entry,.continue');
+  reveals.forEach(el=>el.setAttribute('data-reveal',''));
   if (!reduced && 'IntersectionObserver' in window) {
     const observer = new IntersectionObserver((entries) => {
       entries.forEach(({target,isIntersecting}) => {
@@ -147,7 +148,7 @@
       el.hidden=!matchTopic||!searchIn(text,query);
       if(!el.hidden)count++;
     }
-    const label=articles?'article':'answer';
+    const label=articles?'article':page.startsWith('/writing')?'post':'answer';
     $('.count').textContent=count?count+' '+label+(count===1?'':'s'):(topic==='Saved'&&!saved.size?'No saved articles on this device yet.':'No matches. Try another topic or search term.');
   }
   function change(){
@@ -193,6 +194,9 @@
       if(el.hidden){topic='All';filterInput.value='';apply()}
       el.open=true;
     }
+    if(el.matches('.writing-entry') && el.hidden){
+      topic='All';filterInput.value='';apply();el.scrollIntoView();
+    }
     if(el.matches('details.spoiler'))el.open=true;
     if(el.matches('.question,.prose h2,.prose details'))requestAnimationFrame(()=>el.scrollIntoView());
   }
@@ -206,7 +210,7 @@
     if(!library)return;
     const query=words(field.value),phrase=normalize(field.value);
     const score=r=>normalize(r.title)===phrase?0:normalize(r.title).includes(phrase)?1:searchIn(normalize(r.title),query)?2:r.text.includes(phrase)?3:4;
-    let rows=query.length?library.filter(r=>searchIn(r.text,query)).sort((a,b)=>score(a)-score(b)):library.filter(r=>['/profile/','/articles/digital-identity/','/articles/plans-2027/','/persona/','/articles/artist/','/articles/person-behind-xalphyn/','/qa/','/communities/'].includes(r.url));
+    let rows=query.length?library.filter(r=>searchIn(r.text,query)).sort((a,b)=>score(a)-score(b)):library.filter(r=>['/profile/','/xverse/','/writing/','/articles/three-channels/','/articles/character-ai/','/articles/plans-2027/','/persona/','/qa/','/communities/'].includes(r.url));
     hits.replaceChildren();
     for(const r of rows){
       const a=document.createElement('a'),tag=document.createElement('small');

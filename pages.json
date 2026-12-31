@@ -15,7 +15,13 @@
     "slug": "persona",
     "src": "persona.html",
     "title": "The Persona | XALPHYN",
-    "description": "The fictional XALPHYN at fifteen. His appearance, relationship with technology, shyness, voice and the small ways he looks after other people."
+    "description": "XALPHYN XINO at fifteen. His appearance, character, curiosity, love of technology and private digital world, XVERSE."
+  },
+  {
+    "slug": "xverse",
+    "src": "xverse.html",
+    "title": "XVERSE | The fictional world of XALPHYN",
+    "description": "Explore XINX, NOVA, ZIX, ZINTRO, XEARCH, GEMMA, XILO and the assistant in XALPHYN’s fictional setup. Browse the linked wiki or use its interactive terminal."
   },
   {
     "slug": "about",
@@ -28,6 +34,12 @@
     "src": "communities.html",
     "title": "Communities | XALPHYN",
     "description": "Explore SynthBeatsWaves, XALPHYN’s independent music community and label, and Programming Hub, the Discord community for developers."
+  },
+  {
+    "slug": "writing",
+    "src": "writing.html",
+    "title": "Writing on Medium | XALPHYN",
+    "description": "Read the original Medium posts by XALPHYN on identity, technology, making music, and the origins of SynthBeatsWaves. Follow each one into the current wiki."
   },
   {
     "slug": "articles",

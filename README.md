@@ -22,6 +22,9 @@ Netlify builds and verifies the same source. The production domain comes from `s
 - Keep the exact three-line bio in `src/bio.txt` and a human-readable equivalent in the profile template. The canonical portrait is `src/assets/xalphyn-pfp.webp`. The favicon and app icons use this same square picture.
 - The fictional character card lives in `src/pages/persona.html` and the complete character description in `src/persona.txt`. Keep fictional ages and biographical details out of public identity metadata.
 - [SynthBeatsWaves](https://synthbeatswaves.netlify.app/) maintains track and version details. Link there with `[text](sbw/music/)` or reference a specific article. Netlify handles old music bookmarks.
+- The fictional XVERSE index uses the `world_groups` entries in `ui.py` for both the static links and the local lookup in `src/assets/terminal.js`. Keep aliases with the correct subjects. The terminal never runs shell code. Roleplay examples have their own category separate from the character profile.
+- The year-end post buttons use the two groups in `announcements`. Medium posts use `medium_articles`, with one companion article slug per entry. Preserve earlier URLs for existing bookmarks.
+- The homepage loads the original portrait through `intro.js`, once per tab. Replay is available from the bottom of the home page. Reduced motion skips it.
 - Edit public accounts, invitations, music directory links and verified metadata in `site.config.json`. Keep inferred social handles outside structured identity data until confirmed. Keep personal details and unpublished character notes out of source and generated files.
 - Shared layout, search and article rendering live in `ui.py`. The browser handles local bookmarks, search, bio copying and sharing with `src/assets/site.js`. Fonts and brand icons retain their included license and attribution files.
 

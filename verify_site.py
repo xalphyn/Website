@@ -124,11 +124,44 @@ def main():
     assert len(ui.bio) == 3 and all(line in profile for line in ui.bio)
     assert 'class="pfp" src="/assets/xalphyn-pfp.webp"' in profile
     persona = (OUT / 'persona/index.html').read_text()
-    assert all(s in persona for s in ('180 cm', 'http/https', 'he/him', '15 years', 'Extreme tech nerd'))
+    assert all(s in persona for s in ('180 cm', 'HTTP/HTTPS', 'he/him', '15 years', 'Extreme tech nerd'))
     assert all(s in pages for s in ('/articles/artist/', '/articles/person-behind-xalphyn/',
                                     '/articles/character/', '/articles/digital-identity/'))
     assert ui.invitations[0] in pages['/articles/synthbeatswaves/'].links
     assert ui.invitations[1] in pages['/articles/programming-hub/'].links
+    assert '<dt>Pronouns</dt><dd><a href="#name-age-and-pronouns">HTTP/HTTPS</a>' in persona
+    assert '<strong>he/him</strong>' in persona
+    for u in ('/', '/profile/', '/persona/', '/articles/character-ai/', '/qa/'):
+        assert ui.chat['share'] in pages[u].links, u
+    assert all(url in pages['/articles/character-ai/'].links for url in ui.chat.values())
+    assert all(ui.accounts[n] in pages['/profile/'].links for n in ('Reddit','Medium','Character.AI'))
+    assert 'unconfirmed' not in profile.lower()
+    assert 'XALPHYN XINO' in persona and 'roommate' not in persona.lower()
+    assert all('roommate' not in v['body'].lower() or v['cat']=='Roleplay' for v in ui.stories.values())
+    assert all(q['topic']=='Roleplay' for q in ui.faq if 'roommate' in q['q'].lower())
+    catalog = pages['/xverse/'].links
+    for group, items in ui.world_groups:
+        for key, label, _, aliases in items:
+            assert ui.article_url(key) in catalog, key
+    assert len([x for x in rows if x[0]=='/xverse/' and x[2]=='Page'])==1
+    for slug in ('xverse','xinx','nova','zix','zintro','xearch','gemma','xilo','assistant','terminal'):
+        assert '/xverse/' in pages[ui.article_url(slug)].links, slug
+    assert 'terminal.js' in (OUT/'xverse/index.html').read_text()
+    posts = ui.config['announcements']
+    assert len(posts['x'])==5 and len(posts['sbw'])==3
+    announcement_links = pages[ui.article_url('plans-2027')].links
+    assert all(url in announcement_links for source in posts.values() for url in source.values())
+    assert ui.sbw+'/articles/2027-a-quieter-chapter/' in announcement_links
+    assert ui.chat['share'] in pages[ui.article_url('character-ai')].links
+    entries = ui.config['medium_articles']
+    assert len({r['url'] for r in entries}) == len(entries) == sum(row[2]=='Medium' for row in rows)
+    for r in entries:
+        assert r['url'].startswith(ui.accounts['Medium']+'/') and r['url'] in pages['/writing/'].links
+        assert '/writing/#'+r['id'] in pages[ui.article_url(r['related'])].links
+    for n in ('YouTube','Threads','Instagram'):
+        assert ui.config['sbw_socials'][n] in pages['/articles/three-channels/'].links
+    home=(OUT/'index.html').read_text()
+    assert 'class="intro-film" hidden' in home and 'xalphyn:intro' in home and 'prefers-reduced-motion' in home
     assert all(url in pages['/profile/'].links for url in ui.accounts.values())
     assert all(url in pages['/communities/'].links for url in ui.invitations)
     contact = pages['/contact/']
