@@ -2,74 +2,56 @@
   {
     "slug": "",
     "src": "home.html",
-    "title": "XALPHYN — Official Website | Music Artist & Founder",
-    "description": "The official website of XALPHYN, an emerging music artist and founder of SynthBeatsWaves, a community of artists sharing non-copyright music tracks."
+    "title": "XALPHYN | Digital Persona & Synthwave Artist",
+    "description": "XALPHYN is a digital identity, fictional character, synthwave artist and founder of SynthBeatsWaves and Programming Hub. Explore his story and public profiles."
   },
   {
     "slug": "profile",
     "src": "profile.html",
-    "title": "XALPHYN — Official Profile & Social Links",
-    "description": "Official profile card for XALPHYN, an emerging music artist and founder of SynthBeatsWaves and Programming Hub. My existence is my silent era."
+    "title": "Profile | XALPHYN",
+    "description": "The official XALPHYN avatar, universal bio, artist and founder credits, social accounts, music profiles and link directories."
+  },
+  {
+    "slug": "persona",
+    "src": "persona.html",
+    "title": "The Persona | XALPHYN",
+    "description": "The fictional XALPHYN at fifteen. His appearance, relationship with technology, shyness, voice and the small ways he looks after other people."
   },
   {
     "slug": "about",
     "src": "about.html",
-    "title": "About XALPHYN — Artist, Music History & Communities",
-    "description": "Meet XALPHYN: the music journey from Neon Dreams and Rise of Tron, the growth of SynthBeatsWaves, and the Programming Hub Discord community."
+    "title": "About me | XALPHYN",
+    "description": "How the fictional character, the artist name and two communities connect, from the first video in 2025 to plans for 2027."
   },
   {
     "slug": "communities",
     "src": "communities.html",
-    "title": "XALPHYN Communities — SynthBeatsWaves & Programming Hub",
-    "description": "Meet SynthBeatsWaves, XALPHYN’s music community of artists sharing non-copyright tracks, and Programming Hub, the separate developer Discord community."
+    "title": "Communities | XALPHYN",
+    "description": "Explore SynthBeatsWaves, XALPHYN’s independent music community and label, and Programming Hub, the Discord community for developers."
   },
   {
     "slug": "articles",
     "src": "articles.html",
-    "title": "Articles by XALPHYN | Music, SBW & Programming Hub",
-    "description": "Explore original articles about XALPHYN, SynthBeatsWaves and Programming Hub, plus a link to XALPHYN on Medium."
-  },
-  {
-    "slug": "articles/digital-identity",
-    "src": "article-identity.html",
-    "title": "The Identity Behind XALPHYN — Music Artist Story",
-    "description": "Discover the history of XALPHYN, the emerging music artist behind SynthBeatsWaves and Programming Hub."
-  },
-  {
-    "slug": "articles/synthbeatswaves",
-    "src": "article-sbw.html",
-    "title": "SynthBeatsWaves History — From Neon Dreams to Rise of Tron",
-    "description": "SynthBeatsWaves is a community of artists founded by XALPHYN to provide non-copyright music tracks for content creators and listeners."
-  },
-  {
-    "slug": "articles/the-complete-story-of-xalphyn-and-synthbeatswaves",
-    "src": "article-sbw-complete-2026.html",
-    "title": "The Complete Story of XALPHYN and SynthBeatsWaves | 2026",
-    "description": "An in-depth history of XALPHYN and SynthBeatsWaves: its July 2025 founding, 17-track catalog, cinematic music videos, AI-assisted releases, collaborations, creator-friendly philosophy, and plans for 2027."
-  },
-  {
-    "slug": "articles/programming-hub",
-    "src": "article-programming-hub.html",
-    "title": "Programming Hub — Community History by XALPHYN",
-    "description": "How Programming Hub started privately on July 28, 2026 and launched as a public Discord community on August 4, 2026."
+    "title": "Articles | XALPHYN",
+    "description": "The XALPHYN wiki covers the identity, fictional character, anonymous creator, synthwave artist, both communities and the 2027 break."
   },
   {
     "slug": "qa",
     "src": "qa.html",
-    "title": "XALPHYN Q&A — Artist, Threads, Music & Communities",
-    "description": "Answers about XALPHYN, SynthBeatsWaves, Programming Hub, social platforms and how to contact the artist."
+    "title": "Frequently asked questions | XALPHYN",
+    "description": "Answers about the character, music, credits, publishing gaps, 2027 break, communities and contact options."
   },
   {
     "slug": "contact",
     "src": "contact.html",
-    "title": "Contact XALPHYN — Send an Enquiry or Anonymous Message",
-    "description": "Contact XALPHYN through the private enquiry submission form, or send an anonymous message via NGL."
+    "title": "Contact | XALPHYN",
+    "description": "Send a private enquiry or visit XALPHYN’s separate NGL inbox. Replies may be limited during the 2027 break."
   },
   {
     "slug": "privacy",
     "src": "privacy.html",
-    "title": "Privacy Policy & External Links — XALPHYN",
-    "description": "How the XALPHYN website handles contact form enquiries, hosting data and third-party links including NGL."
+    "title": "Privacy | XALPHYN",
+    "description": "How XALPHYN handles enquiries, saved reading preferences and links to other websites."
   },
   {
     "slug": "contact/thank-you",

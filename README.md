@@ -1,4 +1,28 @@
-# XALPHYN — Official Personal Website
+# XALPHYN
 
-The Official Monochrome Personal/Portfolio Website of [XALPHYN](https://xalphyn.netlify.app) :
-https://xalphyn.netlify.app
+[The personal site](https://xalphyn.netlify.app/) brings together the fictional character, the artist credit and the history of SynthBeatsWaves and Programming Hub. The creator is anonymous. Character details belong to the fiction.
+
+## Build and check
+
+Use Python 3.10 or later. The build uses the standard library and recreates the generated directory from scratch.
+
+```sh
+python3 build.py
+python3 verify_site.py
+python3 -m http.server 8000 --directory dist
+```
+
+Netlify builds and verifies the same source. The production domain comes from `site.config.json` or the `XALPHYN_SITE_URL` environment variable. Netlify branch previews disable indexing. The enquiry form uses Netlify Forms under the name `xalphyn-enquiry`. A local preview shows a link to the live form. Confirm that form detection is enabled on the production project.
+
+## Updating the archive
+
+- Edit the permanent page titles and summaries in `pages.json`. Their bodies are in `src/pages`.
+- Edit the article collection in `src/stories.txt`. An entry starts with `@@ slug|Category|Title|related-slug,another-slug`. The next line is a summary. Each further line is a paragraph. Use `## Heading`, `> Quotation`, `**emphasis**`, `[text](article-slug)`, `[text](song/title-slug)` or an ordinary link. Keep published slugs stable. The November retrospective stays in its original HTML file and is included through `!archive`.
+- Edit questions in `src/faq.txt`. A header such as `@ Fiction|character` sets the category and further reading for subsequent `Question|Answer` lines. Existing question text determines its public fragment identifier.
+- Keep the exact three-line bio in `src/bio.txt` and a human-readable equivalent in the profile template. The canonical portrait is `src/assets/xalphyn-pfp.webp`. The favicon and app icons use this same square picture.
+- The fictional character card lives in `src/pages/persona.html` and the complete character description in `src/persona.txt`. Keep fictional ages and biographical details out of public identity metadata.
+- [SynthBeatsWaves](https://synthbeatswaves.netlify.app/) maintains track and version details. Link there with `[text](sbw/music/)` or reference a specific article. Netlify handles old music bookmarks.
+- Edit public accounts, invitations, music directory links and verified metadata in `site.config.json`. Keep inferred social handles outside structured identity data until confirmed. Keep personal details and unpublished character notes out of source and generated files.
+- Shared layout, search and article rendering live in `ui.py`. The browser handles local bookmarks, search, bio copying and sharing with `src/assets/site.js`. Fonts and brand icons retain their included license and attribution files.
+
+The verification script checks the generated routes, fragment IDs, the bio, character card, asset paths, structured data, form wiring and search entries. It runs offline and makes no submissions.

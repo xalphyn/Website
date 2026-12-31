@@ -1,128 +1,184 @@
 {
   "site_name": "XALPHYN",
-  "site_url": "",
-  "tagline": "My existence is my silent era.",
-  "artist_label": "Emerging music artist · Founder of SynthBeatsWaves · Creator of Programming Hub",
-  "sbw_site_url": "",
+  "site_url": "https://xalphyn.netlify.app",
+  "tagline": "My Existence is My Silent Era",
+  "artist_label": "Digital Identity | Synthwave Music Artist",
+  "sbw_site_url": "https://synthbeatswaves.netlify.app",
   "ngl_url": "https://ngl.link/xalphyn1",
   "medium_profile_url": "https://medium.com/@xalphyn",
   "socials": [
     {
       "name": "YouTube",
-      "handle": "@XALPHYN",
+      "handle": "@xalphyn",
       "url": "https://www.youtube.com/@xalphyn",
       "icon": "youtube",
-      "schema": true,
-      "review": "explicit"
+      "group": "Social",
+      "schema": true
     },
     {
       "name": "Instagram",
-      "handle": "@XALPHYN",
-      "url": "https://www.instagram.com/xalphyn",
+      "handle": "@xalphyn",
+      "url": "https://instagram.com/xalphyn",
       "icon": "instagram",
-      "schema": true,
-      "review": "explicit"
+      "group": "Social",
+      "schema": true
     },
     {
       "name": "Threads",
-      "handle": "@XALPHYN",
-      "url": "https://www.threads.net/@xalphyn",
+      "handle": "@xalphyn",
+      "url": "https://threads.com/@xalphyn",
       "icon": "threads",
-      "schema": false,
-      "review": "inferred"
+      "group": "Social",
+      "schema": true
     },
     {
       "name": "Facebook",
-      "handle": "@XALPHYN",
-      "url": "https://www.facebook.com/xalphyn",
+      "handle": "XALPHYN",
+      "url": "https://www.facebook.com/share/1EaNqSecVt/",
       "icon": "facebook",
-      "schema": false,
-      "review": "inferred"
+      "group": "Social",
+      "schema": false
     },
     {
       "name": "X",
-      "handle": "@XALPHYN",
+      "handle": "@xalphyn",
       "url": "https://x.com/xalphyn",
       "icon": "x",
-      "schema": false,
-      "review": "inferred"
-    },
-    {
-      "name": "SoundCloud",
-      "handle": "@XALPHYN",
-      "url": "https://soundcloud.com/xalphyn",
-      "icon": "soundcloud",
-      "schema": false,
-      "review": "inferred"
-    },
-    {
-      "name": "Audiomack",
-      "handle": "@XALPHYN",
-      "url": "https://audiomack.com/xalphyn",
-      "icon": "audiomack",
-      "schema": false,
-      "review": "inferred"
-    },
-    {
-      "name": "Reddit",
-      "handle": "u/XALPHYN",
-      "url": "https://www.reddit.com/user/xalphyn/",
-      "icon": "reddit",
-      "schema": false,
-      "review": "inferred"
+      "group": "Social",
+      "schema": true
     },
     {
       "name": "Bluesky",
       "handle": "@xalphyn.bsky.social",
       "url": "https://bsky.app/profile/xalphyn.bsky.social",
       "icon": "bluesky",
-      "schema": false,
-      "review": "inferred"
+      "group": "Social",
+      "schema": true
+    },
+    {
+      "name": "Discord",
+      "handle": "Personal profile",
+      "url": "https://discord.com/users/1421188689152970844",
+      "icon": "discord",
+      "group": "Social",
+      "schema": false
     },
     {
       "name": "Substack",
-      "handle": "@XALPHYN",
-      "url": "https://xalphyn.substack.com/",
+      "handle": "@xalphyn",
+      "url": "https://substack.com/@xalphyn",
       "icon": "substack",
-      "schema": false,
-      "review": "inferred"
-    },
-    {
-      "name": "Medium",
-      "handle": "@XALPHYN",
-      "url": "https://medium.com/@xalphyn",
-      "icon": "medium",
-      "schema": false,
-      "review": "inferred"
+      "group": "Social",
+      "schema": true
     },
     {
       "name": "GitHub",
-      "handle": "@XALPHYN",
+      "handle": "@xalphyn",
       "url": "https://github.com/xalphyn",
       "icon": "github",
-      "schema": false,
-      "review": "inferred"
+      "group": "Social",
+      "schema": true
+    },
+    {
+      "name": "Linktree",
+      "handle": "linktr.ee/xalphyn",
+      "url": "https://linktr.ee/xalphyn",
+      "icon": "linktree",
+      "group": "Links",
+      "schema": true
+    },
+    {
+      "name": "Beacons",
+      "handle": "beacons.ai/xalphyn",
+      "url": "https://beacons.ai/xalphyn",
+      "icon": "beacons",
+      "group": "Links",
+      "schema": true
+    },
+    {
+      "name": "BandLab links",
+      "handle": "bnd.link/xalphyn",
+      "url": "https://bnd.link/xalphyn",
+      "icon": "bandlab-links",
+      "group": "Links",
+      "schema": true
+    },
+    {
+      "name": "SoundCloud",
+      "handle": "@xalphyn",
+      "url": "https://soundcloud.com/xalphyn",
+      "icon": "soundcloud",
+      "group": "Music",
+      "schema": true
+    },
+    {
+      "name": "Audiomack",
+      "handle": "@xalphyn",
+      "url": "https://audiomack.com/xalphyn",
+      "icon": "audiomack",
+      "group": "Music",
+      "schema": true
     },
     {
       "name": "Spotify",
-      "handle": "XALPHYN · Spotify user profile",
+      "handle": "Listener profile",
       "url": "https://open.spotify.com/user/31eetw2e45szyglnxccxzgtrd5aa",
       "icon": "spotify",
-      "schema": true,
-      "review": "explicit owner-provided Spotify user profile URL"
+      "group": "Music",
+      "schema": false
+    },
+    {
+      "name": "BandLab",
+      "handle": "@xalphyn",
+      "url": "https://www.bandlab.com/xalphyn",
+      "icon": "bandlab",
+      "group": "Music",
+      "schema": true
+    },
+    {
+      "name": "Bandcamp",
+      "handle": "xalphyn.bandcamp.com",
+      "url": "https://xalphyn.bandcamp.com",
+      "icon": "bandcamp",
+      "group": "Music",
+      "schema": true
+    },
+    {
+      "name": "Boomplay",
+      "handle": "Listener profile",
+      "url": "https://www.boomplay.com/share/shareUser/197444314",
+      "icon": "boomplay",
+      "group": "Music",
+      "schema": false
+    },
+    {
+      "name": "Reddit",
+      "handle": "u/xalphyn",
+      "url": "https://www.reddit.com/user/xalphyn/",
+      "icon": "reddit",
+      "group": "Earlier profiles",
+      "schema": false
+    },
+    {
+      "name": "Medium",
+      "handle": "@xalphyn",
+      "url": "https://medium.com/@xalphyn",
+      "icon": "medium",
+      "group": "Earlier profiles",
+      "schema": false
     }
   ],
-  "social_url_review_note": "Spotify user profile, YouTube and Instagram URLs were explicitly supplied by the owner; other handle-pattern links are owner-review candidates. A Spotify user profile is not an artist release page.",
+  "social_url_review_note": "Profile destinations supplied by the artist or listed on the artist’s public pages. The two earlier handles remain unconfirmed.",
   "pfp_asset": "xalphyn-pfp.webp",
-  "social_preview_asset": "social-preview.png",
+  "social_preview_asset": "icon-512.png",
   "favicon_asset": "favicon.ico",
   "search_engine_setup_note": "Configure site_url or XALPHYN_SITE_URL, or build on Netlify (URL env) to emit canonical URLs and sitemap. No dummy canonical URL is published.",
   "communities": [
     {
       "name": "SynthBeatsWaves",
-      "role": "Music community of artists providing non-copyright tracks",
-      "discord_invite": "https://discord.gg/56uYDjzjAF",
-      "status": "Growing music community sharing creator-friendly tracks; dedicated website coming soon"
+      "role": "Music community and independent label",
+      "discord_invite": "https://discord.gg/22UH8gGYhE",
+      "status": "Archive online. Limited activity planned for 2027."
     },
     {
       "name": "Programming Hub",
@@ -130,10 +186,31 @@
       "started": "2026-08-04",
       "created": "2026-07-28",
       "discord_invite": "https://discord.gg/5tRSK3bShB",
-      "status": "Discord-only developer community; server under maintenance"
+      "status": "Discord only. Limited activity planned for 2027."
     }
   ],
   "medium_articles": [],
   "medium_article_note": "Published Medium story URLs have not been independently retrieved. Add owner-verified story permalinks to medium_articles to display direct cards.",
-  "google_site_verification": "FXvEpDRPbKvmfXgxNOnh-hV_SBQ85dkaPlu-XgmfFho"
+  "google_site_verification": "FXvEpDRPbKvmfXgxNOnh-hV_SBQ85dkaPlu-XgmfFho",
+  "directories": {
+    "MusicBrainz artist": "https://musicbrainz.org/artist/c60cfd9b-b037-4301-8e59-88dca687f906",
+    "MusicBrainz user": "https://musicbrainz.org/user/XALPHYN",
+    "Discogs": "https://www.discogs.com/user/XALPHYN",
+    "Last.fm": "https://www.last.fm/user/XALPHYN",
+    "Genius": "https://genius.com/XALPHYN"
+  },
+  "sbw_socials": {
+    "YouTube": "https://youtube.com/@SynthBeatsWaves",
+    "Instagram": "https://instagram.com/SynthBeatsWaves",
+    "Threads": "https://threads.com/@SynthBeatsWaves",
+    "Telegram": "https://t.me/synthbeatswaves",
+    "X": "https://x.com/SynthBeatsWaves",
+    "GitHub": "https://github.com/SynthBeatsWaves",
+    "Audiomack": "https://audiomack.com/SynthBeatsWaves",
+    "Spotify user": "https://open.spotify.com/user/312uulkap3k73kxtijlc6lft7jq4"
+  },
+  "bass_playlist": "https://youtube.com/playlist?list=PLUBSz3vPIh8X0Tmosxzqx1dnqTEYOIvEv&si=QjfHrHmsOKWYn87u",
+  "channel_profiles": {
+    "Facebook": "https://www.facebook.com/profile.php?id=61591900074272"
+  }
 }

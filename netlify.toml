@@ -1,5 +1,5 @@
 [build]
-  command = "python3 build.py"
+  command = "python3 build.py && python3 verify_site.py"
   publish = "dist"
 
 [[headers]]
@@ -9,3 +9,43 @@
     Referrer-Policy = "strict-origin-when-cross-origin"
     X-Frame-Options = "DENY"
     Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+
+[[redirects]]
+  from = "/faq"
+  to = "/qa/"
+  status = 301
+
+[[redirects]]
+  from = "/articles/release-index/"
+  to = "https://synthbeatswaves.netlify.app/music/"
+  status = 301
+
+[[redirects]]
+  from = "/articles/versions/"
+  to = "https://synthbeatswaves.netlify.app/articles/originals-and-alternates/"
+  status = 301
+
+[[redirects]]
+  from = "/articles/from-neon-dreams/"
+  to = "https://synthbeatswaves.netlify.app/articles/first-summer/"
+  status = 301
+
+[[redirects]]
+  from = "/articles/cinematic-videos/"
+  to = "https://synthbeatswaves.netlify.app/articles/four-cinematic-releases/"
+  status = 301
+
+[[redirects]]
+  from = "/articles/dreamy-souls/"
+  to = "https://synthbeatswaves.netlify.app/articles/dreamy-souls-video/"
+  status = 301
+
+[[redirects]]
+  from = "/articles/community-edits/"
+  to = "https://synthbeatswaves.netlify.app/articles/the-bass-boost-playlist/"
+  status = 301
+
+[[redirects]]
+  from = "/articles/three-platforms/"
+  to = "https://synthbeatswaves.netlify.app/wiki/"
+  status = 301
