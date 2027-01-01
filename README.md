@@ -17,7 +17,7 @@ Netlify builds and verifies the same source. The production domain comes from `s
 ## Updating the archive
 
 - Edit the permanent page titles and summaries in `pages.json`. Their bodies are in `src/pages`.
-- Edit the article collection in `src/stories.txt`. An entry starts with `@@ slug|Category|Title|related-slug,another-slug`. The next line is a summary. Each further line is a paragraph. Use `## Heading`, `> Quotation`, `**emphasis**`, `[text](article-slug)`, `[text](song/title-slug)` or an ordinary link. Keep published slugs stable. The November retrospective stays in its original HTML file and is included through `!archive`.
+- Edit the article collection in `src/stories.txt` and `src/xverse.txt`. An entry starts with `@@ slug|Category|Title|related-slug,another-slug`. The next line is a summary. Each further line is a paragraph. Use `## Heading`, `> Quotation`, `**emphasis**`, `[text](article-slug)`, `[text](song/title-slug)` or an ordinary link. Keep published slugs stable. The November retrospective stays in its original HTML file and is included through `!archive`.
 - Edit questions in `src/faq.txt`. A header such as `@ Fiction|character` sets the category and further reading for subsequent `Question|Answer` lines. Existing question text determines its public fragment identifier.
 - Keep the exact three-line bio in `src/bio.txt` and a human-readable equivalent in the profile template. The canonical portrait is `src/assets/xalphyn-pfp.webp`. The favicon and app icons use this same square picture.
 - The fictional character card lives in `src/pages/persona.html` and the complete character description in `src/persona.txt`. Keep fictional ages and biographical details out of public identity metadata.
@@ -29,3 +29,13 @@ Netlify builds and verifies the same source. The production domain comes from `s
 - Shared layout, search and article rendering live in `ui.py`. The browser handles local bookmarks, search, bio copying and sharing with `src/assets/site.js`. Fonts and brand icons retain their included license and attribution files.
 
 The verification script checks the generated routes, fragment IDs, the bio, character card, asset paths, structured data, form wiring and search entries. It runs offline and makes no submissions.
+
+## MEX and the XVERSE reading path
+
+The order in ui.world_groups drives the chapter links, topic index and MEX entries. The reader shows WHOAMI, status, stack, versions and agents. Each can be opened directly with /xverse/?cmd=versions#console or the corresponding command. Use /xverse/?entry=mirox#console for a subject. All output links point to published pages. There is no shell or model backend.
+
+Keep old routes in ui.MOVED and netlify.toml, old section IDs in ui.SECTION_ALIASES and saved keys in site.js when renaming an entry. The builder writes noindex fallback pages on static hosts. Check both the ordinary build and CONTEXT=deploy-preview.
+
+## Reading offline
+
+Each build creates /downloads/XVERSE.epub from the full persona and the ordered world index. The original portrait is embedded. Links between included chapters work without a connection. Other links go to the public wiki or their original destinations. The verification step checks the package inventory, reading order, XHTML, images and internal link targets. Keep the issue date and metadata in book.py current for future editions.

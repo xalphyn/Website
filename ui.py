@@ -118,9 +118,58 @@ def footer():
     <div class="copy-toast" role="status" aria-live="polite"></div>"""
 
 
+MOVED={'xinx': 'zeox', 'zix': 'mirox', 'zintro': 'zina', 'assistant': 'xino', 'terminal': 'mex'}
+SECTION_ALIASES={'gemma': {'one-language-across-two-versions': 'the-middle-of-the-story',
+           'what-the-boy-made-with-it': 'which-kind-of-language',
+           'where-a-technical-account-has-to-stop': 'the-route-forward',
+           'why-a-second-version-is-revealing': 'a-private-measure-of-progress'},
+ 'mex': {'a-terminal-for-readers': 'try-the-reader',
+         'commands-and-code': 'when-a-command-and-a-request-are-different',
+         'the-interface-he-chooses': 'a-place-for-a-line-of-text',
+         'the-last-word': 'the-place-he-returns-to',
+         'what-comes-out-by-accident': 'the-smallest-question'},
+ 'mirox': {'following-a-request-back-up': 'two-kinds-of-organization',
+           'two-names-for-one-kernel': 'what-the-name-identifies',
+           'what-his-fluency-tells-us': 'a-language-close-to-the-machine',
+           'where-the-kernel-enters-the-picture': 'several-things-at-once',
+           'why-this-detail-matters-to-xalphyn': 'why-he-keeps-going-down'},
+ 'nova': {'the-ordinary-part-of-an-extraordinary-idea': 'the-satisfaction-of-an-uneventful-day',
+          'the-tools-he-reaches-for': 'what-happens-inside-nova',
+          'the-work-behind-the-screen': 'what-happens-inside-nova',
+          'what-the-writer-has-chosen-to-describe': 'the-exception-to-vexa',
+          'where-it-sits': 'the-part-called-mirox'},
+ 'xearch': {'a-question-before-a-page': 'what-he-wants-from-a-search',
+            'a-small-distinction-for-visitors': 'what-visitors-can-search',
+            'privacy-during-a-search': 'his-own-search-engine',
+            'two-jobs-in-one-familiar-action': 'a-search-that-keeps-going'},
+ 'xilo': {'a-local-part-of-his-world': 'from-a-family-to-one-request',
+          'a-tool-he-made-with-another-tool-he-made': 'two-kinds-of-language',
+          'the-organization-of-work': 'work-that-continues-out-of-sight',
+          'what-stays-his': 'work-that-continues-out-of-sight',
+          'what-the-letters-stand-for': 'the-name-inside-the-name'},
+ 'xino': {'a-voice-in-a-quiet-room': 'a-voice-in-a-very-quiet-room',
+          'the-part-he-can-address': 'a-voice-in-a-very-quiet-room',
+          'the-part-that-remains-manual': 'what-he-keeps-for-himself',
+          'what-happens-to-the-work': 'what-happens-after-he-asks'},
+ 'xverse': {'giving-some-work-away': 'what-there-is-to-hear',
+            'looking-outward': 'what-there-is-to-hear',
+            'the-part-of-home-that-travels': 'the-question-that-leaves-the-room',
+            'three-names-at-the-same-desk': 'what-there-is-to-see',
+            'when-he-leaves-the-room': 'the-question-that-leaves-the-room'},
+ 'zeox': {'a-keyboard-he-knows-by-feel': 'three-ways-to-enter-his-work',
+          'a-spare-a-tablet-and-a-phone': 'three-ways-to-enter-his-work',
+          'built-for-this-machine': 'what-he-built-himself',
+          'one-setup-with-two-names': 'start-at-the-desk',
+          'the-main-laptop': 'count-the-screens'},
+ 'zina': {'a-private-person-who-loves-open-software': 'a-closed-window-and-an-open-one',
+          'looking-through-the-browser': 'where-the-search-ends-and-the-reading-starts',
+          'one-program-among-many': 'the-value-of-the-pair',
+          'the-name-and-its-origin': 'two-names-for-one-browser'}}
+
 def read_stories():
     collection={}
-    for entry in (root/'src/stories.txt').read_text().strip().split('@@ ')[1:]:
+    text='\n'.join((root/'src'/file).read_text() for file in ('stories.txt','xverse.txt'))
+    for entry in text.strip().split('@@ ')[1:]:
         head,desc,*lines=entry.strip().splitlines()
         slug,cat,title,related=head.split('|')
         assert slug not in collection
@@ -192,7 +241,7 @@ def reading(slug,title,dek,body,category,related,minutes):
     toc=f'<details class="contents"><summary>On this page</summary><div>{toc}</div></details>'
     nextlinks=''.join(a(article_url(k),stories[k]['title']) for k in related)
     if category in ('XVERSE','Fiction'):
-        nextlinks=a('/xverse/','XVERSE · World index and terminal')+nextlinks
+        nextlinks=a('/xverse/','XVERSE · World index and MEX terminal')+nextlinks
     if slug not in ('about','persona') and category in ('Fiction','Roleplay','XVERSE'):
         nextlinks=a('/persona/','The complete persona')+nextlinks
     # Keep previously shared section URLs working after headings and examples move.
@@ -202,12 +251,20 @@ def reading(slug,title,dek,body,category,related,minutes):
         'private-world': {'three-places-technology-comes-up':'where-the-reader-can-go'},
         'story-world': {'the-difference-between-a-scene-and-a-fact':'what-counts-as-a-detail-of-his-world'}
     }
+    aliases.update(SECTION_ALIASES)
     for prior,new in aliases.get(slug,{}).items():
         tag = f'<h2 id="{new}">'
         assert tag in body
         body = body.replace(tag, tag+f'<span id="{prior}"></span>')
     if slug=='story-world':
         nextlinks+='<a id="two-ways-to-speak-with-the-persona" href="/articles/conversations/#entering-a-scene">Roleplay and fictional scenes</a>'
+    panel=guide_panel(slug)
+    if panel:
+        if slug=='mex':
+            body=body.replace('<blockquote>$ WHOAMI</blockquote>',a('/xverse/?cmd=whoami#console','$ WHOAMI ↗','cmd-link'))
+        # Pause after the opening paragraphs, before the second section.
+        cut=body.find('<h2 ',body.find('<h2 ')+1)
+        if cut>0: body=body[:cut]+panel+body[cut:]
     lead=''
     if slug=='persona':
         lead=(root/'src/pages/persona.html').read_text()
@@ -232,7 +289,7 @@ def reading(slug,title,dek,body,category,related,minutes):
       {lead}<div class="readgrid"><aside>
         <div class="actions">{b('mark','Save article on this device','mark','aria-pressed="false"') if slug not in ('about','persona') else ''}{b('copy-page','Copy link','link')}{b('size','Larger text','type','aria-pressed="false"')}</div>
         {toc}</aside>
-        <article class="prose">{body}
+        <article class="prose">{body}{reading_path(slug)}
         <div class="continue"><h2>Further reading</h2>{nextlinks}{a('/articles/','All articles')}</div></article></div></div>"""
 def story_html(key):
     v=stories[key]
@@ -276,45 +333,123 @@ def writings():
         </article>"""
     return markup
 world_groups=[
-    ('The room',[
-        ('xverse','XVERSE','World inside NOVA','world'),
-        ('room','The room','Closed curtains and screen light','home'),
-        ('xinx','XINX','The setup · also called MAX','max hardware setup laptop'),
-        ('headphones','Headphones','Music and NAVJAXX','music navjaxx'),
+    ('The boy',[
+        ('whoami','$ WHOAMI','Who is XALPHYN XINO?','identity who'),
+        ('xverse','XVERSE','The computer and his imagination','world'),
+        ('avatar','Avatar','The face of the identity','portrait pfp'),
+        ('cyber-psycho','Cyber-psycho','What the nickname means','obsession cyberpsycho'),
+        ('self-reliance','Self-reliance','Why he builds everything himself','independence self build alone'),
+        ('character','The character','His life away from the keyboard','persona'),
+        ('signature','The silent era','The words he lives by','bio motto'),
+    ]),
+    ('His room',[
+        ('room','The room','Closed curtains and screen light','home apartment'),
+        ('private-world','At the screen','The work he keeps to himself','secrets'),
+        ('attention','Attention','The cost of staying absorbed','focus adhd'),
+        ('headphones','Headphones','Synthwave and NAVJAXX','music navjaxx'),
+        ('receiving-care','Receiving care','What happens when someone helps','help kindness'),
+        ('coffee','Coffee','A few minutes of quiet','solitude'),
+        ('curiosity','Curiosity','What keeps him learning','questions'),
+    ]),
+    ('Hardware',[
+        ('zeox','ZEOX','His entire setup','hardware setup desk'),
+        ('max','MAX','The PC at the center','computer pc desktop'),
+        ('displays','Two LED displays','The screens connected to MAX','led monitors display screens'),
+        ('laptop','Laptops','The connected laptop and the spare','laptops ram storage backup'),
+        ('tablet','Tablet and pen','His journal and a dedicated OS','tab pen stylus journal'),
+        ('phone','Phone','His own mobile OS and music','mobile smartphone'),
     ]),
     ('The system',[
-        ('nova','NOVA','His operating system','os system'),
-        ('zix','ZIX','The kernel · short for ZIXEN','zixen kernel'),
-        ('terminal','Terminal','The command line','cli shell binary assembly'),
-        ('foss','FOSS','Free and open-source software','opensource'),
+        ('nova','NOVA','The operating system','os system'),
+        ('mirox','MIROX','The kernel beneath NOVA','kernel'),
+        ('machine-code','Assembly & binary','How he wrote NOVA and MIROX','assembly binary asm'),
+        ('mex','MEX','His favorite terminal','terminal cli shell'),
+        ('everyday-tools','Everyday tools','Software he writes for himself','tools software apps'),
     ]),
     ('The web',[
-        ('zintro','ZINTRO','Privacy-focused browser','browser z-internet'),
-        ('xearch','XEARCH','His search engine','search engine'),
+        ('one-search','One search','From a question to the kernel','walkthrough journey'),
+        ('zina','ZINA','His browser, also called ZINTRO','browser zintro z-internet'),
+        ('xearch','XEARCH','X-Search, his private search engine','x-search search engine'),
+        ('anonymity','Anonymity','Why he wants to leave no trace','privacy'),
     ]),
-    ('Code and AI',[
-        ('gemma','GEMMA','Second version of NEO','neo language code'),
-        ('xilo','XILO','His local family of models','llm models ai'),
-        ('assistant','Assistant','Voice, text and background agents','agents agent voice'),
+    ('His language',[
+        ('language','Three versions','The history of his programming language','code programming languages'),
+        ('neo','NEO','01 · A first attempt','v1'),
+        ('gemma','GEMMA','02 · The work of debugging','v2'),
+        ('vexa','VEXA','03 · The language he uses now','v3'),
     ]),
-    ('The boy',[
-        ('name','XALPHYN XINO','How he got his name','xalphyn xino'),
-        ('attention','Attention','Concentration and social anxiety','focus'),
-        ('coffee','Coffee','A few minutes of quiet','solitude'),
-        ('character','The character','His life away from the keyboard','persona'),
+    ('Local AI',[
+        ('xino','XINO','His personal AI assistant','assistant voice'),
+        ('xilo','XILO','His family of language models','llm models ai'),
+        ('agents','Agents','The work XINO coordinates','agent reports tasks'),
+    ]),
+    ('Origins',[
+        ('story-world','The fiction','The boundary between stories and roles','fiction'),
+        ('name','XALPHYN XINO','How he got his name','xalphyn surname'),
+        ('creator-and-character','The creator','The life he imagines for the boy','creator writer'),
+        ('arch-linux','Arch Linux','What inspired NOVA','arch linux'),
+        ('foss','FOSS','Free and open-source software','opensource'),
+        ('human-creativity','Human creativity','The author’s approach to AI','creativity'),
     ]),
 ]
+atlas=[(key,label,number,group) for number,(group,items) in enumerate(world_groups,1)
+       for key,label,_,_ in items]
+# A local field guide on each chapter. The current term stays highlighted and
+# each related item links directly to its own article, even without JavaScript.
+guide=[
+    ('whoami','Identity',('whoami','xverse','cyber-psycho','self-reliance','name')),
+    ('status','At his desk',('zeox','max','displays','laptop','tablet','phone')),
+    ('stack','Inside MAX',('mirox','nova','machine-code','mex','everyday-tools')),
+    ('stack','A search',('one-search','zina','xearch','vexa','anonymity')),
+    ('versions','Language history',('language','neo','gemma','vexa')),
+    ('agents','Local AI',('xilo','xino','agents')),
+    ('ls','Inspiration',('arch-linux','foss','creator-and-character')),
+]
+def guide_panel(slug):
+    matches=[r for r in guide if slug in r[2]]
+    if not matches:return ''
+    command,heading,topics=matches[-1]
+    details={key:(name,detail) for _,items in world_groups for key,name,detail,_ in items}
+    rows=''
+    for key in topics:
+        name,detail=details[key]
+        if key=='whoami':name='WHOAMI'
+        label=f'<b>{h(name)}</b><span>{h(detail)}</span>'
+        rows+=f'<div aria-current="page">{label}</div>' if key==slug else f'<a href="{article_url(key)}">{label}</a>'
+    return f"""<nav class="field-guide" aria-label="Related XVERSE articles">
+    <div class="guide-head"><span>{h(heading)}</span>{a('/xverse/?cmd='+command+'#console','MEX  $ '+command.upper()+' ↗')}</div>
+    <div class="guide-body">{rows}</div></nav>"""
+
+
+def reading_path(slug):
+    for i,(key,label,number,group) in enumerate(atlas):
+        if slug==key:
+            nav=a('/xverse/#group-'+str(number),f'XVERSE / {group}')
+            nav+=a('/xverse/?entry='+key+'#console','Open in MEX')
+            if i+1<len(atlas):
+                after,title,_,_=atlas[i+1]
+                nav+=a(article_url(after),'Next · '+title+' →')
+            else:nav+=a('/xverse/','Back to the index ↑')
+            return f'<nav class="chapter-path" aria-label="XVERSE reading order">{nav}</nav>'
+    return ''
 
 def world_index():
-    result=''
+    links=''.join(a('#group-'+str(i),group) for i,(group,_) in enumerate(world_groups,1))
+    result=f'<nav class="world-jump" aria-label="World index sections">{links}</nav>'
     for number,(group,items) in enumerate(world_groups,1):
-        result+=f'<section class="world-part"><h3><span>{number:02}</span>{h(group)}</h3><div>'
+        result+=f'<section class="world-part" id="group-{number}"><h3><span>{number:02}</span>{h(group)}</h3><div>'
         for key,label,detail,aliases in items:
             url=article_url(key)
             result+=(f'<a href="{url}" data-subject="{key}" data-alias="{h(aliases)}" data-description="{h(stories[key]["desc"])}">'
                      f'<strong>{h(label)}</strong><span>{h(detail)}</span>{icon("arrow")}</a>')
         result+='</div></section>'
+    result+=f'''<div class="offline-edition" id="offline">
+       <img alt="" src="{avatar}" width="90" height="90" loading="lazy">
+       <div><span class="eyebrow">Offline edition · EPUB</span><h2>Take XVERSE with you</h2>
+       <p>The full persona and {len(atlas)} linked chapters in one book. Open it in your favorite ebook reader.</p></div>
+       <a class="btn white" href="/downloads/XVERSE.epub" download="XVERSE.epub">{icon("book")}Download EPUB</a></div>'''
     return result
+
 
 def menu_pages():
     return {
@@ -333,7 +468,7 @@ def fragment(page,host):
     if slug.startswith('articles/'):return story_html(slug.split('/')[1])
     s=(root/'src/pages'/page['src']).read_text()
     if slug=='persona':
-        return reading('persona','The XALPHYN Persona','At fifteen, XALPHYN XINO lives in a room lit only by his screens. The world inside them is almost entirely his own work.',persona,'Fiction',['character','creator-and-character','attention','coffee','room','private-world','story-world'],max(1,round(len(plain(persona).split())/210)))
+        return reading('persona','The XALPHYN Persona','At fifteen, XALPHYN XINO lives in a room lit only by his screens. His world reaches from the computer in front of him to the storm of ideas in his head.',persona,'Fiction',['character','creator-and-character','attention','coffee','room','private-world','story-world'],max(1,round(len(plain(persona).split())/210)))
     if slug=='about':
         s=s.replace('{{SBW}}',sbw)
         return reading('about','About XALPHYN','A digital identity, a fictional boy and a music project that began with one video in July 2025.',s,'About me',['digital-identity','artist','character','person-behind-xalphyn','plans-2027'],max(1,round(len(plain(s).split())/210)))

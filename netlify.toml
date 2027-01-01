@@ -49,3 +49,33 @@
   from = "/articles/three-platforms/"
   to = "/articles/three-channels/"
   status = 301
+
+[[redirects]]
+  from = "/articles/xinx/"
+  to = "/articles/zeox/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/articles/zix/"
+  to = "/articles/mirox/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/articles/zintro/"
+  to = "/articles/zina/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/articles/assistant/"
+  to = "/articles/xino/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/articles/terminal/"
+  to = "/articles/mex/"
+  status = 301
+  force = true

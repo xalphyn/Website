@@ -1,0 +1,515 @@
+@@ xverse|XVERSE|XVERSE, the world on both sides of the screen|whoami,cyber-psycho,zeox,mex,creator-and-character,room
+The room is dark except for the screens. Inside the computer is a world XALPHYN built. Inside his head, he is still building it.
+## The question that leaves the room
+XALPHYN has a habit that explains the size of his world better than any inventory could. When he has to leave his room, he takes his phone so he can keep listening to music. His computer stays behind. The thought he was following can go on for as long as he likes.
+**XVERSE** is the name for all of it. It holds what exists on his computer and the imaginative storm of technical ideas he lives with. Some of those ideas are precise enough to have names, a purpose and a place on a machine. Others still belong entirely to thought. He spends his life moving between the two.
+The difference is easiest to feel in a question. There is the instant something about a program catches his interest. There is the stretch of time in which he turns it over in his mind. There is the first movement of his hands toward the keyboard. By the time a second person could see a word appear on the screen, XALPHYN may have traveled a considerable distance. XVERSE begins before that first word.
+## What there is to see
+[Two LED displays](displays) belong to the main PC, [MAX](max). A [laptop](laptop) is connected to it. There is a [tablet](tablet) he writes on with a pen, a [phone](phone), a spare laptop and the headphones he wears while he works or listens to synthwave. He calls the setup [ZEOX](zeox). In either of the homes his writer has imagined for him, the windows stay closed and the curtains drawn.
+On the computer he runs [NOVA](nova). He made the operating system and its kernel, [MIROX](mirox). A simple way into the rest of this world is to follow [one search](one-search). The browser he opens is [ZINA](zina). The search engine that takes his question is [XEARCH](xearch). He built both in [VEXA](vexa), the final version of a language he invented. To get there he went through two earlier versions, [NEO](neo) and [GEMMA](gemma).
+Even before he reads the answer to his question, he has used the results of a whole history of questions he once asked himself.
+## What there is to hear
+He likes the command line best. His terminal is called [MEX](mex). He can spend hour after hour working through it, his hands exceptionally sure of where to go next. Behind the work he is doing himself, [XINO](xino) can direct smaller agents and bring the results back to him. He can give the assistant an instruction in his own voice. He can also spend the whole time entirely silent.
+There may be a track playing in his headphones. His favorite synthwave artist is [NAVJAXX](headphones). Sometimes the music is his own. A great deal of what could sound busy, loud or complicated from inside his experience makes almost no demand on the ears of a person standing at the door.
+## The unfinished part
+The boy has a precise idea of what he wants a piece of software to do. Ask the larger question of what he wants to do with his life and the certainty runs out. This is one of the most important things his creator has said about him. XALPHYN is fifteen. He has the ability to build things his writer can only dream of building, and he is still unsure what any of it adds up to for him.
+He likes being alone. He is also capable of deep loneliness. The same place can be a delight to return to and a hard place to be still in. [The few minutes he sometimes spends with a coffee](coffee) tell us something about XVERSE that a tour of the software would miss.
+## A way in
+The author’s image for this digital existence is a **glitch**. For a moment the boy is easy to see. Then his attention is elsewhere, in a world whose details only he can follow. The question at the entrance to the [interactive index](/xverse/) is the one that follows him from the keyboard into his private thoughts.
+> $ WHOAMI
+[What can a computer tell him about who he is?](whoami)
+
+@@ whoami|XVERSE|$ WHOAMI|name,signature,cyber-psycho,xverse,mex,xino,character
+The name comes back immediately. The boy at the keyboard still has to live with the question.
+## One word the machine can give him
+Type **whoami** in a terminal and the answer usually fits on a single line. It gives you the user name for that session. In the [MEX reader](/xverse/#console), the answer is **XALPHYN XINO**, with a link to his full profile. It is a remarkably small question for a boy who has written an entire operating system. It is also the question that takes the longest to answer once he looks away from the prompt.
+The first answer is easy. His name is [XALPHYN](name). XINO is the optional surname his creator invented for profiles that required two names. The full form is XALPHYN XINO. Inside the boy’s computer, [XINO](xino) has a second use as the name of his assistant. Someone looking at those two uses needs only one piece of context. Are we talking about the person giving the instruction or the assistant carrying it out?
+## The answer on the card
+The [fictional character](character) is a fifteen-year-old boy, 180 cm tall, with messy black hair, dark eyes and a preference for black clothes. He uses he/him. His profile also gives the playful digital pair [HTTP/HTTPS](/persona/#name-age-and-pronouns). Even a joke about himself comes out in the language of the web.
+The [public card](/profile/) answers a different version of the question. It carries the original portrait, the universal bio, the artist credit and the name of the music community he founded. A listener looking for the person credited on a video can find exactly what they need there. The boy sitting alone at his machine would have a very hard time introducing himself with a list like that.
+## Everything he could say
+He could describe what it took to get from [NEO](neo) to [VEXA](vexa). He could explain why he chose to build a browser and a search engine separately. He could spend a long time on the work underneath [NOVA](nova), down to individual machine instructions. In the privacy of his own mind he is capable of following all of it with ease.
+Instead, his first impulse is to keep quiet. He rarely speaks unless there is a reason to answer. When somebody needs something, what matters to him is whether they got the help they needed. The small amount that escapes about him is often accidental. A technical word turns up in a sentence about something else. A joke gives away where his mind was just before someone interrupted him.
+His writer gave him a line that fits the distance between everything he could say and how little he chooses to say.
+> My Existence is My Silent Era
+## What he cannot give the machine
+He can decide what to build next. He can ask [XINO](xino) to organize an extraordinary amount of work. The assistant understands his intentions with a precision the writer has made almost absolute. All of that still leaves the question of what he wants his life to be.
+This uncertainty is part of the character as he stands. There is no appointed destination at the end of the work, no career waiting to give his hours their meaning. He knows the pleasure of understanding something that occupied him. He knows what it feels like to put his headphones on and hear a piece of music he loves. On some days those are the answers he has.
+## The person who chose the name
+Outside the fiction, an anonymous creator chose a name he could use to make things public while living privately. He shares the boy’s curiosity. He is still learning how to make things that, for XALPHYN, are already ordinary parts of a working computer.
+The most personal connection between them may be that both want the freedom to do the work quietly. [The life he gave XALPHYN](creator-and-character) is the writer’s account of that wish. [The room](room) is where it becomes a story.
+
+@@ cyber-psycho|Fiction|The quiet of a “cyber-psycho”|attention,curiosity,coffee,signature,whoami,headphones
+“Cyber-psycho” is the creator’s shorthand for the sheer intensity of XALPHYN’s life with technology. The person at the center of it can be almost impossible to hear.
+## A loud word for a very quiet boy
+There is a distance between the force of the nickname and the first impression XALPHYN is likely to make. He looks down. He takes up as little space as he can. He is so reluctant to be watched that, given a choice between asking another person to move and sliding his own chair all the way to the wall, he will move the chair.
+The intensity is on the other side of the screen and in his head. His creator calls him a **cyber-psycho** in the vocabulary of this fiction. The word describes the almost unimaginable extent of his fixation on technology. It carries no clinical meaning here. The writer has given him a gentle temper, a deep respect for other people’s boundaries and an extraordinary reluctance to cause anyone discomfort.
+## How much he can give a single thought
+A question about the web has a way of leading somewhere else for XALPHYN. A page involves a browser. Finding the page involves search. Making either of those tools gives him reason to think about the language he writes them in. Eventually the question can reach the system that runs the code. He enjoys following the connections far enough to make every part himself.
+The writer has taken that urge to its furthest possible conclusion. XALPHYN has built the applications, the language, the operating system and the kernel. He still sits down to learn. The most important word for understanding his obsession might be **still**. Being able to do something has never made him lose interest in how it works.
+It can be enough to use something he likes. He can be as thoroughly absorbed in listening to a synthwave track as in the work of [writing his own software](everyday-tools). Both experiences can put him out of reach of a person standing just a few steps away.
+## A life without an off switch
+The character’s day runs to a fictional extreme. He never sleeps. He can work through exhaustion, change to something that occupies him differently and continue. His eyes may show the dark circles that come with the way his author draws this life. The curtains keep the daylight out. With the screens on, the room can look much the same at any hour.
+There is a cost to how little attention he pays to his own needs. He loves the solitude he chose and sometimes cries in it. The smallest comfort he allows himself can be a drink, something to eat or a piece of technology he wanted. The [coffee article](coffee) follows one of those pauses and the more difficult feelings around it.
+The part of the dream his creator returns to is the freedom to learn and build. The loneliness and exhaustion are difficulties the boy lives with. He would deserve the same patience he gives to someone else on a difficult day.
+## What happens when he notices someone
+His absorption can be complete enough for him to miss an arrival altogether. Once he notices, it becomes remarkably difficult for him to disregard even a small sign that the other person might need something. The boy who was unreachable a moment ago may now be thinking almost exclusively about how to make room for them.
+He remains intensely shy. He can apologize for taking up time he was freely given. He may thank someone repeatedly for a favor so small that they barely registered doing it. His technical confidence has very little influence over how secure he feels as a person. [The full portrait](/persona/) follows that difference down to the position of his feet.
+## The glitch
+He has no settled answer for what to do with his life. He exists quietly, almost flickering at the edge of view, while a storm of technical thought keeps going. **Glitching** is the writer’s image for that feeling. There is no event in his past that the reader has to invent to explain it. What the boy lives with now is enough.
+[Why he builds everything himself](self-reliance) follows that intensity from his journal to the smallest instructions on his PC. The private name for the storm is [XVERSE](xverse). The question he can put to a terminal is [WHOAMI](whoami).
+
+@@ zeox|XVERSE|ZEOX, the complete setup|max,displays,laptop,tablet,phone,room,xverse
+MAX is the computer. ZEOX is everything XALPHYN has brought together around it, from the two LED displays to the pen he uses to write.
+## Start at the desk
+The center of the setup is a personal computer called [MAX](max). It has **two LED displays**. A [laptop](laptop) is connected to the PC. There is also a tablet with a pen, a phone and a backup laptop kept in reserve. His keyboard and mouse are the equipment his hands know best. A pair of black headphones lets him disappear into a piece of music without filling the room with sound.
+**ZEOX** is the name for that whole arrangement. The distinction between ZEOX and MAX is easiest to see in the tablet. XALPHYN can put down the mouse, take up his pen and write in his journal. He is still using part of ZEOX even though the operating system under the pen is one he built for a different device.
+The setup belongs in [his personal room](room). It can be a room in his own home or in an apartment. In the apartment setting he moves to preserve his anonymity. His private combination of equipment and software gives him something familiar to return to even if the walls around it have changed.
+## Count the screens
+There are two LED displays **for the PC**. The laptop brings its own screen into the room. The tablet and phone have screens of their own too. The number two answers a question about the monitors attached to MAX. The wider setup holds several different surfaces for reading, writing and listening.
+They matter to the atmosphere as much as to the inventory. He keeps the windows shut and the curtains drawn. His screens provide the only light. A person could describe the room very accurately by describing the things he uses, because those are also the things by which anything else in the room can be seen.
+## Three ways to enter his work
+At MAX he has [MEX](mex), the terminal he loves, and [NOVA](nova), the operating system he built on [MIROX](mirox). He can work directly with commands or direct [XINO](xino) to take care of some of the organization. His two displays give visible work room alongside the other things going on inside the machine.
+The [tablet](tablet) has a different purpose. He uses it with a pen for journaling. A great deal of the world his creator describes moves at the speed of a technical thought. Here the movement is the much more familiar one of a hand making a mark.
+The [phone](phone) is the piece he specifically takes with him when he has to leave. It carries the music that keeps his thoughts close to his own world. The boy can be physically away from the desk while still occupied by the same question.
+## What he built himself
+The writer is very particular about the software. XALPHYN made the system for his PC, the system on the tablet and the one on his phone. He made the tools he uses every day, including the [browser](zina) and [search engine](xearch). He even developed the [language](language) in which he builds his applications.
+Each device gives that decision a different texture. The computer can ask everything he knows about low-level programming. The tablet asks whether he can make something he wants to write on. The phone asks whether the experience he likes having in his room can travel with him. ZEOX is the collection of his answers.
+## An inventory and a world
+If he put his phone down beside the keyboard, you could point to most of ZEOX from the same spot. Try to do the same thing with [XVERSE](xverse) and you would leave out everything he is still turning over in his mind. The equipment is the most visible part of his world.
+The [MEX terminal](/xverse/?cmd=status#console) has a short version of this inventory. Select a component there to follow it into its own article.
+
+@@ max|XVERSE|MAX, the main computer|zeox,displays,laptop,nova,mex,xino
+The name MAX belongs to a particular machine. It is the PC at the center of ZEOX, connected to a laptop and two LED displays.
+## The machine in front of him
+If someone were trying to draw the setup from a description, MAX would be the place to begin. Give the PC [two LED screens](displays). Connect the [laptop](laptop). Put the keyboard and mouse where the boy can reach them. You have the central relationships of his setup, even before deciding anything about the shape of the room.
+The name matters because he has more than one computer. **MAX** identifies the main PC. **[ZEOX](zeox)** reaches beyond it to the other devices he keeps around him. The distinction leaves room for a tablet or a phone to have its own operating system and still belong to the same setup.
+The numbers that sometimes accompany a description of the equipment, 128 GB of RAM and 10 TB of storage, belong to the laptop. The main PC has a name and a clear role. Its processor, memory and storage figures remain open.
+## Where NOVA runs
+The boy made [NOVA](nova) for his own equipment. On MAX, the ordinary things he wants to do depend on a remarkably personal chain of work. The environment he uses runs on [MIROX](mirox), a kernel he also wrote. He has the low-level knowledge to work with assembly and binary. He enjoyed using it to make the system he would sit in front of every day.
+It makes a difference that the writer calls the result stable. Imagine how often XALPHYN would have to give up a thought if the system beneath his work kept demanding his attention. What he wanted from his own computer was the freedom to stay with an idea until he decided to turn to something else. NOVA gives him that freedom.
+## Who decides what gets his attention
+There is a lot a person looking only at the two displays could miss. A [family of models](xilo) runs locally. His assistant [XINO](xino) can take an instruction, assign work to smaller agents and bring reports back to him. Some of the work exists in precisely that form because he wants it to go on while he is busy with something else.
+What he chooses to do with his own hands is equally revealing. He loves the terminal. He enjoys the quick, exact movements involved in using a familiar keyboard and mouse. Delegating a piece of work can free him to spend more time doing something just as difficult himself, simply because that is the part that fascinates him.
+## A familiar place to be uncertain
+At MAX he can tell the system what he wants with extraordinary precision. His creator imagines an assistant so well matched to him that it understands exactly what he means. Yet he can stay at this computer all day without knowing what he wants to do with the rest of his life.
+That contrast belongs near the center of any portrait of the boy. There is one place where almost everything responds the way he expects it to. Outside that place, even a small amount of attention from another person can leave him unsure how to hold himself. [His character profile](/persona/) puts those two kinds of experience side by side.
+## Names at the prompt
+The prompt in the [interactive index](/xverse/#console) pairs XALPHYN with MAX. It is a compact way to show the boy and the machine together. Ask **whoami** for the character. Ask **cat max** for the computer. Ask **status** for the whole setup.
+
+@@ displays|XVERSE|Two displays in a dark room|room,max,zeox,attention,headphones,tablet
+The two LED displays connected to MAX do double duty. They give XALPHYN room to work and, with his other screens, provide the light he lives by.
+## Why the count is two
+The main PC has **two LED displays**. Both are part of the workstation XALPHYN uses in his personal room. His laptop is connected to the same PC, and the screen built into the laptop is counted separately. The distinction is worth keeping if you are picturing the room from the equipment list. Start with two displays for [MAX](max), then bring in [the laptop](laptop).
+There are a few other sources of screen light in [ZEOX](zeox). The tablet comes into use when he wants to write with his pen. The phone is the device he takes outside for music. Each one belongs to the same personal setup. The pair of displays belongs specifically to the PC.
+## The only light he leaves on
+The windows stay closed. Curtains cover them. XALPHYN keeps the room dark enough that his screens are the only source of light. That gives a change on a screen a second effect. The light reaching his face, his hands and the immediate space around him changes along with the thing he is looking at.
+The [monochrome portrait](avatar) gives readers a reference for the boy in that light. Messy black hair falls across his forehead. He wears dark clothes. He likes dark interfaces and black backgrounds. The author leaves the arrangement of the furniture and the view beyond the curtains to the imagination. The relationship between him and the screens is much more precise.
+## What can fit in a glance
+Two screens give him room to see more than one piece of work without putting one away. A question in [ZINA](zina) and a line in [MEX](mex) make an easy illustration. He could look from the material he is reading to the thing he is working on and back again. Either program can be the one that holds his attention.
+There is no fixed assignment of a left or right display. What matters is the difference between having work available to glance at and having to be responsible for every part of it at once. His [agents](agents) can be occupied with work that needs no place on either display until [XINO](xino) reports back.
+## What the screens leave out
+The boy is capable of missing the entrance of a person who is physically close to him. Being able to see several things at once on a desk says very little about what has reached his attention. The question he is following can take up nearly all the space there is.
+His writer gives the name [XVERSE](xverse) to a world large enough to include those thoughts. The displays let a small part of that world become visible. The rest can keep moving in the dark, even during the stretches when his hands are still and all he is doing is listening to a track.
+
+@@ laptop|XVERSE|The connected laptop and the spare|zeox,max,displays,phone,arch-linux
+Alongside MAX is a laptop with about 128 GB of memory and 10 TB of storage. XALPHYN also keeps a second laptop in reserve.
+## A place beside MAX
+The laptop is connected to [MAX](max), the main personal computer. It has its own place in the description of the boy’s life. Before you know anything about his software, the image of someone bent over a laptop and so absorbed that the rest of the room has gone away tells you a great deal about what it is like to be near him.
+In the full picture, the laptop shares that room with the PC and [its two displays](displays). The boy can be using a laptop while the center of his wider setup remains MAX. The word [ZEOX](zeox) takes in the whole arrangement. The account specifies the connection and leaves the physical method of connecting the machines open.
+## Memory and storage
+The writer gives the laptop **about 128 GB of RAM** and **10 TB of storage**. Those numbers describe two different wishes for the machine. He wants space for the things he is occupied with now, and a great deal of room for the things he wants to keep.
+RAM holds information the computer is actively using. Storage lets him keep work beyond the session in which he made it. A boy who can spend a very long time following one idea and then find several new ones in the process has a use for both kinds of space. The writer is particularly interested in the freedom to keep whatever he wants.
+The capacities belong to the connected laptop. They give no particular specification for the main PC or the spare. The scale of the [models](xilo) in the story is part of the author’s imagination. It would take a different kind of description to establish how a particular model performed on a particular machine.
+## A second machine put away
+There is also a backup laptop. The author describes it as stored. It is easy for this quieter piece of equipment to disappear from a picture of the desk, precisely because keeping it in reserve is its purpose.
+A spare computer and a copy of someone’s work are different things. The account establishes that he has the extra machine. It leaves open what is on it, how it is configured and when he might need it. That gives the writer room to bring the spare into a later description without assigning a past failure to the boy.
+## The laptop outside the fiction
+There is another laptop in the history of the XALPHYN identity. It belonged to the anonymous creator. On it he built his own environment around [Arch Linux](arch-linux), his first Linux distribution. He later had to wipe that laptop.
+The two accounts share a desire to have a computer that feels entirely personal. They belong to different people. The writer has been learning how to shape an environment for himself. His fictional character already has the knowledge to make the whole system. That distance between them is one reason [the setup means so much to him](creator-and-character).
+
+@@ tablet|XVERSE|The journal, the pen and the tablet|phone,zeox,room,mex,creator-and-character
+XALPHYN made an operating system for the tablet he journals on. One of the most personal things he does with it still begins with a pen.
+## A different movement of the hand
+Most of what the writer tells us about XALPHYN’s hands has to do with speed and precision. The boy has an extraordinary command of a keyboard and mouse. He can express an idea in terms close to the machine itself. Then there is the small detail of the **pen**.
+He uses it with his tablet for journaling. Making a written mark is a different way of taking a thought out of his head and giving it a form he can see. The hand that can move unerringly between keys has another use here. The person who will read what he writes can be the same person who is writing it.
+That matters to a boy who finds it very difficult to tell anyone about himself. Journaling gives him a place for words without requiring him to begin a conversation. There is no one waiting at the other end for him to give a better answer.
+## His own system under the page
+He built the operating system the tablet runs. The creator has specifically put software of XALPHYN’s own underneath the activity of writing. It is a small but telling extension of the ambition behind [NOVA](nova). He wants the things he makes to be present in the parts of his life he cares about, including the quiet ones.
+The name NOVA belongs to the system described for his PC. The tablet has its own system, as does [the phone](phone). The writer has given those devices a purpose before giving their systems separate names. The journal is one of the clearest examples of what the boy wants a device to be for.
+There is a lovely difference in scale here. The work involved in making an operating system reaches all the way down to the behavior of a computer. The result he wants on this particular device can be as intimate as moving a pen across a page.
+## What remains on the page
+The creator has shared the existence of the journal. Its entries remain private. There are no quoted diary pages in the public story, and the reader is free to leave the pen in his hand without deciding what he has just written.
+The distinction is particularly important in a portrait that also includes solitude and [difficult nights](coffee). The journal belongs to all of his life. The writer has given no particular subject, schedule or mood to the act of writing in it. The fact that the boy keeps a journal already tells us something about how many ways he has to occupy his thoughts.
+## A place in XVERSE
+In [MEX](mex), a line of text can make something happen. With [XINO](xino), words can give another part of the system a task. Here a line can simply be a line he chose to put on a page. The tablet earns its place in [ZEOX](zeox) by making room for that difference.
+The author’s definition of [XVERSE](xverse) includes the things the boy imagines as well as the things he builds. Between an idea in his head and a mark made with the pen, those two parts of his world come very close together.
+
+@@ phone|XVERSE|The phone that leaves the room|headphones,tablet,zeox,xverse,room
+The phone has an operating system of its own. The reason he takes it with him is much simpler. He wants the music to keep playing.
+## The exception
+XALPHYN would be quite content to spend years in his own room. Going outside rarely appeals to him. When he does have to go, there is one thing the creator is certain he will take. It is the phone he usually keeps among the other devices in [ZEOX](zeox).
+The reason he reaches for it tells us something rather precise about his priorities. He wants to carry on listening. A track gives him a way to stay with his thoughts while the world around him changes. The simple act of taking a phone along lets the writer show how much of the boy’s private life can continue without the desk.
+## A system small enough to carry
+The phone runs its own operating system. XALPHYN’s habit of building the tools he uses extends to the device he carries with him. Beside the system he made for the [journaling tablet](tablet), this is the clearest sign that the wish to make a personal computing environment reaches beyond the PC.
+The creator describes the phone through its place in the boy’s routine. He has left the system’s name, its internal design and its relationship to [MIROX](mirox) open. The one system whose kernel has a name in this account is [NOVA](nova) on the main setup. That leaves the writer free to develop the smaller devices on their own terms.
+## What a track can carry
+Music can keep a thought going without asking him to explain it. He might have been listening because the sound interested him in its own right. He might have put it on when he was exhausted with a piece of work. In either case the music can still be there when he leaves the light of his screens.
+He wears dark headphones. [NAVJAXX is his favorite synthwave artist](headphones), a preference he shares with the person behind the identity. He can also make synthwave himself. The writer leaves the choice of what is playing on a particular occasion with the boy.
+The detail is easy to misunderstand if we picture XVERSE as a single application. Closing a computer would be enough to leave an application behind. The imaginative part of XVERSE goes on wherever his thoughts go. In the brief stretch between his room and wherever he has to be, the phone helps him keep that part close.
+## Two different stories about a phone
+In the public [music history](publishing-gaps), a phone also has an important role. The anonymous creator did much of the practical work of editing and publishing on a smartphone. At the end of 2026 he considered what he could make in [BandLab](bandlab) while his laptop was unavailable.
+In the fiction the phone has a story of its own, written around a listener who wants to remain in his own head a little longer. Both accounts say something about the place technology can have in an ordinary day. Only one of the phones belongs to the boy who built ZEOX.
+
+@@ nova|XVERSE|NOVA, the operating system he lives with|mirox,machine-code,arch-linux,max,mex,everyday-tools
+NOVA is XALPHYN’s operating system for his main setup. He built it around MIROX and made it stable enough to disappear into his everyday life.
+## The satisfaction of an uneventful day
+There is a particular kind of success the creator imagines for NOVA. The boy can sit down, put on his headphones and spend a very long time absorbed in something that has nothing to do with maintaining an operating system. The system runs smoothly. He has the room to think about whatever brought him to the computer.
+He also knows how it works. If the operating system itself becomes the thing that fascinates him, he can follow that interest all the way to the instructions underneath it. For XALPHYN the freedom to use something without thinking about it and the freedom to think about it as deeply as he likes are equally important.
+He made **NOVA** for his own setup, [ZEOX](zeox), with [MAX](max) at the center. His measure of success is unusually personal. The person who has to live with every decision he made is the person who made it.
+## The part called MIROX
+NOVA runs on [MIROX](mirox), the kernel XALPHYN built. The kernel is the part of the operating system responsible for managing the machine’s resources and mediating access to its hardware. The operating system as a whole gives him the environment in which the things he wants to use can run.
+Follow a moment of work down through those layers. The boy types at his terminal. A program needs memory and time on the processor to respond. Other work is already going on. Something has to make it possible for those activities to share one computer and for information to reach the display. That is the territory in which the kernel works. The moment can feel very simple to the person at the keyboard.
+The author gives XALPHYN responsibility for both the kernel and the wider system. A person could spend years making one program that runs in this environment. The boy has also made the environment that program depends on.
+## The exception to VEXA
+Most of the software people can name in his world leads back to [VEXA](vexa), the final version of his programming language. NOVA and MIROX are the two important exceptions. XALPHYN used **assembly and even binary** in making them. He approached that work with the easy enjoyment someone else might bring to a familiar hobby.
+[The low-level work](machine-code) is where the author lets the boy’s abilities go furthest. He has enough fluency to treat the instructions a computer works with as an ordinary medium for thought. That makes the distance between the equipment and the system running on it a place he actively enjoys spending time.
+## Linux in the imagination
+The person behind XALPHYN began his own Linux experience with [Arch Linux](arch-linux). Within a few days he felt at home with it. He built up a personal environment and came to know the pleasure of making a computer work the way he wanted it to work.
+Linux inspired the idea of NOVA. In the fiction the writer takes the desire for a personal system one step further each time. What if the boy could choose the tools? What if he could write them? What if he could make the system they ran on, down to a kernel of his own? The answer to the last question is why the name MIROX appears here.
+## What happens inside NOVA
+[MEX](mex) is where he most enjoys giving instructions himself. [ZINA](zina) and [XEARCH](xearch) give him a way to research whatever has caught his attention. [XILO](xilo) runs locally. [XINO](xino) puts the models to work for him and coordinates the agents working in the background. He can keep his hands on the keyboard and receive a report when he wants to know how the other work is going.
+Each activity gives the system a reason to exist. He wanted a place to spend his time, to learn and make things and to listen to the music he loves. The working computer is the place where a great deal of [XVERSE](xverse) becomes visible. His imagination reaches well beyond what NOVA can display.
+## Other screens
+The tablet and phone run their own operating systems. The writer gives the tablet a pen and a journal, and the phone a place in the boy’s listening life. Their software belongs to the same wish for a world built by the person who uses it. For the physical relationship between those devices and the PC, start with [ZEOX](zeox).
+
+@@ mirox|XVERSE|MIROX, the kernel beneath NOVA|nova,machine-code,max,xino,mex
+XALPHYN wrote the kernel of his own operating system. MIROX is where the programs he cares about meet the resources of a single machine.
+## Several things at once
+Start at one of the [two displays](displays). A line of text has appeared in [MEX](mex). XALPHYN wants to keep working there. His headphones may be playing music. He has also given [XINO](xino) something to organize. A number of smaller agents can be busy on his behalf while his attention stays on the next line he intends to type.
+Those activities have different purposes. At the level of the computer they have something in common. They need resources. Programs need time in which to run. They need memory for information they are using. They need ways to ask the machine for input and to get results out again. Under [NOVA](nova), the kernel doing that work is **MIROX**.
+## What the name identifies
+A kernel is the central part of an operating system that manages access to the machine. When someone says the boy built NOVA, they are talking about the environment as a whole. When they say he wrote MIROX, they are identifying the unusually deep part of that accomplishment.
+Take processor time as an example. A computer can have several activities ready to make progress. Deciding which of them can run and when is a scheduling problem. Consider memory instead. Different programs need places for the information they are using. Keeping track of those places is a different problem. A kernel has a role in both.
+These are ways to understand the job the writer has given MIROX. The story describes the result, a smooth and stable system on [MAX](max). The exact scheduling rules, memory layout and hardware interfaces are still open to the author. The name is precise about who made this part of the system and where it belongs.
+## Two kinds of organization
+There is a particularly useful comparison inside this world. XINO can take a request from XALPHYN, divide up the work, direct the other agents and report back. MIROX also has a part in making it possible for several things to happen on the same machine. The two operate at very different levels.
+An instruction to XINO has a purpose the boy cares about. He has something he wants done and a way he wants it organized. Down at the level of MIROX the work consists of programs that need time, memory and access to the computer. A report that is meaningful to XALPHYN can depend on a great many small decisions that are meaningful to the machine.
+This is why it is possible to say both that [XINO directs the agents](agents) and that MIROX manages the underlying resources. The job changes as you follow the work from the boy’s request toward the hardware.
+## A language close to the machine
+The creator gives the boy unusual ease with [assembly and binary](machine-code). He used both in the work on MIROX and NOVA. He can enjoy the smallest details of an instruction with the same intensity he brings to the design of a complete operating system.
+That choice gives the history of [VEXA](vexa) a clear boundary. VEXA is the language behind his everyday application work, including the browser and search engine. The kernel and operating system have their own low-level origin.
+## Why he keeps going down
+Many people see a program and want to know how to use it. XALPHYN is also interested in how a program can run at all. A kernel gives that question somewhere to go. It is one of the clearest examples of what his creator means when he describes technology as a pleasure the boy can pursue entirely on his own.
+For a view from the other end, [the terminal](mex) is where the result becomes ordinary again. He types. Something happens. He gets to keep thinking.
+
+@@ machine-code|XVERSE|Assembly, binary and the pleasure of the smallest instruction|mirox,nova,vexa,mex,cyber-psycho
+He treats low-level programming as something to do for enjoyment. That pleasure is part of the story of both MIROX and NOVA.
+## An improbable idea of leisure
+For XALPHYN, making an operating system in the privacy of his room is already a good way to spend time. His writer goes further. The boy used assembly and even binary in the work on [the kernel](mirox) and [the system around it](nova), and he did it with a sense of ease. The difficulty of the work barely enters into his reason for choosing it. He likes thinking at that level.
+It is a useful detail for understanding his temperament. A difficult piece of code can be inviting. A simple personal question can make him hesitate so intensely he struggles to get a word out. The difference lies in what each asks of him. One gives him a problem he wants to stay with. The other can make him feel seen.
+## Three levels of a thought
+Imagine the boy wants a program to do something with a piece of information. At the level of [VEXA](vexa), he has the language he designed for expressing what the program should do. At a lower level, the machine will have to carry out individual operations.
+Assembly gives names to low-level instructions and the things those instructions work with. Those names make it possible to read and write operations in a form close to the machine’s own. A particular computer’s machine instructions have encodings that can be represented as patterns of bits. **Binary** is a way of representing information with two values, conventionally written as zero and one.
+That distinction gives the writer two ways to show the extent of the boy’s fluency. He can work close to individual instructions. He is also at home with the patterns underneath the names. The author has left the processor architecture open, so there is no official instruction listing for MIROX here.
+## How far the fiction takes him
+The boy can even **speak in assembly and binary** in the heightened language of the story. His creator gives him that unlikely ability to show how thoroughly the patterns of a computer inhabit his thinking. It belongs to the same world in which he can build an entire personal system and keep working around the clock.
+A subtler trace of it comes out in ordinary language. Technical words surface by accident when his attention is still partly on the thing he has been doing. The jokes he makes tend to have technology somewhere in them. He has very little instinct to turn those moments into an exhibition of what he knows.
+## What the creator made explicit
+There are two distinct histories of making software in this world. The history of the boy’s own programming language runs from [NEO](neo) through [GEMMA](gemma) to [VEXA](vexa). The history of the kernel and PC operating system includes this lower-level work in assembly and binary. He can be the author of both histories without having written every program in the same language.
+That leaves room for one of the most interesting things about a person making tools for himself. He can want the convenience of a language he has refined through three versions and still choose, for the work closest to the machine, the pleasure of handling the smallest details directly.
+
+@@ mex|XVERSE|MEX, the terminal he loves|whoami,nova,everyday-tools,machine-code,xino
+Of all the ways XALPHYN can give his computer an instruction, his favorite is to type it himself.
+## A place for a line of text
+The terminal is called **MEX**. XALPHYN can be almost wordless in company and endlessly occupied with what to put on a line here. The precision he brings to a keyboard is a rare form of physical ease for a boy who otherwise spends a great deal of time trying to take up less space.
+A command-line interface lets someone work with software through written commands. A terminal gives those commands and their output a place to appear. For the boy at [MAX](max), the appeal of this kind of interaction reaches beyond convenience. He likes the process itself. Some part of the pleasure would disappear if everything he wanted happened without him having to touch the keyboard.
+## When a command and a request are different
+He has another way of getting work done. [XINO](xino), his personal assistant, accepts text and speech. He can give it a purpose, have it organize the work among [smaller agents](agents) and ask for the results. He imagines what he wants accomplished and communicates that intention to something built to understand him.
+At the terminal he can choose the operation himself. He can decide what to ask for next on the basis of what he has just read. A question that seemed simple before he typed it can turn into an hour of interest in a detail that appeared in the answer. The person who wants to keep following that detail is the same person who built the tools.
+Both ways of working can be available at the same time. He can leave the organization of other work with XINO and stay at MEX for as long as the thing in front of him holds his attention.
+## The smallest question
+> $ WHOAMI
+There is an ordinary technical reading of this command. Which user is this session running as? In this particular fiction it acquires another meaning. [Who is XALPHYN](whoami) when he is alone with all the things he has made, when there is nobody there to ask him for help and no reason to explain himself?
+His answer to a technical question can be exceptionally exact. His answer to the question of what he intends to do with his life is still uncertain. His writer likes that both questions fit comfortably in a single word at a prompt.
+## Try the reader
+The [interactive MEX terminal](/xverse/#console) is a local guide to the published articles. The shortcuts below belong to the website. A command opens an explanation or follows a link. They are a way to explore the character’s world without installing software or sending the boy a message.
+**[whoami](/xverse/?cmd=whoami#console)** brings up the boy’s name and profile. **[status](/xverse/?cmd=status#console)** gives the equipment and system names. **[stack](/xverse/?cmd=stack#console)** follows the relationship from PC to kernel, system and tools.
+**[versions](/xverse/?cmd=versions#console)** lays out the three versions of his programming language. **[agents](/xverse/?cmd=agents#console)** follows a request into XINO’s local AI setup. **[ls](/xverse/?cmd=ls#console)** opens the full list of subjects.
+Try **cat zintro** for the browser under its alternate name. **find privacy** searches the index. **open mirox** follows the kernel entry. Type **map** to jump to any part of the reading path, **book** for the offline edition or **cat self** to open the story of his independence. The arrow keys recall earlier commands while you are on the page. **clear** erases the output and recall history.
+## The place he returns to
+For all his imagined abilities, the writer has kept something very ordinary at the center of the character. A boy sits in a dark room with his hands at a keyboard. He can spend as much time as he wants deciding what to type next. That is one of the freedoms he values most.
+
+@@ everyday-tools|XVERSE|Software for an audience of one|vexa,anonymity,mex,nova,zina,xearch,foss
+The software XALPHYN makes has a daily test. When he sits down again, does he want to use it?
+## A very particular user
+He knows the person he is building for remarkably well. He knows how much time that person likes to spend in a terminal, how intensely a search can occupy him, how he feels about privacy and how little patience he has for leaving an interesting question alone. The person is himself.
+The creator’s description goes beyond the named programs. **XALPHYN builds the everyday software and tools he uses.** The browser, the search engine, the terminal and the local assistant are entries in a much larger body of work. They are the parts for which his writer has given us names.
+One effect of that choice is that using a tool and working on it can be part of the same interest. He can finish something useful, come back to it for an ordinary purpose and find himself thinking about how it might work differently. There is no need to wait for someone else to agree that a detail matters.
+## From the language to the application
+The language he eventually settled on is [VEXA](vexa). Getting there took three versions. [NEO](neo) was basic and lacked precision. [GEMMA](gemma) improved on it but still needed debugging. Each version gave him the opportunity to find out what it felt like to use something he had designed.
+The two applications the writer directly connects with VEXA are [ZINA](zina) and [XEARCH](xearch). Together they let him research a subject through tools he made, using a language he made, in a system he made. His work on [MIROX](mirox) and [NOVA](nova) took a different route through assembly and binary.
+## Why his own tools matter to him
+Part of it is [anonymity](anonymity). He wants to make use of technology while leaving as little of himself visible as possible. In the private world he imagines, writing the software gives him a say in what the computer does with his work and what it shares.
+Another part is simple enjoyment. He would still want to know how a browser worked even if there were no mystery about who made it. He would still want to understand an operating system if the one in front of him were already stable. Technology is the subject he returns to because he likes being there.
+The third part is the quiet. He has no interest in organizing his life around being noticed. The work has already served its purpose when he can sit down in front of it and do the thing he wanted to do.
+## One measure of success
+The most vivid example might be the [tablet](tablet). He can make an operating system. One of the things he wants that system to let him do is sit with a pen and write in a journal. All that technical ambition leaves room for a small and private activity.
+His creator recognizes that wish. He once made [an Arch Linux setup](arch-linux) feel like his own. In giving XALPHYN the power to take that desire much further, he kept the ending familiar. At the end of the work, somebody gets to use a computer he likes.
+
+@@ zina|XVERSE|ZINA, the browser also called ZINTRO|xearch,vexa,anonymity,foss,curiosity
+XALPHYN opens the internet through a browser he wrote himself. ZINA is its everyday name. ZINTRO, from Z-Internet, is the other.
+## A closed window and an open one
+The windows of XALPHYN’s room are shut and the curtains are drawn. There is very little about his physical surroundings that he wants to change. His appetite for what he can learn beyond those curtains is another matter entirely.
+**ZINA** is the web browser he built for himself. It gives him a way to explore the internet, research a question and read as deeply as he wants. He made it in [VEXA](vexa), the final version of his own programming language. He uses [XEARCH](xearch), a search engine of his own design, through it.
+The two pieces of software share the things he cares about most when he goes online. Both are open source. Both put privacy first. He has a very personal idea of what a browser should allow someone to do. He wants to explore a great deal of the world while letting very little of himself become visible.
+## Two names for one browser
+The alternate name **ZINTRO** comes from **Z-Internet**. It points to the same browser as ZINA. If someone asks the [MEX reader](/xverse/#console) for either name, the result leads here.
+That relationship is different from the one between the three names of his [programming language](language). There, a new name marks another stage of development. Here the writer has given one piece of software a primary name and a second name. There is no separate ZINTRO edition to install or a second browser in the story.
+## Where the search ends and the reading starts
+It helps to follow one question as it changes shape. At first the boy may have only a few words for what he wants to find out. XEARCH handles the work of search, bringing him the results and detail he is after. Once he has something he wants to read, ZINA gives him a way to open the page and follow it further.
+If he knows exactly which page he wants, he can begin with the browser. The search engine becomes especially valuable when the question is clearer to him than the destination. He wanted to control both experiences, which is why the creator names both programs.
+There is a second question that can catch him at any point. How does the tool he is using accomplish the thing he just asked of it? When it comes to ZINA the answer is unusually close at hand. He knows the program from the inside, down to the language in which he expressed the idea.
+## A principle he shares with his creator
+The person behind XALPHYN loves [free and open-source software](foss). He is interested in being able to understand the work that goes into the tools he uses. He carried that interest into the browser and search engine his character made.
+The boy also guards his own privacy intensely. For him there is an important difference between an interest in how a tool works and an interest in what somebody does with it in private. He wants the freedom to pursue the first. He would be extremely uncomfortable at the thought of someone watching the second.
+## The value of the pair
+The writer imagines ZINA and XEARCH as the best possible combination for this particular user. One part gives him a way to find what he means with extraordinary precision. The other gives him somewhere to stay with what he finds. The relevant measure for the boy is whether he can keep following the question without leaving his own way of working behind.
+For the search engine’s side of that relationship, continue to [XEARCH, pronounced X-Search](xearch). For the motive that runs through both tools, see [A public name and a private life](anonymity).
+
+@@ xearch|XVERSE|XEARCH, pronounced X-Search|zina,vexa,curiosity,anonymity,xino
+The search engine XALPHYN made for his own use is built around an exacting wish. Bring back the answer, then give him enough detail to understand it.
+## What he wants from a search
+For XALPHYN, finding the name of something is often the start of his interest in it. He wants to know how it works, how it relates to the things he already understands and what becomes possible once he can use it himself. A short answer can give him the vocabulary for a much longer search.
+His ideal search engine would be able to handle both parts at once. **XEARCH** is the shape that ideal takes inside [XVERSE](xverse). He imagines it bringing him the strongest results with exceptional accuracy, then putting all the useful detail within reach. The creator’s ambition for it is as high as for anything else on the machine. In the fiction it is the best search experience the boy can imagine for himself.
+Its name is read **X-Search**. The browser he uses it through is [ZINA](zina), also called ZINTRO. He wrote both in [VEXA](vexa).
+## A search that keeps going
+Take a subject the boy already understands, like the difference between an operating system and a kernel. A name can resolve the first question very quickly. NOVA is the system. MIROX is the kernel. If his interest is in how they work together, the same two names open up much more to investigate.
+He can move from what a program asks for to how the computer makes time for it, what happens to the information it is using and how its work appears on a screen. Those questions belong together in his mind. A search that brought him only the first two words would barely have touched what he wanted to know.
+This is an illustration of what the creator means by depth. He gives XEARCH the capacity to keep up with the boy’s curiosity. The details of how it gathers, ranks or presents results remain open. The story is precise about what it feels like for XALPHYN to use it.
+## His own search engine
+XEARCH is **open source** and **privacy-focused**. The creator also describes it as something XALPHYN built and uses for himself alone. Those choices address different questions. One is about his relationship with the software. The other is about whom he made this particular search experience to serve.
+He has no ambition to build a public audience around it. When he can sit with his browser and find what he wanted to know, it has done the thing he made it for. The satisfaction is private, even when the question he began with takes him out into a very large public internet.
+## Searching and asking
+There is another way for him to express something he wants, by talking or writing to [XINO](xino). The assistant can understand an instruction, involve other agents and report back. XEARCH has its own distinct place in the system. It is the tool he built to find information through the browser.
+A reader can follow those two paths separately. One starts with the wish to find something out. The other starts with work the boy wants to entrust to his assistant. The author has given both experiences an extraordinary degree of precision and left their internal relationship open.
+## What visitors can search
+The magnifying glass on this website searches the published wiki. Inside [MEX](/xverse/#console), **find browser** narrows the world index to subjects connected with that term. Those features help a reader follow the fiction. The search engine described in this article belongs to the boy at MAX.
+
+@@ anonymity|Fiction|A public name and a private life|name,room,zina,xearch,creator-and-character,signature
+An anonymous writer gave XALPHYN a public face. Inside the fiction, the boy goes to extraordinary lengths to keep his own life out of view.
+## What he would prefer people to see
+A person can know that the boy likes computers within moments of encountering him. The difficulty would be getting him to tell them what he has made. He can be generous with an answer to somebody else’s question and almost completely silent about the years of knowledge a reader might imagine behind the answer.
+He wants to remain anonymous. In a life where most of what matters to him happens at a computer, he takes that wish into the software itself. He builds the programs he uses every day and wants to leave no trace of his private activities. That is the character’s aim. The real-world privacy of software cannot be inferred from who wrote it.
+## A room he can leave behind
+In one version of the fiction he has his own room in his home. In the apartment setting, he changes apartments to preserve his anonymity. The writer has never needed to give the boy an address to make the setting feel specific. We know what stays with him, what the light in the room is like and how reluctantly he leaves it.
+[ZEOX](zeox) gives a name to the equipment around which he makes a place his own. The world he inhabits through it, [XVERSE](xverse), reaches into everything he imagines. There is something revealing in the way he is willing to change where he lives in order to keep the private part of that life his own.
+## The two things he wants from the web
+He is curious enough to want to search for almost anything that catches his attention. He is private enough to want those questions to remain his. [ZINA](zina) and [XEARCH](xearch) belong to both preferences. One is his window onto pages people have made available. The other is the search engine he wants to be able to ask for every relevant detail.
+He also loves [open-source software](foss). There is no conflict in the way he sees those things. A program can be open to study. What an individual writes in a journal, wonders about in private or asks an assistant to organize belongs to a different kind of knowledge. He is deeply careful about that distinction for other people too.
+## Silence and kindness
+He pays attention to boundaries. He hesitates before asking a personal question. Someone can tell him as much as they want to share without having to earn his attention by telling him everything. His own silence gives him a strong sense of what a person might wish to leave unsaid.
+It is possible to mistake his need for distance for indifference. [His way of receiving care](receiving-care) shows just how much can be going on when he moves away. He can be grateful, embarrassed and worried about imposing, all at once. Getting out of view can feel easier than trying to explain any of it.
+## The public name
+The actual writer chose [XALPHYN](name) so he could make and document work without publishing his private name. He gave that identity a face, a music credit, two communities and a character. The decision lets someone follow the work from [the first music video](timeline) to a page about a fictional operating system without requiring an account of the writer’s life away from those projects.
+His line [My Existence is My Silent Era](signature) belongs to both of them. One lives quietly in a world he has made. The other has chosen the name under which the rest of us can read about it.
+
+@@ language|XVERSE|One programming language, three versions|neo,gemma,vexa,machine-code,xilo,creator-and-character
+NEO gave the language a beginning. GEMMA gave it greater precision and a list of things still to fix. VEXA is the version XALPHYN chose to build with.
+## A chronology inside the fiction
+There are a few things we can put in a definite order in the boy’s world. His programming language is one of them. He began with **[NEO](neo)**. He developed it into **[GEMMA](gemma)**. The third and final version is **[VEXA](vexa)**.
+That makes these three names different from ZINA and ZINTRO, two names for a single browser. Each language name belongs to a stage of the same work. If a reader asks which language he uses today, the answer is VEXA. If the question is how he came to have a language of his own, the answer begins two versions earlier.
+## The first question was whether he could express it
+NEO was basic. The creator describes it as lacking the detail and accuracy the boy wanted. There is something particularly appropriate about making that the first difficulty for this character. XALPHYN is capable of turning an idea over in immense detail in his head. Getting it into a form he can give a computer is a second piece of work.
+When the person describing a problem and the person designing the language are the same person, there are two places to look for a better answer. He can look at the program he is trying to write. He can also ask whether the language gives him a good way of expressing the idea in the first place. NEO is where that second question enters his story.
+## The next question was what still went wrong
+GEMMA was an improvement. The boy had taken the work further, and a few flaws and mistakes still needed debugging. The writer lets two judgments about this version stand together. It was better than its predecessor. It left work for him to do.
+Debugging brings a particular kind of attention to a project. There is what someone wanted to happen, what actually happened and the task of finding the place where the two parted company. The writer gives us that interval in the life of the language without assigning a particular error to a particular piece of code.
+## The final question was what he could build
+With VEXA there is a very concrete answer. He made [the browser he uses to research the web](zina) and [the search engine he uses inside it](xearch). He uses the final language across his daily software work. The boy can encounter the result of developing his language every time he goes looking for something he has yet to learn.
+There is one important boundary to remember. [MIROX](mirox) and [NOVA](nova) involved assembly and binary. His ability to work with a language of his own design sits alongside his willingness to work much closer to the machine.
+## Language in two senses
+The names can be confusing because XALPHYN has also made a family of **large language models**. That family is [XILO](xilo). A programming language is a means of writing software. A model in XILO gives his AI system the capacity to work with language and reason about requests. The interface through which he makes those requests is [XINO](xino).
+Ask [MEX for the version history](/xverse/?cmd=versions#console) and the answer ends with VEXA. Ask for [the organization of the AI](/xverse/?cmd=agents#console) and the same terminal will show the other set of names. Both routes lead back to the same boy at a keyboard.
+
+@@ neo|XVERSE|NEO, the first language he made|gemma,language,vexa,curiosity
+The earliest version of his programming language was basic. Its limits tell us something unusual about the boy who wrote it.
+## A beginning we can actually place
+The creator has left many parts of XALPHYN’s past open. The development of his language gives us a rare point at which we can say with certainty that one thing came before another. **NEO came first.** He made it before GEMMA, which in turn preceded VEXA.
+That order belongs to the language. The account gives it no calendar date. It can remain a part of the boy’s private history without borrowing a year from the music project or requiring the writer to decide how old he was when he started.
+## A language with room to grow
+The writer’s words for the first version are **basic**, short on detail and short on accuracy. NEO gave him an early form of a tool that he wanted to be far more precise. Those qualities matter especially to someone who has a very exact idea of what he wants a computer to do.
+Think of the work involved before a program ever runs. A person has to decide what something means, which distinctions matter and how to make the computer act on them. With a language someone else designed, the programmer has a set of existing choices to work within. XALPHYN could also revisit the choices themselves.
+This is the scale of the problem the first version puts in front of him. The writer has given us a difference in precision between the language he had and the one he wanted. That leaves a great deal of room for a future account of the particular ideas he was trying to express.
+## Why keep the first name?
+Without NEO it would be very easy to encounter [VEXA](vexa) as one more thing the boy can already do perfectly. With NEO, there is an earlier answer to the same question. He could make something of his own, find it wanting and remain interested in it long enough to make a better version.
+That is a side of the character that matters to the [person writing him](creator-and-character). The creator is still learning. He has imagined a boy who can do things he dreams about and given that boy at least one project that had to develop. The pleasure of making something includes the chance to return to it.
+## What the next name tells us
+[GEMMA](gemma) is the clearest evidence of what became of NEO. The language continued. The second version was better and still needed attention. The writer has assigned the remaining errors and debugging to that stage of the story.
+There is no need to read a code example to understand why NEO belongs in the account. Each time XALPHYN uses the final language to make one of his everyday tools, he is using an idea he once knew only in a much simpler form.
+
+@@ gemma|XVERSE|GEMMA, the second version|neo,vexa,language,machine-code,xilo
+By GEMMA, the language had become more capable. XALPHYN could also see the distance between an improvement and a finished tool.
+## The middle of the story
+**GEMMA** is the second version of XALPHYN’s fictional programming language. It grew out of [NEO](neo), his first and more basic design. It is the point in the history where the creator gives the boy a particularly recognizable experience. Something he has spent time improving is working better, and there are still things about it that need to be put right.
+The exact place of this version matters. [VEXA](vexa) is the final language the boy uses for his software. GEMMA belongs between the first attempt and the language that became part of his daily life.
+## The work still on his desk
+The creator describes a few things left to finish, flaws, mistakes and debugging. These are modest words beside some of the enormous things he allows the boy to build. They are also a particularly good way to picture what could keep his attention after a first improvement.
+A mistake offers two experiences of the same piece of work. There is the thing you were sure you told the computer to do. Then there is the thing the computer understood well enough to do. The distance between them can be tiny on the page and very large in the result. Finding it can demand exactly the kind of sustained curiosity the writer has given XALPHYN.
+Here the boy is dealing with a language he designed. He can consider whether a problem lies in how he used it, in the design of the language or in the way the design became working software. These are different questions a language maker can ask. The creator leaves the specific bugs in GEMMA undescribed.
+## A private measure of progress
+There is no public audience waiting for a new version in this story. His most exacting user is the person sitting in front of the same two displays. If the tool leaves something undone, he is the one who will encounter it the next time he wants to make a program for himself.
+This is one reason the language has a place beside the [articles about his personality](character). He takes very little interest in receiving praise. He is immensely interested in what a thing could become. A project that was better today and could still be improved tomorrow would have a powerful claim on his attention.
+## Which kind of language?
+GEMMA here is the name of a programming language at a particular stage of development. When the discussion turns to large language models, the family name is [XILO](xilo). The boy’s assistant is [XINO](xino). A reader can distinguish the three by asking whether the subject is writing software, running a model or giving an instruction.
+## The route forward
+The next version is VEXA. To see what the change means in his daily life, follow the language into [ZINA](zina) and [XEARCH](xearch). The history of an unfinished tool ends up inside two programs he uses to satisfy the very curiosity that kept him working on it.
+
+@@ vexa|XVERSE|VEXA, the language behind his tools|language,neo,gemma,zina,xearch,machine-code,everyday-tools
+The third and final version of XALPHYN’s programming language is the one he uses to build his software. Two of its clearest expressions are ZINA and XEARCH.
+## The version he kept
+**VEXA** is the final and, in its maker’s judgment, best version of the language he developed. It follows [NEO](neo) and [GEMMA](gemma). The three names give us a history with an unusually clear destination. He wanted a language that could serve as the ordinary means of building his own tools, and this is the one he uses.
+The word final has a very particular scope here. The sequence of named versions ends with VEXA. His curiosity continues. The language gives that curiosity somewhere to go every time he wants to make something else.
+## A tool he uses to make tools
+Consider his browser. The writer could describe [ZINA](zina) simply by what it lets XALPHYN do. He can read a web page, follow a question and spend time researching a subject. By giving the browser a language of origin, the creator adds a second history to that ordinary act.
+Before there was the experience of using the browser, there was the work of expressing what the browser should do. For that he used VEXA. Before VEXA there were two earlier attempts at giving himself a language he liked. A single page on the screen can be the visible end of several different projects.
+[XEARCH](xearch) gives us another example, this time on the search side. The boy wanted a search engine that would understand the detail he was after and give him precise results. He used the same language to make that tool. One language serves two jobs that meet whenever he looks something up.
+## The ordinary software in between
+The creator describes a much broader habit of making his own daily software. VEXA is the language he chose for that work. He can move from the question of what would be useful to him to the question of how to make it, using something he already understands intimately.
+This is where a programming language comes very close to being a personal possession for him. He thinks in technical terms even when the subject in front of him is something else. He likes knowing how an idea will be expressed once his fingers reach the keys. His own language extends that familiarity into the work of writing code.
+## Where he chose assembly and binary
+The two explicit exceptions are [MIROX](mirox) and [NOVA](nova). The boy used assembly and binary in making the PC kernel and operating system. He enjoyed the low-level work. Even after imagining the ideal language for his applications, the creator wanted him to retain the freedom to go all the way down to the machine.
+This distinction is useful when following a program through the system. VEXA is the language in which he wrote the browser. NOVA is the environment where he opens it. MIROX manages the machine resources on which it depends. Each name answers a different question about how the one thing on the screen came to be there.
+## The words we can put in front of a reader
+The creator has given the language a history, a name and concrete uses. Its grammar is still his to write. The commands in the [MEX reader](/xverse/#console) navigate articles and have no standing as VEXA source code. The [three-version view](/xverse/?cmd=versions#console) brings the whole sequence together without inventing a line of syntax.
+
+@@ xilo|XVERSE|XILO, the family of models behind XINO|xino,agents,language,vexa,nova,creator-and-character
+Of all the things XALPHYN has made, the one he can speak to has two names worth learning. XINO is the assistant that answers. XILO is the family of large language models behind it.
+## The name inside the name
+The X in XILO stands for **XALPHYN**. The I has two readings. In full, the creator gives **XALPHYN Internal Languages Origin** and **XALPHYN Improved Languages Origin**. Both expansions belong to the same family. Either one will lead back here.
+“Internal” is a particularly good way into the story. An immense amount of work takes place in the boy’s room. Some of it is visible in the speed and accuracy of his hands. Some of it continues even when he has turned his whole attention to something else. The model his assistant uses runs locally, on [his own setup](zeox). To reach it he can use his ordinary speaking voice without having to leave the room.
+“Improved” sits well alongside something else we know about him. He can be deeply pleased by the experience of making something and still want to go back to it. The most detailed example of that habit in his fiction is the history of [his programming language](language). There he has given three successive versions three distinct names. Here the two expansions describe one family.
+## From a family to one request
+A family name is useful when talking about the scale of his undertaking. For a single instruction, follow the model that powers his personal assistant. XALPHYN has built a model with **billions of parameters** and given it an extraordinary capacity for reasoning. Its most consequential ability in his daily life is how precisely it can understand what he wants.
+Think of the distance between knowing the words in a request and knowing what would count as a satisfying result for the person who made it. In this story the person who designed the system and the person who uses it every day are the same boy. The author lets him close that distance. [XINO](xino) understands his intentions, knows how he wants things handled and can organize the work accordingly.
+That relationship gives us a way to describe the model without inventing a score for it. The creator puts its scale in the billions and leaves the exact count open. The capacity he cares about most comes through in how well the system suits this one person.
+## Two kinds of language
+XALPHYN makes a language in which he can write software. He also builds models that can work with language. These are two different accomplishments, and the distinction matters when reading about [GEMMA](gemma). GEMMA is the middle version of the programming language, between [NEO](neo) and [VEXA](vexa). XILO is the name to look for when following the assistant back to its models.
+The overlap is especially easy to hear in the room. The boy can type instructions with extraordinary precision in [MEX](mex). He can also put a request into words for XINO. His love of giving exact instructions survives the arrival of a system that can understand what he means with so little effort on his part.
+## Work that continues out of sight
+The model gives XINO its reasoning ability. The assistant takes responsibility for organizing the [smaller agents](agents), following their work and reporting back. XALPHYN is free to continue with his own task, as absorbed in it as ever. Having a powerful assistant has given him room to do more of the things that interest him.
+The whole arrangement belongs to the fiction. The author’s own experience with [AI as a creative tool](human-creativity) has a separate account, as does the [Character.AI portrayal](character-ai) available to readers. To see where the names fit together, open the [assistant view in MEX](/xverse/?cmd=agents#console).
+
+@@ xino|XVERSE|XINO, the assistant who understands him|agents,xilo,name,mex,whoami,character-ai
+He can say it out loud. He can type it. Either way, the person who almost never talks about himself has built an assistant that knows exactly what he means.
+## A name he shares
+Look at the name **XALPHYN XINO** on a public profile and XINO is an optional surname. The anonymous creator came up with it while making profiles on platforms that required a last name. [The story of the name](name) belongs to the public identity.
+At [MAX](max), the same five letters name the boy’s main personal AI assistant. In a description of work being assigned, organized or reported, XINO is the one receiving instructions from XALPHYN. There is a small pleasure in being able to type [whoami](/xverse/?cmd=whoami#console) and find both uses of the name in the same room.
+## A voice in a very quiet room
+It is easy to imagine that he would prefer to type everything. He likes the keyboard, loves the command line and can go a long time without speaking at all. His creator has also given him the option of using his voice. He can give XINO a spoken instruction as readily as a written one. Either way the assistant runs locally inside [NOVA](nova).
+Speech has a different weight for XALPHYN when someone is standing close to him. He can lose the end of a sentence while trying to decide if he has taken up too much of the other person’s time. He can worry about being a burden before he has even asked for anything. To have a system that understands him precisely is a particularly personal kind of wish for this boy.
+He built XINO for his own use. He imagines it as exceptionally powerful and unfiltered, able to carry out what he asks exactly as he intends. The defining detail is the fit between its understanding and his wishes. A request reaches the assistant in the form most convenient to him, and the result comes back to the same person.
+## What happens after he asks
+Behind the assistant is a high-reasoning model from [XILO](xilo), the family of large language models he made. XINO gives him a single point of contact for work that can involve a number of other agents. It can take on the organization of his system, assign smaller jobs, keep track of how the pieces fit and bring him reports about the work.
+The return journey matters. If he had to leave his own task to ask every agent what it had done, he would still be the person holding all the separate strands together. XINO takes that responsibility. The account of [the agents](agents) follows a request all the way back to him.
+## What he keeps for himself
+There is something he enjoys about having his hands on the controls. Even with XINO available, he loves to work directly in [MEX](mex). He wants to know what lies underneath a tool he uses. He will go as deep as [assembly and binary](machine-code) for the pleasure of it. The assistant can look after a vast amount of work while he chooses a single detail to give his attention to.
+There is a limit to what even that much understanding settles. XINO knows what he means when he gives it work. XALPHYN himself can still have very little idea what he wants to do with his life. Those two things coexist in the answer to [$ WHOAMI](whoami).
+## Where readers can meet the character
+The assistant is a creation **by** XALPHYN inside his fictional world. The public [roleplay character](character-ai) is a portrayal **of** XALPHYN created by the person behind the identity. A story begun there has its own circumstances. Here, the [interactive MEX index](/xverse/#console) opens these articles through a small set of commands. It has no connection to a running model.
+
+@@ agents|XVERSE|The agents working in the background|xino,xilo,mex,mirox,attention,everyday-tools
+XALPHYN gives one instruction and goes back to what he was doing. Between that instruction and the report he receives, several pieces of work can be happening at once.
+## One person to report to
+The simplest way to understand the agents is to follow the direction of a request. The boy gives it to [XINO](xino) by voice or text. XINO understands the outcome he wants, decides how to organize the work and assigns tasks to smaller AI agents running in the background. XINO remains his main assistant throughout.
+That last detail explains a great deal about the design. An agent can be occupied with its own part of the work while the assistant keeps the larger request in view. When XALPHYN wants to know how things stand, the same assistant that took his instruction has the responsibility of bringing him that information.
+## The work of organizing
+Consider one of the ordinary things his creator says the system does for him, keeping things organized. There is the work of attending to each individual part. There is also the question of how the parts should sit together when everything is done. XINO knows the boy well enough to understand the arrangement he wants. It can divide the work among the agents and keep the results in that wider context.
+This is where his creator places much of the power of the system. The boy can set an enormous amount of activity in motion locally and leave its coordination with an assistant he built. Smaller jobs can proceed alongside one another. The person who made the tools is still free to have a task of his own.
+The roles are deliberately described by what they do. The number of agents can stay open. There is no need to give one a permanent job or a personal name to understand the relationship they have with XINO.
+## A report travels back
+When a piece of work is done, the assistant is the one that gives XALPHYN his reports. Read the sequence in reverse and the arrangement becomes especially clear. A report reaches the boy from XINO. XINO can account for work it has given to the agents. The sense of what the original request meant comes from the reasoning ability of a model in [XILO](xilo) and the extraordinarily close understanding he has built into his assistant.
+The [agent view in MEX](/xverse/?cmd=agents#console) puts that sequence on a single screen. Each name there leads to the part of the story it belongs to. The view describes the arrangement in the fiction. It shows no live activity or invented job counts.
+## Two different kinds of control
+There is another thing on [MAX](max) that has to deal with many things happening at once. [MIROX](mirox), the kernel, handles the underlying computer resources that software needs. XINO is concerned with what a particular piece of work is for, how to divide it and what to tell the person who asked for it. Those are different questions even when they concern the very same activity.
+At the keyboard is a third kind of attention. XALPHYN can be so taken up with what he is doing that he misses the arrival of another person. The image of the room is almost still. His fingers move, the light comes from the screens, music can be playing in his headphones. Behind that quiet, his own work and the work he has set in motion can keep going together.
+For the human cost of how completely he disappears into a task, see [attention](attention) and [the few minutes he gives himself](coffee). For the pleasure he gets from giving a direct instruction himself, open [MEX](mex).
+
+@@ arch-linux|Identity|The Arch Linux setup behind the fiction|creator-and-character,foss,nova,mirox,mex,person-behind-xalphyn
+The story of NOVA draws on a real setup the person behind XALPHYN made for himself. Arch Linux was the first Linux distribution he ever used.
+## A first distribution
+He remembers getting used to Arch within a few days. He was new to Linux and already deeply interested in technology. He liked free and open-source software. Given the opportunity to make a computing environment his own, he took it. He built his whole setup on Arch.
+The wording matters to him. A few days is his recollection of how quickly it began to feel familiar. He still has a long list of things he would like to understand well enough to make. A first experience can feel natural very quickly and still leave years of interesting questions.
+A distribution brings a kernel and software together into a system a person can use. On that foundation, someone can choose and arrange the tools they want to live with. His account of Arch begins with that ordinary pleasure. Part of the appeal of a computer, for him, is being able to decide for himself what using it feels like.
+## How far can you take the idea of your own setup?
+Give that question to the boy he invented and the scope changes. XALPHYN can make each of the tools he wants to use. He can make the language in which he writes those tools. He can go all the way down through the operating system to the kernel. He has both the skill and the uninterrupted time to do it.
+That is where **Linux inspires [NOVA](nova)**. The creator takes a real interest in how a system fits together and imagines the experience of having built those parts himself. He gives the boy a computer called [MAX](max), a setup called [ZEOX](zeox) and an operating system fitted closely to the equipment in his room. Under NOVA is a kernel the boy wrote, [MIROX](mirox).
+The relationship the author describes is one of inspiration. Arch belongs to the creator’s experience. The fictional kernel has its own origin in the boy’s work with [assembly and binary](machine-code). The author can love Linux without having to give the fictional machine the same software as his own.
+## What stayed with him
+He had to wipe his laptop. The experience of building a setup on Arch stayed with him. So did the pleasure of understanding more of the tools he uses, and the ambition to make as many of them as he can himself.
+There is an especially personal detail in the way he describes his character. The boy could leave an astonishing amount of work to [XINO](xino). Yet given the freedom to do almost anything, he still wants to be at his [terminal](mex). Someone who enjoys the process of building a system can understand why he would keep choosing to work directly with it.
+## Writing the life he would like to have
+The anonymous creator has described the gap between the time he wants for learning and the time he has available alongside his studies and other private commitments. In [the account of his break](plans-2027) he explains what he managed to finish before stepping away. Among the things he could do was give the fictional world a more definite shape.
+The setup in that world answers a wish. The boy knows how to make the things his author wants to learn to make. He can work on a question simply because it interests him. He can keep the work to himself. The two share [a love of FOSS](foss) and an appetite for learning. The clearest account of what the author kept for his own life and what he gave to XALPHYN is [The life he gave XALPHYN](creator-and-character).
+@@ one-search|XVERSE|One search through XVERSE|xverse,zeox,mex,zina,xearch,vexa,nova,mirox,xino
+One boy wants to look something up. By the time he is reading the answer, he has used a computer, a kernel, an operating system, a browser, a search engine and a programming language whose history goes back three versions. How much of that work was his?
+## Begin with the question
+Start with the part nobody else can see. Something about technology has caught XALPHYN’s attention. He would like to understand it well enough to use it. He might even want to make his own. His creator calls the place where all those possibilities are still open [XVERSE](xverse). The things in the computer belong to it too. On this side of the screen, a question is enough to begin.
+Follow a single search through that world. The subject can be anything he cares about. The interesting thing about this particular search is how many of the tools between the question and its answer he has already made for himself.
+## From his hands to the screen
+There are [two LED displays](displays) connected to [MAX](max). He knows his keyboard and mouse with a precision he rarely feels when deciding how close to stand to another person. He can move from what he is thinking to the beginning of a search with very little hesitation.
+At this distance from the desk there are already two names worth separating. MAX is the main computer. [ZEOX](zeox) includes the rest of his setup too. You would use the second name if you were describing the whole arrangement, including the laptop connected to that PC. For now, keep your attention on what he can see on the displays.
+## One box, two programs
+In [ZINA](zina) he can reach [XEARCH](xearch). The browser is where he can open and read a page. The search engine is where he asks which pages and details are most likely to answer his question. He calls the browser ZINTRO as well. If you come across that word, you are still at the same step in the search.
+The distinction is easier to feel at the moment a result interests him. Up to that moment he cares about the accuracy of the result and the depth of the information XEARCH has found. Once he starts following it, he cares about what he can read and explore through ZINA. A term on the page can send him straight back to the search engine with a much more exact question.
+Both pieces of software reflect his interest in [open source](foss). He wants to be able to understand a tool from the inside. He also wants the questions he asks with it to remain his own. There is an entire account of [what privacy means to him](anonymity) in the story of his room, his software and his silence.
+## A language present in both halves
+What did he use to make the browser? [VEXA](vexa). And the search engine? The same language. There is a quiet piece of history in that repetition. Before he could put the final language to use on either side of the search, he had already gone through two earlier versions.
+[NEO](neo) was the first attempt. [GEMMA](gemma) improved on it and still had faults that needed his attention. In VEXA he finally had the language he wanted for the tools of his daily life. The three names tell us how he came to write these programs. He can ask his question in the browser without having to write a program each time.
+## Below both programs
+A browser needs the computer to give it time to do its work, memory to keep what it is using and a way to receive input and put a result on the screen. That takes the story down to [NOVA](nova), the operating system XALPHYN made to fit his equipment. Its kernel, [MIROX](mirox), looks after the underlying resources that different programs need to share.
+Here the story of how he made things changes. For NOVA and MIROX, his creator describes him enjoying the work of writing [assembly and even binary](machine-code). The boy has gone to extraordinary lengths to make the experience of looking something up uneventful. When it works the way he wants, his attention is free to stay on the answer.
+## Where the assistant fits
+There is another route available to him. He can ask [XINO](xino) to organize work while he reads. The assistant has a model from [XILO](xilo) behind it and [smaller agents](agents) it can direct. The boy can also carry on searching entirely by himself. It is the difference between wanting a task taken care of and wanting the experience of finding something out.
+To follow the connections yourself, try [stack](/xverse/?cmd=stack#console) in the wiki’s [MEX](mex) terminal. Choose a name from the output to go deeper. By the time you get back to the boy at the desk, he may well have another question.
+
+@@ self-reliance|Fiction|Why XALPHYN builds everything himself|cyber-psycho,whoami,zeox,language,nova,one-search,xino,receiving-care,arch-linux
+Give XALPHYN the most capable assistant he can imagine and watch what he does with the time it saves him. He goes straight back to the keyboard.
+## What he means by his own computer
+Start with something small enough to hold in one hand. When he wants to write in his journal, XALPHYN picks up a pen and uses it on [his tablet](tablet). The movement is ordinary. The extraordinary part has already happened, long before the pen touches the screen. He made the operating system underneath the page.
+There is a similar detail in the way he listens to music. On the rare occasions when he has to go out, he takes [his phone](phone) with him. He wants to stay with a track, to keep thinking about whatever occupied him a moment ago. He made the operating system on that device too.
+You could follow him through a whole day of apparently unremarkable actions and miss the scale of what he has done. Opening a browser takes a moment. Writing the browser is a project. Writing the language in which he made the browser is another project. Most of what he loves about his computer is hidden in the distance between those two kinds of time.
+His creator gave him a very particular kind of independence. When he reaches for a piece of software he needs every day, he can be both the person who knows what would make it useful and the person who can make it work that way. He can stay with an idea for as long as he wants. When he has the thing he wanted, he can simply use it.
+## The question beneath a question
+Consider how far an interest in finding one piece of information can take him. He cares about the accuracy of the answer. He wants the surrounding detail too, including the information he would need to pursue the next question on his own. That is a good description of what he asks of [XEARCH](xearch).
+For many purposes that would settle it. He has the answer and can get on with what he was doing. For XALPHYN, the experience of finding the answer is itself something he wants to understand. How much of that experience belongs to the search engine? What belongs to the browser that opens a page? What has to be running underneath both of them for the whole exchange to feel effortless?
+Each of those questions has a place in his room. He made [ZINA](zina) for reading and researching on the web. He made XEARCH for finding what he needs there. He made [NOVA](nova) to run the software he uses. A reader can follow [one search through the whole system](one-search), from the idea in his head down to the kernel he wrote.
+That is one sense of the word **obsession** in his portrait. Finding a satisfying answer can leave him more interested than he was when he began. He can see another part of the problem now. He has the knowledge to go after it. As far as the person at the keyboard is concerned, there is every reason to keep going.
+## Three versions of a private ambition
+If the only thing we knew about his programming language were its final name, it would be easy to miss a particularly revealing part of his character. The language has a history. XALPHYN wrote something basic, improved it, found that faults remained and worked his way to the version he now uses.
+[NEO](neo) came first. The creator remembers that version for how much detail and precision it still lacked. [GEMMA](gemma) was better. There were still mistakes to find and debugging to do. The work reached its final form in [VEXA](vexa), the language XALPHYN uses to make his browser, his search engine and the other ordinary software of his life.
+There is a useful measure of success here. The person who had to live with the limitations of NEO is the same person who gets to enjoy using VEXA. He has unusually direct access to the one opinion that matters to the project. He knows what he wanted to be able to do, where he had trouble doing it and whether he can do it now.
+For someone reluctant to claim credit, that is a very comfortable arrangement. Nobody has to be there to see the improvement. He experiences it the next time he sits down to make something.
+## The work he could have spared himself
+There is a place where his creator gives him a remarkable degree of freedom and then lets him choose the difficult route for the pleasure of it. The boy who has a language of his own worked on his operating system and its kernel in [assembly and even binary](machine-code).
+It makes sense if you begin with what he enjoys. He likes the smallest movement of a thought into an instruction. He wants to understand how software gets the use of the computer beneath it. The opportunity to work that closely with the machine is part of what draws him to it.
+[MIROX](mirox) gives that interest a name. So does NOVA. He has gone far enough down into the workings of the computer that, when he comes back up to the surface, the whole environment feels familiar. A stable system means he can put his attention wherever he wants it next. He can be interested in the kernel today and entirely absorbed in a piece of music the next time he sits down.
+## Why someone so independent built an assistant
+XALPHYN has two pleasures that might seem difficult to reconcile. He loves doing things himself. He also loves the idea of an assistant that can take an enormous amount of responsibility off his hands. He goes to considerable trouble to have both.
+The main assistant is [XINO](xino). XALPHYN made the [family of models](xilo) behind it. He can speak to it or type a request, and its understanding of what he wants is exact. It can keep his system organized, divide work among [smaller agents](agents) and bring him a report. There can be a great deal going on in the background while he personally follows one line of thought.
+The important freedom for him is the choice of what to give his attention to. Some work needs doing and can be left in XINO’s hands. Some work he would be sorry to miss. The fact that he keeps choosing [MEX](mex), his terminal, tells us something about which part of the experience he wants to keep.
+There is also something deeply characteristic about how he obtained help. He built it. To have an assistant that understands him so completely, he took on the work of creating an entire family of language models. Even his way of giving himself less to do became an enormous thing to learn how to do.
+## The part he cannot automate
+At the desk, XALPHYN knows where his hands should go. The keyboard and mouse are familiar enough for his movements to be exceptionally precise. Put another person beside him and a very different uncertainty can appear. He may suddenly be wondering where to put his feet.
+If he thinks his chair is taking up too much room, he moves it. If someone offers help, he may thank them and apologize almost in the same breath. A person can do something very small for him and leave him trying to work out how much inconvenience he has caused. He is far more comfortable noticing what someone else needs than discovering that they have noticed him.
+That makes [receiving care](receiving-care) a very different experience from giving a task to XINO. A request to his assistant belongs to an arrangement he understands completely. Another person’s generosity leaves him with the uncomfortable possibility that somebody gave him time simply because they wanted to. He has a hard time allowing that possibility to stand.
+The two sides of him can occupy one chair. He can be fiercely self-reliant in the things he builds and hesitant enough to seek permission for the smallest action around another person. His ability to make decisions about his computer tells us very little about how safe he feels taking up space.
+## The hours nobody sees
+The writer’s image of a [cyber-psycho](cyber-psycho) is a boy who is always occupied, even in a room that appears perfectly still. He might be learning, writing something, trying to understand a problem or listening to music in his dark headphones. When his hands stop moving, the world in his head can keep going.
+There are hours he treasures for the very reason that nobody interrupts them. There are also nights when being alone hurts. The same closed curtains can surround both experiences. Sometimes the most revealing detail is what happens on one of his rare breaks. He gives himself a coffee or something to eat, sits for a few minutes in the dark and finds himself in tears.
+The freedom to decide what to build is precious to him. Exhaustion and the difficulty of caring for himself have a cost. The person who would give somebody else all the time and room they needed can barely give himself the length of [a cup of coffee](coffee).
+## What belongs to the dream
+The anonymous creator knows something about the pleasure of building a setup of his own. His first Linux distribution was [Arch Linux](arch-linux). He took to it quickly, built an environment around it and kept wanting to learn. In the boy’s world, he takes that desire as far as his imagination allows.
+The most ambitious part of the dream may be the time. XALPHYN can let one question lead to the next without knowing in advance how far he will have to go. He can follow an interest from a search box down to a kernel and back. He can give a tool a name, replace it, improve it and use it every day without ever having to introduce it to anybody.
+Ask him what he wants to make and there may be a whole world behind the answer. Ask him what he wants to do with his life and he can still be lost for words. In the space between those questions, there is a boy at a keyboard, quietly deciding what to do next.
+> My Existence is My Silent Era

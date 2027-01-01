@@ -100,40 +100,91 @@ Where can I read XALPHYN’s own essays?|The [writing collection](/writing/) lin
 Why does the Medium collection repeat one title?|The retrospective appears at three different addresses on the profile. The [writing collection](/writing/#history) preserves all three under History.
 Which Reddit account belongs to XALPHYN?|The creator confirmed [u/xalphyn](Reddit). The [social directory](/profile/#links-social) includes the other confirmed profiles.
 @ XVERSE|xverse
-What is XVERSE?|XALPHYN’s private digital world inside NOVA. The [index and terminal](/xverse/) connect the equipment, software and life in his room.
-How do XINX, NOVA and XVERSE fit together?|XINX is the setup. NOVA is its operating system. XVERSE is the world the boy has built inside it.
-@ XVERSE|xinx
-What does MAX mean here?|MAX is an alternate name for XINX, the whole setup. He separately keeps a spare laptop.
-What are the main laptop’s specifications?|Around 128 GB of RAM and 10 TB of storage. Its processor, graphics hardware and brand remain open.
-What other devices does he have?|He has a backup laptop stored away, a tablet and a phone. He uses a keyboard, mouse and dark headphones.
+What is XVERSE?|It is everything inside XALPHYN’s computer and the storm of technical ideas in his imagination. Start with the [world index](/xverse/) or the [story of XVERSE](xverse).
+How do ZEOX, NOVA and XVERSE fit together?|ZEOX is the equipment. NOVA runs on his setup. XVERSE extends from what he has made there to what he can imagine, even when he is away from his desk.
+@ XVERSE|whoami
+What does $ WHOAMI mean here?|In the [MEX reader](/xverse/?cmd=whoami#console) it opens his fictional identity. In the article it raises a harder question for a boy who knows his system intimately and still wonders what to do with his life.
+Why is XINO both a name and an assistant?|The public identity has an [optional surname](name). In the fiction, [XINO](xino) is also the assistant that takes requests from XALPHYN. The context tells you which one is meant.
+@ Fiction|cyber-psycho
+What does “cyber-psycho” mean to his creator?|It is the writer’s nickname for the extraordinary intensity of the boy’s interest in technology. His gentleness, shyness and concern for others remain central to him.
+What does it mean for him to glitch?|The image expresses how uncertain his presence can feel to him. At the keyboard the smallest movement is precise. Around other people, he can feel barely present at all.
+@ Fiction|self-reliance
+Why does XALPHYN want to build everything himself?|He enjoys going from a question about a tool to making one that fits exactly how he wants to work. Privacy, curiosity and the freedom to work quietly all matter to him.
+Does relying on himself mean he never needs anyone?|He is remarkably independent at the computer. [Receiving care](receiving-care) can leave him embarrassed and unsure, even on days when he feels painfully alone.
+Why would he make an assistant if he loves doing things himself?|He chooses the work he wants to stay with and can let [XINO](xino) organize the rest. Building the assistant was itself an undertaking he wanted to pursue.
+@ XVERSE|zeox
+What is ZEOX?|The whole computer setup in his private room, centered on [MAX](max). Run [status](/xverse/?cmd=status#console) to see the equipment.
+What other devices does he have?|A connected [laptop](laptop), a spare he keeps stored, a [tablet and pen](tablet) and a [phone](phone). The PC has two LED displays.
+@ XVERSE|max
+What does MAX mean here?|MAX is his main PC. It is part of the larger setup called [ZEOX](zeox).
+Is the laptop his main computer?|His main computer is MAX. The laptop is connected to it. The two machines have distinct roles.
+@ XVERSE|displays
+How many displays are connected to his PC?|Two LED displays. These are separate from the laptop screen.
+What lights the room?|His screens. The windows are shut and the curtains drawn in either version of [his room](room).
+@ XVERSE|laptop
+What are the main laptop’s specifications?|About 128 GB of RAM and 10 TB of storage. Those numbers describe the laptop connected to the PC.
+Does the spare laptop have the same specifications?|He keeps a spare stored away. Its specifications are still open.
+@ XVERSE|tablet
+Does he write by hand?|Yes. He uses a pen on his tablet for journaling. The contents of the journal remain private.
+Who made the tablet’s operating system?|XALPHYN built it himself. The creator has left its name open.
+@ XVERSE|phone
+Did he build an operating system for his phone too?|Yes. He built the phone’s own system as well as the one for his tablet.
+Why does he take his phone outside?|He wants to keep listening to [music](headphones) and stay with his thoughts whenever he has to leave the room.
 @ XVERSE|nova
-Who made NOVA?|The fictional XALPHYN built his operating system for his own equipment and made the software tools he commonly uses.
-Can I install NOVA?|NOVA is fictional. The [interactive terminal](/xverse/#console) lets readers explore the articles without installing anything.
-@ XVERSE|zix
-What is the full name of ZIX?|ZIXEN. The shorter name and the longer one refer to the same kernel.
-Is ZIX another operating system?|ZIX is the kernel within NOVA. It is the part responsible for managing access to the computer’s resources.
-@ XVERSE|zintro
-Where does the name ZINTRO come from?|Z-Internet. It is the privacy-focused open-source browser XALPHYN built.
+Who made NOVA?|The fictional XALPHYN built his operating system to run smoothly and reliably on his own setup. It runs on [MIROX](mirox).
+What inspired NOVA?|Linux. His creator began with [Arch Linux](arch-linux) and enjoyed building his own environment around it.
+Can I install NOVA?|NOVA is fictional. The [interactive terminal](/xverse/#console) opens the wiki in your browser.
+@ XVERSE|mirox
+What is the name of the kernel?|MIROX. XALPHYN built it himself for NOVA.
+How does MIROX fit into NOVA?|MIROX handles the underlying computer resources. NOVA is the whole operating system he uses.
+@ XVERSE|machine-code
+Did he write NOVA and MIROX in VEXA?|The operating system and kernel are the exceptions. He worked in assembly and even binary because he enjoyed the challenge.
+Can he speak in binary?|His creator imagines him as fluent enough to speak in assembly and binary. Technical expressions also slip into unrelated subjects and jokes.
+@ XVERSE|everyday-tools
+Who makes the software he uses every day?|He writes it himself for his own use. The browser and search engine are two examples with names of their own.
+@ Fiction|anonymity
+Why does he make his own tools?|The work fascinates him. He also wants to keep his activity private and leave no trace. That ambition belongs to the character.
+@ XVERSE|zina
+What is ZINA?|The open-source browser he built for private research on the web. It uses [XEARCH](xearch).
+Where does the name ZINTRO come from?|Z-Internet. ZINTRO is an alternate name for ZINA, the same browser.
 @ XVERSE|xearch
-Which search engine does he use?|He built XEARCH for searches through ZINTRO. Both tools reflect his interest in privacy.
-Does the website run XEARCH?|No. This wiki searches the published pages. XEARCH belongs to the fictional world.
+Which search engine does he use?|XEARCH, his own privacy-focused, open-source search engine. He uses it inside [ZINA](zina).
+How is XEARCH pronounced?|X-Search. In the story it brings him exceptionally accurate and detailed results for his research.
+Does the website run XEARCH?|No. The website searches its published articles and pages. XEARCH belongs to the fiction.
+@ XVERSE|one-search
+Is there one article that connects the whole system?|[One search through XVERSE](one-search) follows a question through the browser, search engine, programming language, PC, operating system and kernel.
+@ XVERSE|language
+How many versions of his language are there?|Three. [NEO](neo), [GEMMA](gemma) and [VEXA](vexa) are successive versions. The [versions view](/xverse/?cmd=versions#console) shows the sequence.
+@ XVERSE|neo
+Did NEO or GEMMA come first?|NEO came first. It was basic and lacked some of the precision and detail he wanted.
 @ XVERSE|gemma
-Did NEO or GEMMA come first?|NEO came first. GEMMA is the second version of the programming language he created.
-Is GEMMA a model in this story?|Here GEMMA is the language he used to build his model work. The family of models is called [XILO](xilo).
+What changed in GEMMA?|His second version improved on NEO. Mistakes and unfinished debugging still stood between it and the language he wanted.
+Is GEMMA a model in this story?|GEMMA is his second programming language version. [XILO](xilo) is the name of his model family.
+@ XVERSE|vexa
+What is the final version called?|VEXA. He uses it for his everyday software, including [ZINA](zina) and [XEARCH](xearch).
+Can I see VEXA code in the terminal?|The commands in [MEX](/xverse/#console) navigate this wiki. The author has left the programming language’s syntax open.
 @ XVERSE|xilo
-What does XILO stand for?|**XALPHYN Internal Languages Origin**. It names his family of large language models.
-Where does XILO run?|Locally on XINX, within NOVA. The author has left the training details and model sizes open.
-@ XVERSE|assistant
-How does he control the assistant?|He speaks or types. The assistant is the front end for his models and coordinates smaller background agents.
-What do the agents do?|They help with work the assistant organizes. He can delegate heavy tasks and keep several things going while he concentrates on one himself.
-Is the assistant the Character.AI bot?|No. The assistant works for the fictional boy. The [roleplay character](character-ai) is a separate public bot.
-@ XVERSE|terminal
-What is his favorite way to use the computer?|He loves the terminal and command-line tools. His technical vocabulary sometimes slips into unrelated subjects and jokes.
-Can he speak in binary?|His creator describes him as fluent enough to speak in assembly and binary. This is part of the deliberately extraordinary fiction.
-What can I type in the wiki terminal?|Try **ls**, **status**, **cat max**, **cat zixen**, **find browser** or **open nova**. Use **help** for the commands and **clear** to reset. [Open the terminal](/xverse/#console).
-Are the terminal commands sent to a server?|The command list is interpreted in the page. History is held only in memory. Opening a result navigates to the selected article.
+What does XILO stand for?|The creator gives two readings, **XALPHYN Internal Languages Origin** and **XALPHYN Improved Languages Origin**. Both name the same family of large language models.
+Where does XILO run?|Locally on his own setup. A model from the family powers [XINO](xino).
+How large is the model behind XINO?|The fictional high-reasoning model has billions of parameters. The creator has left the exact count open.
+@ XVERSE|xino
+How does he control the assistant?|He gives XINO commands by voice or text. It knows him well enough to understand precisely what he intends.
+What does XINO manage?|His local assistant organizes his system, assigns work to [background agents](agents) and brings their reports to him.
+Is the assistant the Character.AI bot?|No. XINO works for the fictional boy. The [public roleplay character](character-ai) portrays XALPHYN.
+@ XVERSE|agents
+What do the agents do?|They carry out work assigned by XINO while XALPHYN concentrates on his own task. Open [the agent view](/xverse/?cmd=agents#console) for the connections.
+Who reports back to him?|XINO remains responsible for coordinating the work and reporting to XALPHYN, even when several agents are involved.
+@ XVERSE|mex
+What is his favorite way to use the computer?|His terminal is called MEX. He loves using the command line and the precision of direct control.
+What can I type in the wiki terminal?|Try **$ WHOAMI**, **ls**, **status**, **stack**, **versions**, **agents**, **cat max**, **find browser** or **open nova**. Use **help** for the list and **clear** to reset. [Open MEX](/xverse/#console).
+Are the terminal commands sent to a server?|The page interprets commands locally and keeps the command history in memory. Following a result opens the selected article.
+Can I read the fiction offline?|Download the [EPUB edition](/xverse/#offline) for the persona and linked XVERSE chapters. MEX commands and links outside the book open the website.
+How do I find a topic if I forget its name?|In [MEX](/xverse/#console) enter **map** to see the eight sections. Try **find privacy** for a subject or **cat self** for the story of his self-reliance.
 @ XVERSE|foss
-What does FOSS mean to XALPHYN?|Free and open-source software. The creator and the character share a fascination with how tools work and how to make their own.
+What does FOSS mean to XALPHYN?|Free and open-source software. Both the boy and the creator love learning how the tools they use work and making things of their own.
+@ Identity|arch-linux
+What was the creator’s first Linux distribution?|Arch Linux. He recalls getting used to it within a few days and building his own setup on it.
+Did the creator build NOVA on Arch?|He built his real setup on Arch. Linux inspired the fictional NOVA, which XALPHYN built on his own kernel, MIROX.
 @ Music|artist
 What was the first upload?|[Neon Dreams](song/neon-dreams) appeared on July 10, 2025. It marks the start of SynthBeatsWaves.
 Where is the full track list?|[SynthBeatsWaves](sbw/music/) maintains the recordings, their different versions and the links to each video. The [SBW wiki](sbw/wiki/) gives their history.

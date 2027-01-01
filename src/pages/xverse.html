@@ -3,25 +3,25 @@
     <div>
       <div class="eyebrow rule">Fiction · World index</div>
       <h1>XVERSE</h1>
-      <p class="lead">The world XALPHYN built inside his own operating system. Start at his desk and follow the software down to the kernel.</p>
-      <div class="row"><a class="btn white" href="/articles/xverse/">Read the story {{ARROW}}</a><a class="under" href="/persona/">The persona</a></div>
+      <p class="lead">Everything inside his computer. Everything still taking shape in his head. Enter the private world of XALPHYN, one command at a time.</p>
+      <div class="row"><a class="btn white" href="/articles/whoami/">Start reading {{ARROW}}</a><a class="under" href="#index">Browse the index</a></div>
+      <a class="book-jump" href="#offline">{{BOOK}} Read offline · EPUB</a>
     </div>
-    <div class="shell" id="console" aria-label="XVERSE wiki terminal" role="region">
-      <div class="shell-banner"><span aria-hidden="true">›_</span><b>Wiki terminal</b><small>Fiction</small></div>
+    <div class="shell" id="console" aria-label="MEX wiki terminal" role="region">
+      <div class="shell-banner"><span aria-hidden="true">›_</span><b>MEX</b><small>Wiki terminal</small><a href="/articles/mex/" aria-label="Read about MEX" title="Read about MEX">{{BOOK}}</a></div>
       <div class="shell-log" role="log" aria-live="polite" aria-label="Terminal output" tabindex="0">
-        <div class="cmdline">xalphyn@xinx ~ $ status</div>
-        <div class="report">Setup      <a href="/articles/xinx/">XINX</a> / MAX<br>System     <a href="/articles/nova/">NOVA</a> · <a href="/articles/zix/">ZIX</a> kernel<br>Models     <a href="/articles/xilo/">XILO</a> · local<br>World      <a href="/articles/xverse/">XVERSE</a></div>
-        <div class="cmd-help">Type help or choose a command below.</div>
+        <div class="cmdline">xalphyn@max ~ $ WHOAMI</div>
+        <div class="report"><a href="/articles/whoami/">XALPHYN XINO</a> · 15 · he/him<br>“My Existence is My Silent Era”<br><br>World     <a href="/articles/xverse/">XVERSE</a><br>Setup     <a href="/articles/zeox/">ZEOX</a> / <a href="/articles/max/">MAX</a><br>System    <a href="/articles/nova/">NOVA</a> / <a href="/articles/mirox/">MIROX</a><br>Profile   <a href="/persona/">Full persona →</a></div>
       </div>
       <form action="/articles/" class="prompt" hidden>
         <label for="command">~ $</label><input name="q" id="command" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" maxlength="80" aria-label="Wiki command" placeholder="Enter a command" enterkeyhint="go">
         <button type="submit" aria-label="Run command" title="Run command">{{ARROW}}</button>
       </form>
-      <div class="samples" hidden><button>help</button><button>ls</button><button>cat zix</button><button>cat xilo</button><button>clear</button></div>
+      <div class="samples" hidden><button>whoami</button><button>status</button><button>stack</button><button>versions</button><button>agents</button><button>ls</button><button>help</button><button>clear</button></div>
       <noscript>Explore the links in the index below. Turn on JavaScript to use the terminal.</noscript>
     </div>
   </section>
-  <div class="world-title"><h2>Inside his world</h2><p>Each name opens a wiki article. The terminal searches these entries locally.</p></div>
+  <div class="world-title" id="index"><h2>Inside his world</h2><p>Follow <a class="under" href="/articles/one-search/">one search through XVERSE</a> or pick a subject. In MEX, try <code>cat nova</code> to preview an entry or <code>open nova</code> to read it.</p></div>
   {{WORLD}}
   <div class="endlinks"><a href="/articles/creator-and-character/">The creator and the character</a><a href="/articles/?topic=XVERSE">XVERSE articles</a><a href="/qa/?topic=XVERSE">Technical FAQ</a><a href="/articles/">All articles</a></div>
 </div>

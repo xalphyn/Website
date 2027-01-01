@@ -6,7 +6,7 @@ from urllib.parse import urlparse
 import json
 import shutil
 import os
-import ui, hashlib
+import ui, hashlib, book
 
 ROOT = Path(__file__).resolve().parent
 config = json.loads((ROOT / 'site.config.json').read_text(encoding='utf-8'))
@@ -27,6 +27,7 @@ if OUT.exists():
 OUT.mkdir()
 shutil.copytree(ROOT / 'src' / 'assets', OUT / 'assets')
 shutil.copy2(OUT/'assets/favicon.ico', OUT/'favicon.ico')
+book.build(OUT)
 
 nav_items = [('', 'Home'), ('profile', 'Profile'), ('persona', 'Persona'), ('about', 'About'), ('articles', 'Articles'), ('writing', 'Writing'), ('communities', 'Communities'), ('qa', 'FAQ')]
 assets=OUT/'assets'
@@ -155,6 +156,20 @@ for page in pages:
     (out_dir/'index.html').write_text(layout(page,fragment),encoding='utf-8')
     if slug == '404':
         (OUT/'404.html').write_text(layout(page,fragment),encoding='utf-8')
+# Static mirrors also need a working route for every earlier article URL.
+for prior,current in ui.MOVED.items():
+    folder = OUT/'articles'/prior
+    folder.mkdir(parents=True,exist_ok=True)
+    target = ui.article_url(current)
+    label = escape(ui.stories[current]['title'])
+    (folder/'index.html').write_text(f"""<!doctype html><html lang="en"><head>
+    <meta charset="utf-8"><meta name="robots" content="noindex">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{label} | XALPHYN</title><link rel="canonical" href="{target}">
+    <style>body{{color:white;background:#080808;font:1rem system-ui;padding:8vw}}a{{color:inherit}}</style>
+    <script>location.replace('{target}'+location.search+location.hash)</script>
+    <noscript><meta http-equiv="refresh" content="0;url={target}"></noscript></head>
+    <body><a href="{target}">Continue to {label}</a></body></html>""",encoding='utf-8')
 robots='User-agent: *\nAllow: /\n'
 if SITE_URL and not IS_PREVIEW:
     robots+=f'Sitemap: {SITE_URL}/sitemap.xml\n'

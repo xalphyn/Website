@@ -55,8 +55,16 @@ class Inspector(HTMLParser):
 
 
 def main():
+    import book
+    book.check(OUT)
     manifest = ui.make_pages(json.loads((ROOT / 'pages.json').read_text()))
-    files = sorted(OUT.rglob('index.html'))
+    moved = set()
+    for before,after in ui.MOVED.items():
+        f = OUT/'articles'/before/'index.html'
+        assert after in ui.stories and before not in ui.stories
+        assert 'noindex' in f.read_text() and ui.article_url(after) in f.read_text()
+        moved.add(f)
+    files = sorted(set(OUT.rglob('index.html')) - moved)
     assert len(files) == len(manifest), (len(files), len(manifest))
     preview = os.environ.get('CONTEXT', '').lower() in ('deploy-preview', 'branch-deploy')
     pages = {}
@@ -144,9 +152,26 @@ def main():
         for key, label, _, aliases in items:
             assert ui.article_url(key) in catalog, key
     assert len([x for x in rows if x[0]=='/xverse/' and x[2]=='Page'])==1
-    for slug in ('xverse','xinx','nova','zix','zintro','xearch','gemma','xilo','assistant','terminal'):
+    subjects=[entry[0] for _,items in ui.world_groups for entry in items]
+    assert len(set(subjects))==len(subjects)
+    assert set(k for k,v in ui.stories.items() if v['cat']=='XVERSE') <= set(subjects)
+    for slug in ('xverse','whoami','zeox','max','laptop','displays','tablet','phone','nova','mirox','zina','xearch',
+                 'language','neo','gemma','vexa','xilo','xino','agents','mex','everyday-tools','machine-code'):
+        assert slug in subjects and len(ui.plain(ui.stories[slug]['body']).split()) > 300,slug
         assert '/xverse/' in pages[ui.article_url(slug)].links, slug
     assert 'terminal.js' in (OUT/'xverse/index.html').read_text()
+    assert all(key in subjects for _,_,keys in ui.guide for key in keys)
+    assert len(subjects) >= 42
+    assert set(k for k,v in ui.stories.items() if v['cat']=='Fiction') <= set(subjects)
+    assert '/downloads/XVERSE.epub' in catalog
+    assert '/articles/self-reliance/' in pages['/persona/'].links
+    for name, article in ui.stories.items():
+        assert not re.search(r'\b(?:XINX|ZIX|ZIXEN)\b', ui.plain(article['body'])), name
+    for key,mapping in ui.SECTION_ALIASES.items():
+        ids=pages[ui.article_url(key)].ids
+        assert all(a in ids and b in ids for a,b in mapping.items()), key
+    for required in ('/articles/max/','/articles/zeox/','/articles/mex/','/articles/xino/','/articles/arch-linux/'):
+        assert required in pages['/persona/'].links
     posts = ui.config['announcements']
     assert len(posts['x'])==5 and len(posts['sbw'])==3
     announcement_links = pages[ui.article_url('plans-2027')].links
