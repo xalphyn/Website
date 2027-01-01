@@ -5,7 +5,7 @@
   if (year) year.textContent = String(new Date().getFullYear());
 
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const reveals = document.querySelectorAll('.world-part,.world-gate,.paths>div,.home-story,.reading-list,.update-note,.duo,.projects>section,.link-group,.writing-entry,.continue');
+  const reveals = document.querySelectorAll('.chapter-set,.world-gate,.paths>div,.home-story,.reading-list,.update-note,.duo,.projects>section,.link-group,.writing-entry,.continue');
   reveals.forEach(el=>el.setAttribute('data-reveal',''));
   if (!reduced && 'IntersectionObserver' in window) {
     const observer = new IntersectionObserver((entries) => {
@@ -127,14 +127,33 @@
   const words=s=>normalize(s).split(' ').filter(Boolean);
   function searchIn(text,query){return query.every(w=>text.includes(w)||(w.length>4&&w.endsWith('s')&&text.includes(w.slice(0,-1))))}
   const map=new Map();
-  const indexUrl='/assets/search.json'+new URL(document.currentScript.src).search;
+  const indexUrl='/wiki.json'+new URL(document.currentScript.src).search;
+  const searchNames={
+    whoami:'identity who am i',name:'xalphyn xino surname',xino:'assistant local ai assistant',
+    xilo:'llm models',mirox:'kernel zix zixen',zeox:'hardware xinx setup',max:'pc desktop main computer',
+    zina:'zintro z internet browser',xearch:'x search search engine',mex:'terminal cli',nova:'os operating system',
+    vexa:'programming language',laptop:'ram storage 128gb 10tb','arch-linux':'linux','plans-2027':'break 2027',
+    'character-ai':'c ai character ai roleplay','public-profiles':'socials'
+  };
+  const exactNames=new Map(Object.entries({
+    'xalphyn':'digital-identity','xalphyn xino':'name','xinx':'zeox','zix':'mirox','zixen':'mirox',
+    'zintro':'zina','z internet':'zina','x search':'xearch','terminal':'mex','kernel':'mirox','browser':'zina',
+    'search engine':'xearch','assistant':'xino','local ai':'xilo','llm':'xilo','languages':'language',
+    'os':'nova','operating system':'nova','linux':'arch-linux','pc':'max','setup':'zeox','hardware':'zeox','128 gb':'laptop','128gb':'laptop','10tb':'laptop','10 tb':'laptop',
+    'c ai':'character-ai','character ai':'character-ai','roleplay':'character-ai','2027':'plans-2027',
+    'who am i':'whoami','sbw':'synthbeatswaves','socials':'public-profiles','music':'artist'
+  }));
+  const priority=(slug,phrase)=>slug===(exactNames.get(phrase)||phrase.replaceAll(' ','-'));
   let pending;
   async function getIndex(){
     if(library)return library;
     if(!pending)pending=fetch(indexUrl).then(r=>{if(!r.ok)throw Error();return r.json()}).then(data=>{
-      library=data.map(([url,title,type,body])=>{
-        const text=normalize([title,type,body].join(' '));
-        map.set(url,text);return {url,title,type,text};
+      const rows=[...data.pages,...data.articles,...data.answers.map(a=>({...a,title:a.question,summary:a.answer,category:'FAQ'}))];
+      library=rows.map(({url,title,summary,category:type,sections=[]})=>{
+        const slug=url.startsWith('/articles/')?url.split('/')[2]:'';
+        const parts=sections.map(part=>({...part,headingKey:normalize(part.heading),norm:normalize(part.heading+' '+part.text)}));
+        const text=normalize([title,type,summary,Object.hasOwn(searchNames,slug)?searchNames[slug]:''].join(' '))+' '+parts.map(p=>p.norm).join(' ');
+        map.set(url,text);return {url,title,type,text,summary,slug,parts};
       });return library;
     }).catch(()=>{pending=null;return null});
     return pending;
@@ -162,13 +181,18 @@
     if(articles&&items.length){
       const phrase=query.join(' ');
       if(phrase!==lastOrder){
-        const sorted=phrase?[...items].sort((a,b)=>rank(titles.get(a),phrase,query)-rank(titles.get(b),phrase,query)):items;
+        const order=e=>priority(e.dataset.item,phrase)?-1:rank(titles.get(e),phrase,query);
+        const sorted=phrase?[...items].sort((a,b)=>order(a)-order(b)):items;
         const last=items[0].parentElement.querySelector('.endlinks');
         if(last)last.before(...sorted);
         lastOrder=phrase;
       }
     }
     const label=articles?'article':page.startsWith('/writing')?'post':'answer';
+    if(articles && query.length && !library){
+      $('.count').textContent=pending?'Searching the full articles…':'Full text unavailable. Showing matches in titles and summaries.';
+      return;
+    }
     $('.count').textContent=count?count+' '+label+(count===1?'':'s'):(topic==='Saved'&&!saved.size?'No saved articles on this device yet.':'No matches. Try another topic or search term.');
   }
   function change(){
@@ -181,7 +205,8 @@
     filterInput.value=params.get('q')||'';
     filterInput.addEventListener('input',change);
     buttons.forEach(btn=>btn.onclick=()=>{topic=btn.dataset.filter;change()});
-    apply();if(articles)getIndex().then(apply);
+    if(articles)getIndex().then(apply);
+    apply();
   }
   for(const btn of all('[data-mark]')){
     const key=btn.closest('[data-item]')?.dataset.item||page.split('/')[2];
@@ -202,6 +227,17 @@
     const contents=$('.contents'),links=all('.contents a');
     if(contents && innerWidth>990)contents.open=true;
     links.forEach(a=>a.onclick=()=>{if(innerWidth<=990)contents.open=false});
+    for(const h of all('.prose h2[id]')){
+      const btn=document.createElement('button');
+      btn.type='button';btn.className='section-copy';
+      btn.title='Copy section link';btn.setAttribute('aria-label','Copy link to '+h.textContent);
+      btn.append($('[data-copy-page] svg').cloneNode(true));
+      btn.onclick=async()=>{
+        try{await navigator.clipboard.writeText(location.origin+page+'#'+h.id);say('Section link copied')}
+        catch{location.hash=h.id;say('Link ready in the address bar')}
+      };
+      h.append(btn);
+    }
     function highlight(){
       const current=links.filter(a=>document.getElementById(a.hash.slice(1))?.getBoundingClientRect().top<innerHeight*.33).at(-1);
       links.forEach(a=>{if(a===current)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')});
@@ -210,6 +246,9 @@
   }
   function deepLink(){
     const oldQuestion={
+      'are-xalphyn-and-xalphyn-xino-separate-artists':'does-the-longer-profile-name-mean-a-different-artist',
+      'why-is-xino-both-a-name-and-an-assistant':'does-the-assistant-represent-the-public-identity',
+      'where-does-the-name-zintro-come-from':'does-the-browser-have-an-alternate-name',
       'how-do-xinx-nova-and-xverse-fit-together':'how-do-zeox-nova-and-xverse-fit-together',
       'what-is-the-full-name-of-zix':'what-is-the-name-of-the-kernel',
       'is-zix-another-operating-system':'how-does-mirox-fit-into-nova'
@@ -235,19 +274,64 @@
     try{await navigator.clipboard.writeText(url);say('Answer link copied')}catch{location.href=url;say('Link ready in the address bar')}
   };
   const finder=$('#finder'),field=$('#finder input'),hits=$('.hits');
+  function bestPassage(r,phrase,query){
+    if(!r.parts.length || normalize(r.title).includes(phrase) || (priority(r.slug,phrase)&&!/[0-9]/.test(phrase)))return null;
+    const matches=r.parts.filter(s=>s.id&&searchIn(s.norm,query));
+    return matches.find(s=>s.headingKey===phrase)||matches.find(s=>s.headingKey.includes(phrase))||matches.find(s=>s.norm.includes(phrase))||matches[0];
+  }
+  function excerpt(text,phrase,query){
+    const source=text.toLowerCase();
+    const offsets=[phrase,...[...query].sort((a,b)=>b.length-a.length)].map(w=>source.indexOf(w));
+    const match=offsets.find(i=>i>=0)??0;
+    let start=match<=65?0:Math.max(0,text.lastIndexOf(' ',match-45)+1);
+    let end=text.length;
+    if(end-start>173)end=text.lastIndexOf(' ',start+166);
+    if(end<=start)end=start+166;
+    return (start?'…':'')+text.slice(start,end)+(end<text.length?'…':'');
+  }
   function showResults(){
     if(!library)return;
     const query=words(field.value),phrase=query.join(' ');
-    const score=r=>rank(normalize(r.title),phrase,query)+(r.text.includes(phrase)?0:0.5);
-    let rows=query.length?library.filter(r=>searchIn(r.text,query)).sort((a,b)=>score(a)-score(b)):library.filter(r=>['/profile/','/xverse/','/writing/','/articles/three-channels/','/articles/character-ai/','/articles/plans-2027/','/persona/','/qa/','/communities/'].includes(r.url));
+    const score=r=>{
+      if(phrase==='xverse'&&r.url==='/xverse/')return -3;
+      if(priority(r.slug,phrase))return -2;
+      let number=rank(normalize(r.title),phrase,query);
+      if(r.parts.some(p=>p.headingKey===phrase))number=Math.min(number,.75);
+      else if(r.parts.some(p=>p.headingKey.includes(phrase)))number=Math.min(number,2.5);
+      return number+(r.text.includes(phrase)?0:0.5)+(r.slug.startsWith('the-complete-story')?1:0);
+    };
+    const rows=query.length?library.filter(r=>searchIn(r.text,query)).map(r=>({r,score:score(r)})).sort((a,b)=>a.score-b.score).map(pair=>pair.r):library.filter(r=>['/profile/','/xverse/','/writing/','/articles/three-channels/','/articles/character-ai/','/articles/plans-2027/','/persona/','/qa/','/communities/'].includes(r.url));
     hits.replaceChildren();
-    for(const r of rows){
-      const a=document.createElement('a'),tag=document.createElement('small');
-      a.href=r.url;a.textContent=r.title;tag.textContent=r.type;a.append(tag);a.onclick=()=>finder.close();hits.append(a);
+    if(rows.length){
+      const count=document.createElement('div');
+      count.className='hit-count';count.setAttribute('role','status');
+      count.textContent=query.length?rows.length+(rows.length===1?' result':' results'):'Explore the wiki';
+      hits.append(count);
     }
-    if(!rows.length)hits.innerHTML='<p>No results. Try a name, a community or a topic.</p>';
+    for(const r of rows){
+      const part=query.length?bestPassage(r,phrase,query):null;
+      const a=document.createElement('a'),tag=document.createElement('small'),line=document.createElement('span');
+      a.href=r.url+(part?'#'+part.id:'');
+      line.textContent=r.title;tag.textContent=r.type;
+      if(part){const title=document.createElement('b');title.textContent=part.heading;line.append(title)}
+      if(query.length){
+        const detail=document.createElement('span');
+        detail.textContent=excerpt(part?.text||r.summary,phrase,query);
+        line.append(detail);
+      }
+      a.append(line,tag);a.onclick=()=>finder.close();hits.append(a);
+    }
+    if(!rows.length)hits.innerHTML='<p>No matches. Try a name, a community or a topic.</p>';
     hits.scrollTop=0;
   }
+  hits.onkeydown=e=>{
+    if(!['ArrowUp','ArrowDown'].includes(e.key))return;
+    e.preventDefault();
+    const links=all('.hits a'),i=links.indexOf(document.activeElement);
+    if(e.key==='ArrowUp')(links[i-1]||field).focus();
+    else links[i+1]?.focus();
+  };
+
   async function open(){
     finder.showModal();field.focus();field.select();
     hits.innerHTML='<p>Searching the archive…</p>';

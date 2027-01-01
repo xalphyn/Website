@@ -39,3 +39,11 @@ Keep old routes in ui.MOVED and netlify.toml, old section IDs in ui.SECTION_ALIA
 ## Reading offline
 
 Each build creates /downloads/XVERSE.epub from the full persona and the ordered world index. The original portrait is embedded. Links between included chapters work without a connection. Other links go to the public wiki or their original destinations. The verification step checks the package inventory, reading order, XHTML, images and internal link targets. Keep the issue date and metadata in book.py current for future editions.
+
+## Finding a passage
+
+The builder extracts sections directly from the public prose. Each section keeps its heading, stable fragment identifier, text and destinations. Links inside the text create the “Referenced in” lists. Navigation and suggested reading do not contribute to those lists. Include at least one meaningful in-text reference to each new entry from another page.
+
+The site downloads `/wiki.json` on demand for search. This versioned format contains public articles, page records, questions and answers, and the ordered XVERSE collections. The legacy `/assets/search.json` remains available. Canonical names are displayed in MEX. Older lookup terms are accepted by the search and terminal scripts. When changing a name, keep the introduction and its alternate in the subject’s own article and check older links.
+
+To review a change, search the full site and check both an exact heading and a term buried in a paragraph. Try the MEX help, status, stack and clear controls at a phone width. Check a shared section address and follow the links in both directions. The verifier also checks the JSON export and the structured data against the generated HTML.

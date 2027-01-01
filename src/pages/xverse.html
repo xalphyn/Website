@@ -1,27 +1,40 @@
 <div class="wrap world">
-  <section class="world-head">
-    <div>
-      <div class="eyebrow rule">Fiction · World index</div>
-      <h1>XVERSE</h1>
-      <p class="lead">Everything inside his computer. Everything still taking shape in his head. Enter the private world of XALPHYN, one command at a time.</p>
-      <div class="row"><a class="btn white" href="/articles/whoami/">Start reading {{ARROW}}</a><a class="under" href="#index">Browse the index</a></div>
-      <a class="book-jump" href="#offline">{{BOOK}} Read offline · EPUB</a>
+  <section class="verse-opening" aria-labelledby="verse-title">
+    <div class="verse-hero">
+      <div class="eyebrow rule">XALPHYN · Fiction</div>
+      <h1 id="verse-title">XVERSE</h1>
+      <p class="lead">The world inside XALPHYN’s computer and the storm of ideas in his head.</p>
+      <div class="row"><a class="btn white" href="/articles/whoami/">Start reading {{ARROW}}</a><a class="under" href="#index">Browse chapters</a></div>
+      {{SIGNAL}}
     </div>
-    <div class="shell" id="console" aria-label="MEX wiki terminal" role="region">
-      <div class="shell-banner"><span aria-hidden="true">›_</span><b>MEX</b><small>Wiki terminal</small><a href="/articles/mex/" aria-label="Read about MEX" title="Read about MEX">{{BOOK}}</a></div>
-      <div class="shell-log" role="log" aria-live="polite" aria-label="Terminal output" tabindex="0">
-        <div class="cmdline">xalphyn@max ~ $ WHOAMI</div>
-        <div class="report"><a href="/articles/whoami/">XALPHYN XINO</a> · 15 · he/him<br>“My Existence is My Silent Era”<br><br>World     <a href="/articles/xverse/">XVERSE</a><br>Setup     <a href="/articles/zeox/">ZEOX</a> / <a href="/articles/max/">MAX</a><br>System    <a href="/articles/nova/">NOVA</a> / <a href="/articles/mirox/">MIROX</a><br>Profile   <a href="/persona/">Full persona →</a></div>
+    <div class="mex" id="console" aria-label="MEX wiki terminal" role="region">
+      <div class="mex-bar">
+        <a href="/articles/mex/" title="About MEX"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m3 5 7 7-7 7m9 0h9"/></svg>MEX</a><small>Wiki terminal</small>
+        <button data-run="help" title="List commands" hidden>Help</button>
+        <button data-run="clear" title="Clear terminal" aria-label="Clear terminal" hidden><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M11 20H6l-4-4 12-13 7 6-10 11ZM7 11l7 6m-3 3h10"/></svg></button>
       </div>
-      <form action="/articles/" class="prompt" hidden>
-        <label for="command">~ $</label><input name="q" id="command" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" maxlength="80" aria-label="Wiki command" placeholder="Enter a command" enterkeyhint="go">
+      <div class="shell-log" role="log" aria-live="polite" aria-atomic="true" aria-label="Terminal output" tabindex="0">
+        <div class="mex-command">$ WHOAMI</div>
+        <div class="mex-identity">
+          <img src="/assets/xalphyn-pfp.webp" alt="" width="82" height="82">
+          <div><a href="/articles/whoami/">XALPHYN</a><span>15 · he/him · Fictional</span></div>
+        </div>
+        <p class="mex-quote">“My Existence is My Silent Era”</p>
+        <a class="mex-read" href="/persona/">Full persona {{ARROW}}</a>
+      </div>
+      <form action="/articles/" class="mex-input" hidden>
+        <label for="command">$</label><input name="q" id="command" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" maxlength="80" aria-label="Wiki command" placeholder="Try cat nova" enterkeyhint="go">
         <button type="submit" aria-label="Run command" title="Run command">{{ARROW}}</button>
       </form>
-      <div class="samples" hidden><button>whoami</button><button>status</button><button>stack</button><button>versions</button><button>agents</button><button>ls</button><button>help</button><button>clear</button></div>
-      <noscript>Explore the links in the index below. Turn on JavaScript to use the terminal.</noscript>
+      <div class="mex-shortcuts" aria-label="Quick commands" role="group" hidden><button data-run="whoami">whoami</button><button data-run="status">status</button><button data-run="stack">stack</button><button data-run="versions">versions</button><button data-run="agents">agents</button></div>
+      <noscript>Browse the chapters below or enable JavaScript to use MEX.</noscript>
     </div>
   </section>
-  <div class="world-title" id="index"><h2>Inside his world</h2><p>Follow <a class="under" href="/articles/one-search/">one search through XVERSE</a> or pick a subject. In MEX, try <code>cat nova</code> to preview an entry or <code>open nova</code> to read it.</p></div>
+  <div class="chapter-head" id="index">
+    <div><h2>Chapter index</h2><p id="chapter-count" role="status">{{TOTAL}} chapters in 8 collections</p></div>
+    <label class="chapter-filter" hidden>{{SEARCH}}<input type="search" aria-label="Find a chapter" placeholder="Find a chapter" autocomplete="off"></label>
+    <a class="book-jump" href="#offline">{{BOOK}} Read offline</a>
+  </div>
   {{WORLD}}
   <div class="endlinks"><a href="/articles/creator-and-character/">The creator and the character</a><a href="/articles/?topic=XVERSE">XVERSE articles</a><a href="/qa/?topic=XVERSE">Technical FAQ</a><a href="/articles/">All articles</a></div>
 </div>

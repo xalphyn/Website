@@ -12,7 +12,7 @@ Where can I find the public profiles?|The [profile card](/profile/) collects soc
 What is XALPHYN’s full name?|**XALPHYN XINO**. The surname is optional. XALPHYN alone is the usual name and music credit.
 Why does Facebook use XINO?|The creator made up XINO when a profile form required a surname. It says nothing about his real family name.
 Is XALPHYN an acronym?|No. The creator likes making up distinctive names and chose this one without a hidden meaning.
-Are XALPHYN and XALPHYN XINO separate artists?|No. Both names belong to the same identity. [The credit guide](credits) explains how to credit a track.
+Does the longer profile name mean a different artist?|No. The same person uses the identity across platforms. See [how to credit the music](credits).
 @ Identity|creator-and-character
 How much of the character comes from his creator?|The creator gave him his love of technology, FOSS and synthwave, his curiosity and a life he dreams about. Their experiences and achievements are distinct.
 Does the creator also have ADHD?|He describes himself as having ADHD. He chose to share that trait with [the fictional XALPHYN](attention).
@@ -104,7 +104,7 @@ What is XVERSE?|It is everything inside XALPHYN’s computer and the storm of te
 How do ZEOX, NOVA and XVERSE fit together?|ZEOX is the equipment. NOVA runs on his setup. XVERSE extends from what he has made there to what he can imagine, even when he is away from his desk.
 @ XVERSE|whoami
 What does $ WHOAMI mean here?|In the [MEX reader](/xverse/?cmd=whoami#console) it opens his fictional identity. In the article it raises a harder question for a boy who knows his system intimately and still wonders what to do with his life.
-Why is XINO both a name and an assistant?|The public identity has an [optional surname](name). In the fiction, [XINO](xino) is also the assistant that takes requests from XALPHYN. The context tells you which one is meant.
+Does the assistant represent the public identity?|The fictional boy built [his assistant](xino) for personal use. Readers who want the artist’s social accounts should visit the [profile](/profile/).
 @ Fiction|cyber-psycho
 What does “cyber-psycho” mean to his creator?|It is the writer’s nickname for the extraordinary intensity of the boy’s interest in technology. His gentleness, shyness and concern for others remain central to him.
 What does it mean for him to glitch?|The image expresses how uncertain his presence can feel to him. At the keyboard the smallest movement is precise. Around other people, he can feel barely present at all.
@@ -146,10 +146,10 @@ Who makes the software he uses every day?|He writes it himself for his own use. 
 Why does he make his own tools?|The work fascinates him. He also wants to keep his activity private and leave no trace. That ambition belongs to the character.
 @ XVERSE|zina
 What is ZINA?|The open-source browser he built for private research on the web. It uses [XEARCH](xearch).
-Where does the name ZINTRO come from?|Z-Internet. ZINTRO is an alternate name for ZINA, the same browser.
+Does the browser have an alternate name?|Yes. The [opening of the ZINA article](/articles/zina/#a-closed-window-and-an-open-one) gives the alternate name and explains its origin.
 @ XVERSE|xearch
 Which search engine does he use?|XEARCH, his own privacy-focused, open-source search engine. He uses it inside [ZINA](zina).
-How is XEARCH pronounced?|X-Search. In the story it brings him exceptionally accurate and detailed results for his research.
+How is XEARCH pronounced?|X-Search. He uses [his search engine](xearch) for research in [ZINA](zina).
 Does the website run XEARCH?|No. The website searches its published articles and pages. XEARCH belongs to the fiction.
 @ XVERSE|one-search
 Is there one article that connects the whole system?|[One search through XVERSE](one-search) follows a question through the browser, search engine, programming language, PC, operating system and kernel.
@@ -164,7 +164,7 @@ Is GEMMA a model in this story?|GEMMA is his second programming language version
 What is the final version called?|VEXA. He uses it for his everyday software, including [ZINA](zina) and [XEARCH](xearch).
 Can I see VEXA code in the terminal?|The commands in [MEX](/xverse/#console) navigate this wiki. The author has left the programming language’s syntax open.
 @ XVERSE|xilo
-What does XILO stand for?|The creator gives two readings, **XALPHYN Internal Languages Origin** and **XALPHYN Improved Languages Origin**. Both name the same family of large language models.
+What does XILO stand for?|XALPHYN Internal Languages Origin. The [XILO entry](xilo) explains the alternate reading.
 Where does XILO run?|Locally on his own setup. A model from the family powers [XINO](xino).
 How large is the model behind XINO?|The fictional high-reasoning model has billions of parameters. The creator has left the exact count open.
 @ XVERSE|xino
@@ -243,3 +243,15 @@ Would a new SBW upload mean XALPHYN is back?|A prepared video can be shared whil
 When will regular posting resume?|No return date is confirmed. Both communities are expected to be quiet during the break.
 Where can I send a question or collaboration request?|Use the [private contact form](/contact/). Replies may be delayed or unavailable during the break.
 Can I send an anonymous message?|The [NGL inbox](ngl) accepts notes without a name. It is an external service with its own privacy terms.
+@ XVERSE|mex
+How do I read a chapter without leaving the terminal?|Type **cat** followed by its name for a short preview, for example **cat max**. Use **open max** or follow the preview link for the full chapter.
+Can I use MEX without typing?|Yes. Tap any quick command or open **Help** for more examples. Each linked result takes you to its article.
+Can I bring back a previous command?|Use the up and down arrows in the input. **clear** removes the history from this page.
+Does the terminal give me access to the fictional computer?|No. MEX on this site reads the chapter index. It has no access to your files, the creator’s computer or a live AI model.
+@ XVERSE|xverse
+How do I read the whole story in order?|Begin with [WHOAMI](whoami). Each chapter has links to the surrounding chapters and its collection in the [index](/xverse/#index).
+How do I go back one chapter on the website?|Use the arrow pointing left at the end of a chapter. The collection link beside it returns to that part of the [index](/xverse/#index).
+@ Identity|public-profiles
+Can I share a section instead of an entire article?|Use the link icon beside the section heading. Each heading has a permanent address you can also reach from the contents list.
+How do I find references to an article?|At the end of a chapter, open **Referenced in** to see where other articles discuss it. The links take you to the relevant passages.
+What is included in the downloadable wiki data?|The [JSON file](/wiki.json) contains the public articles, section links, chapter order, FAQ and page summaries. It also includes the persona and About text. Your bookmarks and terminal commands stay out of the file.

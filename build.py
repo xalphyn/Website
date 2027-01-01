@@ -29,10 +29,11 @@ shutil.copytree(ROOT / 'src' / 'assets', OUT / 'assets')
 shutil.copy2(OUT/'assets/favicon.ico', OUT/'favicon.ico')
 book.build(OUT)
 
-nav_items = [('', 'Home'), ('profile', 'Profile'), ('persona', 'Persona'), ('about', 'About'), ('articles', 'Articles'), ('writing', 'Writing'), ('communities', 'Communities'), ('qa', 'FAQ')]
+nav_items = [('', 'Home'), ('profile', 'Profile'), ('persona', 'Persona'), ('xverse', 'XVERSE'), ('about', 'About'), ('articles', 'Articles'), ('writing', 'Writing'), ('communities', 'Communities'), ('qa', 'FAQ')]
 assets=OUT/'assets'
 (assets/'search.json').write_text(ui.search_data(pages))
-version=hashlib.sha256(b''.join((assets/k).read_bytes() for k in ['site.css','site.js','terminal.js','intro.js','search.json','xalphyn-pfp.webp'])).hexdigest()[:12]
+(OUT/'wiki.json').write_text(ui.knowledge(pages,SITE_URL),encoding='utf-8')
+version=hashlib.sha256((OUT/'wiki.json').read_bytes()+b''.join((assets/k).read_bytes() for k in ['site.css','site.js','terminal.js','intro.js','search.json','xalphyn-pfp.webp'])).hexdigest()[:12]
 for file in ROOT.glob('google*.html'):
     shutil.copy2(file,OUT/file.name)
 
@@ -42,7 +43,7 @@ def social_json():
 def nav(slug):
     elements = []
     for href, label in nav_items:
-        active = slug == href or (href == 'articles' and (slug.startswith('articles/') or slug=='xverse'))
+        active = slug == href or (href == 'articles' and slug.startswith('articles/'))
         classes = 'nav-link' + (' is-active' if active else '')
         aria = ' aria-current="page"' if active else ''
         elements.append(f'<a class="{classes}" href="/{href + "/" if href else ""}"{aria}>{label}</a>')
@@ -85,6 +86,31 @@ def layout(page, main):
         'author':{'@type':'Person','@id':person_id,'name':SITE_NAME,'url':url_of('profile')}} if SITE_URL and (slug.startswith('articles/') or slug in ('about', 'persona')) else None
     if article_data and slug=='persona':
         article_data['about']={'@type':'Person','@id':url_of('persona')+'#character','name':'XALPHYN','description':'Fictional digital character. A fifteen-year-old boy fascinated by technology.','image':SITE_URL+'/assets/xalphyn-pfp.webp'}
+    collection=None
+    if article_data:
+        entry=ui.stories.get(slug.split('/')[-1],{})
+        sections=ui.documents['/'+slug+'/']
+        article_data.update({
+            'url':url_of(slug),'image':SITE_URL+'/assets/xalphyn-pfp.webp',
+            'articleSection':entry.get('cat','Fiction' if slug=='persona' else 'Identity'),
+            'wordCount':sum(len(section['text'].split()) for section in sections),
+            'isPartOf':{'@id':site_id},
+            'hasPart':[{'@type':'WebPageElement','name':part['heading'],'url':url_of(slug)+'#'+part['id']}
+                       for part in sections if part['id']]})
+        if entry.get('cat') in ('Fiction','XVERSE') and slug!='articles/foss':
+            article_data['genre']='Fiction'
+            article_data['about']={'@type':'Person','name':'XALPHYN','@id':url_of('persona')+'#character',
+                                   'description':'Fictional character in XVERSE'}
+        if entry.get('related'):
+            article_data['mentions']=[{'@type':'Article','url':SITE_URL+ui.article_url(key),'headline':ui.stories[key]['title']} for key in entry['related']]
+    if SITE_URL and slug in ('xverse','articles'):
+        keys=[k for k,*_ in ui.atlas] if slug=='xverse' else list(ui.stories)
+        collection={'@context':'https://schema.org','@type':'CollectionPage',
+            '@id':url_of(slug),'isPartOf':{'@id':site_id},'name':page['title'].split(' | ')[0],
+            'description':page['description'],'inLanguage':'en','url':url_of(slug),
+            'mainEntity':{'@type':'ItemList','numberOfItems':len(keys),
+                'itemListElement':[{'@type':'ListItem','position':n,'name':ui.stories[key]['title'],
+                                    'url':SITE_URL+ui.article_url(key)} for n,key in enumerate(keys,1)]}}
     writings=None
     if SITE_URL and slug=='writing':
         writings={'@context':'https://schema.org','@type':'ItemList','name':'XALPHYN on Medium',
@@ -104,7 +130,7 @@ def layout(page, main):
         breadcrumb_data={'@context':'https://schema.org','@type':'BreadcrumbList','itemListElement':crumbs}
     if slug=='persona':
         article_data['about']['subjectOf']={'@type':'CreativeWork','name':'XALPHYN on Character.AI','url':ui.chat['details']}
-    ld = '\n'.join('<script type="application/ld+json">'+json.dumps(d,ensure_ascii=False).replace('<','\\u003c')+'</script>' for d in (site_data,person_data,profile_data,article_data,writings,faq_data,breadcrumb_data) if d)
+    ld = '\n'.join('<script type="application/ld+json">'+json.dumps(d,ensure_ascii=False).replace('<','\\u003c')+'</script>' for d in (site_data,person_data,profile_data,article_data,collection,writings,faq_data,breadcrumb_data) if d)
     extra_script=f'<script defer src="/assets/terminal.js?v={version}"></script>' if slug=='xverse' else ''
     preload = '<link rel="preload" href="/assets/xalphyn-pfp.webp" as="image" fetchpriority="high">' if slug in ('','profile','persona') else ''
     return f'''<!doctype html>
@@ -132,6 +158,7 @@ def layout(page, main):
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png?v={version}">
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v={version}">
 <link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png?v={version}">
+<link rel="alternate" type="application/json" href="/wiki.json" title="XALPHYN Wiki data">
 <link rel="manifest" href="/site.webmanifest">
 {preload}
 <link rel="stylesheet" href="/assets/site.css?v={version}">

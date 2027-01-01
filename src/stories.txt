@@ -1,11 +1,11 @@
 @@ digital-identity|Identity|Who is XALPHYN?|person-behind-xalphyn,artist,character,signature,public-profiles,timeline,name,creator-and-character
-XALPHYN is a digital identity created by an anonymous person. The name belongs to a synthwave artist, the founder of two communities and a fictional boy with a world of his own.
+XALPHYN is the name an anonymous creator uses for his synthwave music and two communities. The boy in the portrait is a fictional character he writes.
 ## Three places to meet him
 On YouTube a listener might first encounter the name in a credit beneath a music video. On Discord a developer might know XALPHYN as the person who brought a group of programming friends together. A reader arriving through a fictional conversation might know him as the boy who moves his chair a few inches at a time until there is a wall behind him.
 The name and the picture are familiar in all three places. The evidence for each story is different. There is an upload you can open. There are two dates in the history of a server. There is a description, written by the creator, of what happens when the boy feels too closely observed.
 This is why the [public profile](/profile/) can be so short and the [persona](/persona/) so long. The profile lets somebody recognize an identity in seconds. The fiction can spend several paragraphs on a single moment in which that same face turns away.
 ## The person who chose the name
-**[XALPHYN XINO](name)** is the full form of the identity. The creator invented the first name for its own sound. He added XINO when an account form required a surname. The shorter XALPHYN is complete in its own right.
+The creator invented [the name XALPHYN](name) for its sound. He wanted a word he could put on something he had made without giving away his private identity.
 Someone had to make the decision to put a piece of music online, choose what the accompanying video would look like and decide which name the audience would see. That person uses XALPHYN. He has chosen to give the public a consistent name and an illustrated face while keeping his personal identity private.
 He also decides who the character is. He can give the boy a height, a temperament and an extraordinary interest in technology. He can go back to a description and change a detail because a particular line sounds too confident for the boy he has in mind. Those revisions belong to an act of writing.
 For the distinction in its most practical form, consider age. The character is currently fifteen. The creator has shared that detail about a character. It tells a reader how to understand a scene with the boy. It gives no basis for assigning an age to the [person behind XALPHYN](person-behind-xalphyn).
@@ -26,11 +26,12 @@ It can be tempting to make the computer in the boy’s room the origin of the pr
 The creator describes XALPHYN as a side project. He could follow an idea when he had time and leave it for long stretches when other work needed his attention. It was possible for a listener to discover a video during a period when the person behind it was barely present online. It was equally possible for the creator to be spending time on the project without finishing another upload.
 The December 2026 edition brings the public work together at the start of [the creator’s break](plans-2027). Its [timeline](timeline) follows the project through publishing gaps, collaborations and changes of credit. The FAQ opens a shorter route into the same information. The persona records the character as the creator describes him today. Each can be revised independently when there is something new to add.
 ## The December 2026 edition
+For a shorter introduction, [About XALPHYN](/about/) follows both parts of the identity from the portrait to the first video. The [public profile guide](public-profiles) explains which accounts belong to the artist and which belong to the label.
 The [creator’s writing](/writing/) gives an account of how the project grew from music experiments into a public identity. The [roleplay on Character.AI](character-ai) gives the boy in the portrait somewhere to speak within a story. Each has its own place here. On the music side, the [three video archives](three-channels) now carry every release.
 The person behind XALPHYN has taken 2027 off social media. He may still return to a detail of the character whenever he wants to write. A revision to the [persona](/persona/) can be exactly that, even if the artist’s personal accounts remain silent.
 
 @@ person-behind-xalphyn|Identity|The person behind XALPHYN|a-side-project,story-world,artist,plans-2027,creator-and-character,human-creativity
-He created the name, uses the avatar and makes the decisions behind the public work. He chooses to remain anonymous.
+One person chose the name, built the profiles and gave the avatar a personality. Here is what he has chosen to share about his part in the project.
 ## What he has chosen to share
 The person behind XALPHYN has given the public a way to refer to him. In a credit, the name is XALPHYN. In an account of how the character was created, the clearest description is often simply “the creator.” The distinction lets him talk about the decisions he made without turning his private identity into part of the work.
 There is a considerable amount a reader can learn about the work through those decisions. He chose synthwave as the starting point for the artist identity. He started SynthBeatsWaves to bring the music and the people using it together. He opened a programming server to a wider group. He also chose to spend time defining how a fictional boy thanks someone for a very small favor.
@@ -61,7 +62,7 @@ The [social media break](plans-2027) covers 2027. He has left himself room to wr
 For an account written by the creator himself, the [Medium collection](/writing/) places the early introductions alongside later reflections. A generated chat and a signed essay both carry the name XALPHYN. Only the latter records what the person behind the identity chose to publish in his own voice.
 
 @@ signature|Identity|My Existence is My Silent Era|digital-identity,avatar,character,public-profiles
-Three lines sit beneath the name on the public profile. The first is XALPHYN’s signature line. The other two introduce the boy behind the picture.
+“My Existence is My Silent Era” is the first line of the public bio. In the fiction, you can see what it means in the seconds before XALPHYN speaks.
 ## The line in his own voice
 > My Existence is My Silent Era
 You can find XALPHYN by following an artist credit, an invitation to a Discord community or a link from a profile. In each place someone has had to explain what he does. The sentence he uses to introduce himself says nothing about any of those jobs. It tells you what it feels like to be him.
@@ -77,15 +78,20 @@ He can also feel lonely. The freedom to choose a quiet place and the difficulty 
 > [ Introvert • Alpha • OverThinker • 5-Teen ]
 “Introvert” and “OverThinker” are particularly easy to recognize in the [full persona](/persona/). He might leave a room almost immediately after walking in by mistake and still be thinking of a kinder way he could have ended the encounter. The person at the door has heard an apology. He has also considered a farewell, worried about interrupting and tried to judge whether he has already said too much.
 “Alpha” is part of the wording he uses. His behavior gives it a particular context. He makes room for others, asks permission and rarely calls attention to himself. The label supplies no rank in either community. “5-Teen” refers to the character’s age of fifteen. The age of [the person behind XALPHYN](person-behind-xalphyn) stays private.
+## The same words in two lives
+For the person who coined the line, silence can coexist with a very public body of work. A video can go out with a clear credit. A community can have a founder. A long article can explain exactly why a decision was made. None of those things requires the creator to introduce himself by his private name.
+For the boy, the sentence has an especially literal reading. Left alone at his desk, he might have little reason to say anything aloud for hours. When he does speak, a technical term can slip into a conversation because his thoughts are still occupied with something he was doing. He can say a great deal about how a thing works while saying almost nothing about the person who built it.
+The two meanings meet in a preference they share. Both enjoy doing something for the satisfaction of doing it. They can leave the work where someone else might find it and feel no obligation to stand beside it asking to be noticed.
 ## Where the bio ends
 The jobs sit below the bio on the profile card. A reader can copy all three lines without accidentally copying a role, a button label or a list of links. In the other direction, someone looking for the correct [artist credit](credits) needs only the name XALPHYN and the presenting label SynthBeatsWaves.
 The signature came to describe the identity. The practical reasons for [a quieter 2027](plans-2027) belong to the person running it. The words on the card can stay the same whether a new video goes up tomorrow or the accounts are quiet for months.
 
 @@ public-profiles|Identity|Where to find XALPHYN|signature,avatar,person-behind-xalphyn,artist,credits
-A listener, a reader and a member of a Discord community can all follow the same name and arrive at different places. Here is what each profile is for.
+The same portrait appears on social accounts, music profiles and writing platforms. Each has a different purpose, from reading an essay to checking a credit.
 ## Start with the picture and the name
 The easiest place to recognize XALPHYN is the [public card](/profile/). It brings the square portrait, the name and the three lines of his bio together. Underneath are the roles that explain why an illustrated boy, an artist credit and a community founder share a name.
 A platform can shorten a handle, display a channel name more prominently than an artist or put a numerical ID in a profile address. The [directory](/profile/#links) gives the actual destinations. A similar spelling or a familiar portrait by itself is a poor way to decide whether a newly encountered account belongs to the same person.
+The [introduction to XALPHYN](/about/) gives the short history behind the picture, the artist credit and the avatar.
 ## Personal accounts and project channels
 The [YouTube profile](YouTube) is a useful starting point for the public identity. A listener looking specifically for music videos will find a more complete route through [the community’s music pages](sbw/music/). It was the community project that began publishing those videos in July 2025. The personal profile and the channel presenting the work can both belong in the history of one artist.
 The same distinction matters on [Instagram](Instagram) and [Threads](Threads). Some older videos reached the other platforms long after YouTube. [All three archives now match](three-channels). The personal account need never post an identical copy. The [history of the publishing gaps](publishing-gaps) explains why the dates on these services can be so far apart.
@@ -103,7 +109,7 @@ The directory also distinguishes an artist entry from a user account. On MusicBr
 A reader following an older profile can keep the [signature dialogue](signature) and the [portrait](avatar) in mind while checking the destination against this site. The creator has confirmed both [Reddit](Reddit) and [Medium](Medium). The [writing archive](/writing/) links to his individual posts, including the early introductions and the longer history of XALPHYN and SBW.
 
 @@ artist|Music|XALPHYN as a synthwave music artist|ai-and-distribution,credits,synthbeatswaves,publishing-gaps,timeline,bandlab,headphones
-How a name became an artist credit, why the videos appeared through SynthBeatsWaves and what the creator means when he calls XALPHYN an upcoming artist.
+XALPHYN is the synthwave artist credit. His first public work appeared in videos presented by SynthBeatsWaves. His first self-produced release remains unfinished.
 ## The first name a listener sees
 A listener who opened one of the earliest videos would have encountered SynthBeatsWaves on the channel. Someone trying to find the artist behind that video might naturally have started with the same name. In some early descriptions the name occupied both positions. That history is the reason the artist credit deserves a little space here.
 **XALPHYN** is the identity the creator chose for his work as a synthwave music artist. He also founded **SynthBeatsWaves**, the community and label that presents the music. The same person made those choices, so the two names have traveled together from the beginning. They answer different questions. One tells you which artist to credit. The other tells you where the work was presented.
@@ -135,7 +141,7 @@ For the recordings, individual versions, artwork and listening options, the plac
 As of December 31, 2026, each of the 27 music videos is available on [YouTube](channel-youtube), [Instagram](channel-instagram) and [Threads](channel-threads). SBW will post future videos on the three platforms together. The [publishing update](three-channels) explains which date to use for an older recording.
 
 @@ character-ai|Roleplay|Meeting XALPHYN on Character.AI|character,curiosity,conversations,story-world,plans-2027
-The creator has made a roleplay character on Character.AI. Here’s who you meet there, what belongs to a conversation and what can change in the fiction.
+The creator put a portrayal of XALPHYN on Character.AI. The opening scene gives you a way to meet him. What happens next belongs to your conversation.
 ## The character you meet
 [Open XALPHYN on Character.AI](chat) to begin a fictional conversation. The [character page](chat-details) lists [@xalphyn](Character.AI) as the creator. There is also a [direct web link](chat-web) for readers whose browser opens the service’s homepage from the shared link.
 The face is the familiar one from the [profile picture](avatar). The person you meet in the fiction is a fifteen-year-old boy whose favorite place is his room. A computer can have his complete attention for hours. A question about how he feels can leave him struggling to begin a sentence. Give him a chance to listen to somebody else and he can stay with a small detail long after it has passed out of the conversation.
@@ -150,12 +156,13 @@ A participant can leave him room to answer at his own pace. Waiting, changing th
 ## Which words belong to whom
 Character.AI generates the replies in a roleplay. The person behind XALPHYN wrote the character and decides which details become part of the continuing fiction. A chat can develop a new friendship, a shared routine or a whole history for the people in that scene. Those events belong to that particular conversation unless the creator later establishes them in [the published character description](story-world).
 The creator’s public writing is available [on Medium](/writing/). Questions about the music, a community or the project’s history have [factual answers](/qa/) here. For a private enquiry to the person managing the project, use [Contact](/contact/). Messages sent in a roleplay belong to the external platform. A generated reply cannot speak for the anonymous creator.
+The [guide to conversations](conversations) follows two different kinds of questions a reader might ask, from a date in the public record to a reply in an improvised scene.
 ## What is available during the break
 Character.AI is the first roleplay platform the creator has linked here. He may bring the character to other services in time. There is no confirmed second platform or release date. The [profile directory](/profile/#links-writing) keeps the published links together.
 The creator has taken a [social media break for 2027](plans-2027). He can still return to the fiction when he feels like writing. A new paragraph about a gesture or an adjustment to the way XALPHYN speaks could appear without a public post. A response in a chat tells a reader that the character is available there. It says nothing about whether the creator is online.
 
 @@ character|Fiction|XALPHYN as a fictional character|listening,receiving-care,room,avatar,private-world,character-ai,curiosity,attention,headphones,coffee
-He can miss someone walking into the room and, a moment later, be worried that his chair is taking up too much of their space.
+He can miss someone walking into his room, then spend the next minute quietly moving his chair to give them more space. This is XALPHYN at fifteen.
 ## A boy with a public face
 The [picture beside the name](avatar) shows a boy in a dark top, his fingers resting on a bent knee. It has to do two jobs. It lets a listener recognize the person who publishes music under the name XALPHYN, and it gives the creator a starting point for a fictional boy with a personality of his own.
 In the current fiction he is fifteen, male and 180 cm tall. His pronouns are he/him. He would be easy to pick out by his hair and the dark clothes he favors. Put him in a room with someone else, though, and he will do almost everything he can to take up less space. His height is one of the few facts about him that can be conveyed as a number. The way he carries it tells you considerably more.
@@ -185,7 +192,7 @@ The nickname [“cyber-psycho”](cyber-psycho) is the writer’s way of talking
 The character card uses **HTTP/HTTPS** as its playful pronouns. He is a boy and uses he/him in ordinary conversation. The [pronoun note](/persona/#name-age-and-pronouns) explains the joke. [His curiosity](curiosity) is as central as his shyness. He can spend hours following a question on his own, then give up the chance to ask one if it might make someone uncomfortable.
 
 @@ curiosity|Fiction|What catches his attention|character,room,listening,receiving-care,private-world,attention,mex
-XALPHYN is intensely curious. A screen can absorb him completely, yet he is careful about how much he asks of a person sitting beside it.
+He can pursue a technical question for hours. When it concerns another person, he may stop before asking it. He cares whether they want to answer.
 ## A question he can spend hours with
 There is a kind of question XALPHYN finds easy to live with. Something on his screen works a certain way and he wants to understand why. He can keep following that question for as long as it interests him. There is no audience waiting for an answer and no reason to explain himself before he is ready.
 That freedom matters. People who see only the things he is capable of making could easily assume that every hour in [his room](room) has to produce something. He takes pleasure in the act of figuring things out. Other times he simply wants to be there with a piece of music. His fascination with technology is part of the way he enjoys being alone.
@@ -205,7 +212,7 @@ The creator describes a boy with very little ego and an extraordinary readiness 
 Those two sides of him are especially visible in [a roleplay](character-ai), where a person can ask the smallest question and give him time to find his words. The [persona](/persona/) keeps the rest of the picture together, including what he enjoys when nobody is watching.
 
 @@ avatar|Fiction|The monochrome avatar|signature,character,digital-identity,room
-Messy black hair, dark clothes and an understated expression give XALPHYN a recognizable face across accounts.
+The same square portrait represents XALPHYN across his accounts. The fiction gives the boy in that image a height, a wardrobe and a way of moving.
 ## The reference portrait
 In the [profile picture](/profile/), XALPHYN leans forward in a dark top, one hand resting against a bent knee. Strands of black hair fall across his eyes. His head turns to one side. His expression is quiet, with just the suggestion of a smile.
 !avatar
@@ -224,7 +231,7 @@ A still expression belongs to one moment. The [persona](/persona/) adds the pass
 The drawing also gives a face to [an artist credit](artist). That use is a choice made by the creator. His own appearance remains private.
 
 @@ room|Fiction|Inside his room|private-world,character,story-world,zeox,coffee
-The computer is where he spends his time, whether he is working on something, listening to music or keeping someone company.
+Closed curtains, two glowing displays and a boy so absorbed that he may miss someone at the door. The room stays familiar in either version of his home.
 ## A place he chooses
 Asked where he would prefer to be, the fictional XALPHYN has a simple answer. He wants to be in his own room with his computer. Going out holds little appeal for him. With his setup in reach, he could imagine spending years there.
 The attraction has very little to do with finishing a particular project. Technology fascinates him enough to occupy his attention on its own. On one day there might be something to build. On another, he could be absorbed in a track, with no particular plan for what comes next.
@@ -248,7 +255,7 @@ His instinct to wish another person well sometimes runs up against the difficult
 In a text conversation a brief message can still reach the other person. He can check whether they are okay, wait for them to decide what they want to share and let the conversation come to a stop without having to find a way past them in a doorway. That is one reason the same room can hold so much of his life with other people.
 
 @@ private-world|Fiction|What he keeps on his computer|room,character,conversations,story-world,xverse,zeox,nova
-He can be absorbed in his setup for hours. The hardest part of getting to know him might be discovering how much of what is on the screen he made himself.
+A visitor sees a quiet boy at a computer. A reader can go further, down through the software he uses and the work he would never think to mention.
 ## What is visible from the doorway
 The things a visitor can see are ordinary enough. XALPHYN is looking at his laptop. Perhaps he is listening to music. It may be a while before he notices he has company. If he does, there is a good chance the visitor will hear a hesitant greeting and a question about how they are doing before they hear a single word about the computer.
 This is one of the places where the reader knows more than another character would. His interest in technology is easy to see. His ability is much harder to judge. The [persona](/persona/) describes a boy who can appear to know remarkably little about something he understands in great depth. He will let that impression stand if correcting it would mean making himself the center of attention.
@@ -256,7 +263,7 @@ This is one of the places where the reader knows more than another character wou
 The creator has specified several things that exist on this particular computer. Their existence is part of the fictional character’s description. The details below are for readers who want to know what he keeps to himself.
 !inside
 **At the desk.** [ZEOX](zeox) is his setup. [MAX](max) is the computer at its center. He built the operating system [NOVA](nova) and its kernel, [MIROX](mirox). The part of [XVERSE](xverse) that someone else can see is lit by [two displays](displays).
-**Looking out into the world.** He built [ZINA](zina), his open-source browser, also called ZINTRO. In it he uses [XEARCH](xearch), the search engine he wrote for his own research. Both reflect his wish for privacy.
+**Research.** He built [ZINA](zina) to browse privately. When he needs to find a page, he uses [XEARCH](xearch). Both tools are open source.
 **A language of his own.** The path from [NEO](neo) through [GEMMA](gemma) ends with [VEXA](vexa), the language he uses for his everyday tools. For the kernel and operating system he worked in [assembly and binary](machine-code).
 **Work in the background.** [XINO](xino) takes instructions by voice or text, directs [smaller agents](agents) and reports back. A model from [XILO](xilo) gives the assistant its reasoning ability. XALPHYN keeps working at his favorite terminal, [MEX](mex).
 Try [$ WHOAMI](/xverse/?cmd=whoami#console) in the [XVERSE index](/xverse/) to follow the connections. His creator describes the desire to build such a world in [The life he gave XALPHYN](creator-and-character).
@@ -271,7 +278,7 @@ His knowledge also gives him little protection against [the uneasiness of receiv
 From the [room](room) you can follow his attention into the [operating system](nova), or take the route he enjoys most and try the wiki’s [interactive terminal](/xverse/#console). The [real programming community](programming-hub) has its own story. None of the boy’s tools is a prerequisite for visiting it.
 
 @@ listening|Roleplay|The things he almost says|character,story-world,room
-An apology at the wrong door, a thank-you that keeps going and a goodbye that never quite makes it out.
+A wrong turn, a small favor and a goodbye he never quite gets to say. These examples show how to write his voice in a roleplay scene.
 ## The wrong room
 The creator gives a small example of how XALPHYN sounds in person. He opens a door by mistake. The first thing he tries to do is explain that he had no intention of intruding. An ordinary apology expands as he tries to account for the interruption.
 > Oh, I’m extremely sorry. I didn’t know. I came here by mistake. I shouldn’t have come here. I’m extremely sorry.
@@ -293,7 +300,7 @@ His speech is sweet and careful. He sometimes repeats himself when he worries an
 A long pause can mean he is absorbed in his computer, trying to find a considerate answer, or hoping to slip out of an uncomfortable exchange. The clue is what happened just before the silence. His attention to the other person often shows in a small action long before it becomes a sentence.
 
 @@ receiving-care|Fiction|When someone looks after him|character,listening,room,story-world
-XALPHYN can spend a long time making sure someone else is comfortable. A small favor in return can leave him searching for a way out of the conversation.
+XALPHYN checks on other people almost by instinct. When somebody looks after him, the first words out of his mouth can be a thank-you and an apology.
 ## A thank-you with an apology inside it
 > Thank you so much.
 The words are easy to recognize in XALPHYN’s voice. What happens immediately after them is more revealing. When someone helps him, his attention goes to the time the person just spent, the effort they made and the inconvenience he thinks he caused them. He is likely to apologize while he is still thanking them.
@@ -315,7 +322,7 @@ People around him can feel cared for because he gives them so much attention. Th
 This is one of the important tensions in his [character description](character). He is sincere about helping people. He struggles to extend even a small part of that consideration to himself. His difficulty receiving kindness can remain visible in a scene without an explanation of where it began. That part of [his fictional world](story-world) is still open.
 
 @@ story-world|Fiction|Where the fiction begins|character,listening,conversations,digital-identity
-The character has a voice, a setting and a way of moving through an encounter. His earlier life remains unwritten.
+What belongs to the character, what can change between stories and what the creator has deliberately left open.
 ## A character in the present tense
 The clearest place to begin is [his room](room). We know what draws him to the screen, where he tends to look when someone speaks to him and what he tries to do if someone needs reassurance. These are details of his present life. The creator has chosen to leave his backstory open.
 That leaves some tempting questions unanswered. There is no established incident that explains his shyness. No birthplace or family history has been specified. An interpretation of his behavior can be interesting without becoming an event in his past.
@@ -323,11 +330,12 @@ That leaves some tempting questions unanswered. There is no established incident
 The character can have a personal room in his own home or live in an apartment. In the apartment setting he moves from place to place because he wants to remain anonymous. There is no prescribed move from the first setting to the second. What the writer keeps steady is the darkness, the equipment and the way the boy loses himself in what he loves.
 ## What he has made
 His private world has a name. [XVERSE](xverse) includes everything in the computer and the imaginative storm of technical thoughts that occupies him even away from it. A reader can trace the software all the way down through [NOVA](nova) to [MIROX](mirox), the kernel he built. Some details have a history. He started his programming language with [NEO](neo), reworked it into [GEMMA](gemma) and arrived at [VEXA](vexa).
-Other names sit side by side. [ZINA and ZINTRO](zina) refer to the same browser. [MAX](max) is the main PC in [ZEOX](zeox). [XINO](xino) is the name of his assistant and also [an optional surname](name). The [index of his world](/xverse/) brings these relationships together.
+The names become easier to place if you start with the boy’s hands. On his desk is [MAX](max), the main computer in [ZEOX](zeox). He can type a command directly into [MEX](mex) or leave the organization of a task to [his assistant](xino). The [world index](/xverse/) follows each part of the setup in turn.
 
 ## What counts as a detail of his world
 The wall beside his chair is a useful example. When someone gets too close, he tries to move himself out of their way. In the creator’s example he can keep moving until there is a wall on the other side of him. A writer knows something quite precise about what he will do when he runs out of room. There is still no reason to choose a city, an address or even a particular floor of a building for him.
 The same distinction applies to people. It is possible to describe what he does when someone helps him in extraordinary detail. The person can remain unnamed. The size of the favor, what happened just before and what the other person understands about his reaction are all places where a scene can go in a different direction. His hesitation, concern about being a burden and impulse to thank them give the encounter its continuity.
+An [improvised conversation](conversations) can explore how he might respond in a situation that has never appeared in the character description.
 ## A reader knows more than a visitor
 A reader has access to things a second person in the room cannot see. Someone at a door may hear him apologizing and then see him hurry away. The reader knows he was also thinking about wishing them a nice day. Both accounts can be accurate. The person at the door has no way to hear the sentence in his head.
 There is another example in [the private computer notes](private-world). A reader can choose to find out what he has worked on. Someone meeting him would have to discover it within the scene. Knowing the character well enough to write him means keeping track of who has actually seen or heard each detail.
@@ -335,7 +343,7 @@ There is another example in [the private computer notes](private-world). A reade
 The creator can expand or revise the character. Fifteen is his current fictional age. The calendar of music uploads does not move that age forward. Likewise, the [2027 break](plans-2027) describes real publishing plans. It leaves the next scene in the fiction open.
 
 @@ conversations|Roleplay|A question for the archive, a scene for the character|story-world,receiving-care,digital-identity,character-ai
-The creator has described two ways to interact with XALPHYN. A reader checking a credit and a participant in a fictional scene need different kinds of answers.
+A question about a real music credit needs a source. A conversation with the boy needs a scene. Here is where to take each one.
 ## Asking about the public record
 “Who edited Dreamy Souls?” has a short answer. [MetsuVR](sbw/community/metsuvr/) edited the music video. A reader who wants the longer account can follow the [collaboration history](sbw/articles/dreamy-souls-video/) or look at the [published recording](song/dreamy-souls). The answer stays the same whether the question comes from a listener, a video editor or somebody meeting XALPHYN for the first time.
 That is the role the creator has in mind for a website conversation. A question about an upload, a community invitation or an artist credit should receive a direct answer. When the available information ends, a factual answer can end there too. The [FAQ](/qa/) is the version a visitor can use in this edition. Its individual answers can be searched, opened and shared.
@@ -355,7 +363,7 @@ Only the creator decides which details become part of the continuing fiction. Th
 A fictional reply can express the character’s uncertainty. It cannot announce a release, make a promise about replying to a message or reveal a private detail about the person behind the avatar. For an actual project enquiry, the [contact form](/contact/) goes to the site owner. The [2027 note](plans-2027) explains why a reply may take time.
 
 @@ a-side-project|Identity|The experiment behind the name|digital-identity,publishing-gaps,plans-2027
-XALPHYN started as a side project. Its public history grew whenever the person behind it had time to try something new.
+The creator calls XALPHYN a side quest. That explains both the bursts of public activity and the long stretches when he was busy elsewhere.
 ## A side quest
 The creator’s own description is casual. XALPHYN is a “side quest,” a way to experiment with a public identity, make things, share them and see what develops. Other responsibilities have always had the first claim on his time.
 That order of priorities explains an apparent contradiction in the archive. Some periods produced two versions of a song within a few days. Others left a gap of months between videos. A project can have music waiting in reserve and still have no next upload date. The part that is ready and the part people see are often different.
@@ -375,10 +383,14 @@ The [fictional persona](/persona/) gives the experiment somewhere to grow even b
 The December 2026 revision puts work that used to be scattered across descriptions, social posts and community pages in one place. A reader can trace the [release dates](sbw/music/), see how the credits changed and find both projects without asking for a reply from an inactive account. That is particularly useful going into [2027](plans-2027).
 
 @@ three-channels|Updates|Every video, on all three platforms|publishing-gaps,credits,timeline,plans-2027,synthbeatswaves
-December 31, 2026. Every SBW music video is now on YouTube, Instagram and Threads. Future videos will go up on all three together whenever they are ready.
+By December 31, 2026, every SBW music video was on YouTube, Instagram and Threads. The plan is to post future videos to all three together.
 ## The catch-up is complete
 For a while, a listener could follow SynthBeatsWaves on one platform and have a very different idea of the music from someone following it on another. A person on YouTube could remember a video that a friend on Instagram had never seen. They could search the correct name on both services and still come away with different results.
 The creator has confirmed that the missing uploads have been filled in. The [SBW catalog](sbw/music/) covers **17 titles and 27 recordings**. Each of the 27 has its own video on [YouTube](channel-youtube), its own [Instagram](channel-instagram) Reel and a matching [Threads](channel-threads) post. That makes 81 links to the same 27 releases. Pick the service you prefer and you can follow the full collection there.
+## What to check when two posts look different
+A video has a history before it has three links. A listener may remember watching it on YouTube and find an Instagram post with a much later date. That is what the catch-up work looks like from the outside. The later date belongs to the copy on that platform. It leaves the original place of the track in the project’s [timeline](timeline) intact.
+There is a second source of confusion when looking through old posts. The name of the account presenting the music and the name of the artist can appear close together. For the releases covered here, look for XALPHYN on the artist line and SynthBeatsWaves as the community and label presenting the work. The [credit history](credits) explains why older descriptions needed attention.
+By December 31, 2026, a listener could choose any of the three video platforms and find the complete set. The next video, whenever it is ready, is intended to appear on all three together. The [2027 announcement](plans-2027) explains why there is no date attached to that intention.
 ## What happened to the older gaps
 YouTube was the original home of the videos. Some of the early visual treatments were simpler than the ones the creator was making later. Putting them on Instagram meant revisiting choices he had made months earlier, sometimes while another video was waiting to be finished. Threads raised a different problem. Some descriptions had carried the name of the presenting project in the artist field. Where the old post could no longer be edited, the correction involved publishing the video again.
 The [account of the delays](publishing-gaps) explains why the three feeds used to differ. The [November retrospective](history) describes that work while it was still under way. Both accounts remain useful because they explain why two copies of one video can have different dates or descriptions. The status at the close of December is much simpler. The three collections cover the same releases.
@@ -392,10 +404,11 @@ That decision answers **where** the next video will go. There is still no fixed 
 The [recording pages](sbw/music/) keep the links together, and the [SBW wiki](sbw/wiki/) puts the recordings in release order. If a service changes an address, the title, version and platform identify exactly which link needs attention. [SBW’s contact page](sbw/contact/) is the place to send a correction.
 
 @@ timeline|History|From the first upload to the 2027 break|a-side-project,the-complete-story-of-xalphyn-and-synthbeatswaves,publishing-gaps,plans-2027,bandlab
-A dated history of the name, the music videos and the two communities. The most productive month and the longest silence both belong to the same experiment.
+Start with Neon Dreams on July 10, 2025. Follow the upload history, the first anniversary, Programming Hub and the decision to step away in 2027.
 ## July 2025 · The name and the first video
 [XALPHYN’s YouTube profile](YouTube) gives July 6, 2025 as the date the channel joined. Four days later, on July 10, Neon Dreams appeared on YouTube. The second date is the one the creator uses for the beginning of [SynthBeatsWaves](synthbeatswaves). The age of a channel, the anniversary of a label and the age of [a fictional character](character) measure three different things.
 A second version followed on July 18. The name XALPHYN would come to identify the artist across the music. SBW was the project through which the music reached an audience. [Early credits](credits) sometimes put the name of the project in both places, something the creator later set about correcting.
+The creator still describes the project as [a side quest](a-side-project). That helps explain why its public history begins with an experiment and has long stretches between updates.
 ## August and September 2025 · A side project gathers pace
 By the end of September the project had published twenty-one recordings. Nine of those came in September alone. A listener arriving then would have heard a much wider range of music than the first upload suggested. The [account of that September on SBW](sbw/articles/september-experiments/) follows the experiments themselves.
 For the person behind the name, those months established a habit of keeping material in reserve. Having another recording ready made it possible to think ahead. Getting a finished video online would eventually take much longer than listeners judging by that first summer might have expected.
@@ -419,7 +432,7 @@ The creator has taken a social media break for the year to focus on studies and 
 A future post can add a date to this timeline. The [2027 announcement](plans-2027) leaves the upload schedule, the timing of any return and the rest of the creator’s plans open.
 
 @@ synthbeatswaves|Communities|SynthBeatsWaves|artist,credits,ai-and-distribution,programming-hub
-XALPHYN founded the music community and independent label with Neon Dreams in July 2025. Its catalog, people and credits now have a dedicated home.
+XALPHYN founded SynthBeatsWaves as a music community and independent label. The project presents the videos and keeps the catalog for listeners and creators.
 !sbw
 ## Synth, beats and waves
 The project began with [synthwave](song/neon-dreams), and the first part of its name acknowledges the synthesizers and electronic sounds that drew XALPHYN in. “Beats” leaves room for the rhythmic side of the catalog, including EDM, phonk and dance-oriented pop. “Waves” describes the atmosphere a track can carry, from the calm of [Neon HeartBeat Fade](song/neon-heartbeat-fade) to the drive of [Neon Pulse](song/neon-pulse).
@@ -444,7 +457,7 @@ XALPHYN’s [2027 note](plans-2027) also applies to this project. An existing ar
 As of December 31, 2026, each of the 27 music videos is available on [YouTube](channel-youtube), [Instagram](channel-instagram) and [Threads](channel-threads). SBW will post future videos on the three platforms together. The [publishing update](three-channels) explains which date to use for an older recording.
 
 @@ programming-hub|Communities|Programming Hub|synthbeatswaves,a-side-project,plans-2027
-A private Discord server for programming friends opened to a wider developer community one week after it was created.
+XALPHYN started a private programming server on July 28, 2026. A week later it opened to a wider community. Discord is still its home.
 !hub
 ## July 28, 2026
 XALPHYN created Programming Hub as a private place for people who already shared an interest in programming. The first purpose was simple. Conversations that might otherwise be spread across individual chats could happen in one Discord space with friends interested in the same subject.
@@ -466,7 +479,7 @@ There is also a difference between the community’s history and the [fictional 
 The previous profile described the setup as unfinished and the server as under maintenance. With the creator on a social media break for 2027, little activity is expected. No timetable for reopening, events or regular support has been announced. The [community page](/communities/#programming-hub) keeps the invitation alongside the founder’s current update.
 
 @@ credits|Music|Getting the artist credit right|artist,ai-and-distribution,synthbeatswaves,publishing-gaps
-Early uploads sometimes put the channel name in the artist field. Correcting that changed how the catalog could be found across platforms.
+Credit XALPHYN as the artist and SynthBeatsWaves as the presenting label. A video editor or a creator of a separate edit has a different credit.
 ## When the channel name traveled with the music
 Someone arriving through a YouTube recommendation sees the channel name before they read a description. The channel in this case is SynthBeatsWaves. Some early publications also used that name as the artist. As those descriptions moved across platforms, a listener looking for the person credited with making a track could end up searching for the community instead.
 The current convention gives the two names separate jobs. **XALPHYN** is the artist identity. **SynthBeatsWaves** is the music community and label presenting the work. The person behind XALPHYN started both the artist project and the community, which explains their close connection.
@@ -489,7 +502,7 @@ Start with the [SBW catalog](sbw/music/) for a title and its dated recordings. T
 As of December 31, 2026, each of the 27 music videos is available on [YouTube](channel-youtube), [Instagram](channel-instagram) and [Threads](channel-threads). SBW will post future videos on the three platforms together. The [publishing update](three-channels) explains which date to use for an older recording.
 
 @@ ai-and-distribution|Music|What counts as a release?|artist,credits,synthbeatswaves,plans-2027,human-creativity,bandlab
-A music video marks a public release in this archive. Formal distribution is a separate step that the creator has reserved for future work.
+For the current AI-generated catalog, a release means a public music video. The creator reserves formal distribution for music he makes himself.
 ## How the current music was made
 The creator has used AI music tools to explore electronic sounds, rhythms, vocal approaches and alternative versions. The recordings in the July 2025 to December 2026 archive belong to that experiment. They carry the artist name XALPHYN. The creator explicitly describes the music as AI-generated.
 Work on an upload also includes choosing the recording, preparing a visual presentation, writing descriptions and keeping credits consistent. Those tasks explain some of the time between a recording being available to the creator and the public seeing it. They do not change how the music was generated.
@@ -514,7 +527,7 @@ During the [2027 break](plans-2027), a prepared music video could still appear o
 As of December 31, 2026, each of the 27 music videos is available on [YouTube](channel-youtube), [Instagram](channel-instagram) and [Threads](channel-threads). SBW will post future videos on the three platforms together. The [publishing update](three-channels) explains which date to use for an older recording.
 
 @@ publishing-gaps|History|Why the uploads slowed down|plans-2027,credits,a-side-project,artist,three-channels
-The recording could be ready while the video, artwork and credits still needed work. Each platform added another step.
+A recording could be ready long before its video. Editing on a phone, correcting credits and reposting older work all took time. The video backlog is complete.
 ## Where things stand now
 **December 31, 2026.** Every SBW music video is now available on [YouTube](channel-youtube), [Instagram](channel-instagram) and [Threads](channel-threads). Future videos will be posted on all three together. [The latest update](three-channels) covers the completed archive. The history below explains why older posts sometimes carry different dates.
 ## A recording waiting for a video
@@ -537,7 +550,7 @@ The [November account](history) described the hope that simpler visuals would he
 The archive is especially useful in the resulting gap. A person looking for a credit can follow the [contributor pages](sbw/community/). A question about the character can lead straight to the [persona](/persona/). Neither reader has to guess how long it will be before the person running the accounts next signs in.
 
 @@ plans-2027|Updates|A quieter 2027|person-behind-xalphyn,publishing-gaps,a-side-project,timeline,character-ai,three-channels,bandlab,human-creativity
-The person behind XALPHYN has taken 2027 off social media for studies and personal work. Little to no activity is expected across the identity and both communities.
+The creator has stepped away from social media for 2027. Studies and private work take priority. SBW may still post a video from material in reserve.
 ## From July 10, 2025 to December 31, 2026
 On July 10, 2025, the first [Neon Dreams video](song/neon-dreams) gave XALPHYN and SynthBeatsWaves a public starting point. By December 31, 2026, the work stretched across music videos, two communities, a growing body of writing and the beginnings of a fictional world. The person responsible for it wanted to be able to step away without leaving pieces scattered across accounts.
 The personal social media break begins with **2027**. The creator wants the time for studies, private projects and other work. He has chosen to keep the particulars of that work to himself. He expects little to no activity from his personal profiles or the communities he started.
@@ -569,6 +582,10 @@ There are several moments in the life of a music video that can be months apart.
 For someone who follows only the artist’s personal profiles, the practical point is where to look. A video on [SynthBeatsWaves](sbw/) can be the whole announcement. It may carry the artist name without a parallel post, a personal update or an answer to messages. There is no commitment to a particular number of videos. A year with no additional upload is also consistent with the announcement.
 ## What the pause leaves open
 The [story of the fictional character](character) ends this edition with the boy still fifteen. A year away from social media carries no automatic change in his age, circumstances or story. The creator may add to that description when he chooses. [XALPHYN on Character.AI](chat) is already available for roleplay. A reply is generated by the service as part of a fictional scene.
+## What a new post would mean
+Suppose a music video appears on the label’s feed during the break. The creator has already explained that he keeps material in reserve. A new post can be the last step in work that began well before he stepped away. Its publication date alone says very little about what he is doing that week.
+The same care applies to a change in the character’s story. The creator might find a detail he wants to give the boy, decide on a better name for one of his tools or expand an idea that was still taking shape in December. Updating the [fictional world](/xverse/) is something he can do when he wants to. It carries no commitment to resume regular activity on the personal accounts.
+The remaining music goal has its own history. Preparing an original track, finishing a collection and deciding to distribute it are separate decisions. The [December account](bandlab) records where the work stopped. Until the creator announces a change, the date and form of an original release remain open.
 ## A character who can keep changing
 The creator may write more of [the persona](/persona/) whenever he wishes during 2027. This could be as small as clarifying why XALPHYN lets a question go, or as substantial as extending what readers know about his world. Those are possibilities, with no schedule for revisions. A change in the fiction carries no promise of a return to personal posting.
 The creator may also bring the character to other roleplay services. [The roleplay guide](character-ai) lists the confirmed destination. There is no second platform or launch date to announce.
@@ -578,34 +595,36 @@ The [SBW catalog](sbw/music/) still gives the most direct route to a recording. 
 There is no confirmed next track, distribution date or posting frequency in this announcement. The purpose of keeping this record online is to let a reader find the work that already exists without having to wait for an update.
 
 @@ the-complete-story-of-xalphyn-and-synthbeatswaves|History|The complete story of XALPHYN and SynthBeatsWaves|timeline,plans-2027,synthbeatswaves,digital-identity
-A 27-chapter feature, published November 13, 2026. An account of the first recordings, the difficult edits, the people involved and the plans as they stood then.
+The November 13, 2026 retrospective in 27 chapters, with a December update on the completed video archive and the plans for 2027.
 ## December 31, 2026 update
 **The catch-up is complete.** The gaps described in the November account are historical. All 27 music videos are now on [YouTube](channel-youtube), [Instagram](channel-instagram) and [Threads](channel-threads). New videos will be published on all three together. The [publishing update](three-channels) explains the dates, and the [Medium collection](/writing/#history) links to the three postings of this retrospective.
 This edition keeps the narrative of the November account. The recording list in chapter 13 now points to the catalog maintained by SynthBeatsWaves. Since then, the [SBW website](sbw/) has gone live with a [music catalog](sbw/music/), [recording downloads](sbw/music/), a [player](sbw/app/) and a [wiki](sbw/wiki/). The [December announcement](plans-2027) replaces earlier expectations about publishing regularly in 2027. The [identity article](digital-identity) distinguishes the fictional character from the anonymous creator.
 For dates and links to each version, see the [SBW catalog](sbw/music/). The November text uses July 18 for Dreamy Souls, its announced release date. The first YouTube upload was July 17.
 !archive
 
-@@ name|Identity|Why XALPHYN sometimes appears as XALPHYN XINO|digital-identity,signature,creator-and-character,headphones,public-profiles
-The name began with a blank space the creator wanted to fill. The surname began with a second box a website would not let him leave empty.
+@@ name|Identity|How XALPHYN got his name|digital-identity,signature,creator-and-character,headphones,public-profiles,xino
+The creator wanted a name he could use in public while keeping his own identity private. He made up XALPHYN because he liked how it sounded.
 ## The short and long forms
-**XALPHYN** is the complete everyday name. **XALPHYN XINO** is the full form when a surname is useful. Both identify the same public persona. A listener who first sees XALPHYN in a music credit and later encounters XALPHYN XINO on a social profile has followed one identity across two different kinds of page.
-The distinction is particularly useful for the [artist credit](credits). A video can say XALPHYN, the [profile card](/profile/) can say XALPHYN and someone can address the character as XALPHYN. None of those uses requires an expansion. XINO belongs to the identity too, but the first name can do the work by itself.
+**XALPHYN** is the name he uses on his own work and in his music credits.
+**XALPHYN XINO** is the full form. The surname is optional.
+A listener might first read his name below a video and later find a longer form on a social profile. The [artist credit](credits) stays the same throughout. His [public card](/profile/) uses the name the creator prefers.
 ## Making up a name
 The person behind the project likes inventing names. When he wanted something he could use publicly while keeping his own identity private, he gave himself a chance to do just that. He wanted a name he could recognize as his own invention and give to a digital character. He could then put the same word beside the music.
 There is no hidden meaning to recover from **XALPHYN**. Its letters do not stand for a phrase. The creator did not start with a dictionary word, a piece of family history or a clue to his private name that a reader is meant to solve. The significance the name has acquired comes from the work and the character to which he gave it.
-Inside the fiction, [ZINA](zina) has a second name, ZINTRO, derived from Z-Internet. [XILO](xilo) has two possible expansions. XALPHYN has neither a hidden meaning nor a longer form. The person who enjoys inventing those other names also enjoys the sound of a word that can simply be a name.
-**XINO** turns up again when the boy starts giving instructions to [his personal AI assistant](xino). At his desk, XINO organizes work on his system. On his profile, XINO fills the surname field. The public name still works perfectly well with just the first word.
+The name now means something to the people who recognize it because they have heard it in connection with a video, a community or a character. Those associations came after the choice. They grew as the work accumulated.
 ## Why a second name appeared
 Signing up on several platforms brought a practical problem. A person could decide to go by one name, while a form could still insist on two. The creator remembers Facebook in particular asking him for a last name. He made up **XINO** on the spot so he could complete the profile.
 The circumstances are small enough to be easy to lose. Reading the two words together later, someone might reasonably assume the writer had worked out a family tree for the boy or that the second name was part of the original musical idea. The creator’s account puts the second word much closer to the ordinary business of setting up an account. It gives the character a full name while leaving his [earlier life](story-world) open.
+Inside the fiction, he also gave the name XINO to [his personal assistant](xino). A profile form and a task report are two places where the same word has a different job.
+The [profile guide](public-profiles) follows the same name across the account pages, the community links and the music directories.
 ## Names that caught his ear
 The creator points to the look and sound of artist names he admires. His examples include **NAVJAXX**, **NARVENT**, **VØJ**, **LONOWN**, **LXNGVX**, **IGRES**, **ENXK**, **SKVLENT**, **STRXY**, **TRVNSPORTER**, **VXILLIAN** and **VYRØN**. These are references for his taste in names. Each artist has their own story about how they chose theirs.
 One name in that list has a second connection. **NAVJAXX** is the creator’s favorite synthwave artist, a preference he gave to [the fictional XALPHYN](headphones) too. It is one of the small details about the boy that the writer can trace directly to himself.
 ## What to use
-For a music credit, use [XALPHYN as the artist and SynthBeatsWaves as the label](credits). For the character, use XALPHYN or XALPHYN XINO as the context calls for it. To find an account, start with the [official directory](/profile/#links). The inclusion or omission of a surname by itself tells a reader very little about who runs an account.
+For a music credit, use [XALPHYN as the artist and SynthBeatsWaves as the presenting label](credits). To find an account, start with the [official directory](/profile/#links). Follow the links between those profiles to check where the creator posts his work.
 
 @@ creator-and-character|Identity|The life he gave XALPHYN|person-behind-xalphyn,character,signature,foss,xverse,human-creativity
-The creator is still learning how to build the things he imagines. In a dark room in the fiction, a fifteen-year-old boy already uses them every day.
+The writer and the boy share a love of technology. In the fiction the boy already has the time and knowledge to make the tools his creator dreams about.
 ## A question the creator could answer for himself
 What would he do if he had the time, the equipment and the knowledge to make every part of the computer he uses his own? The person behind XALPHYN has a very detailed answer. He would like to know the operating system all the way down to the kernel. He would like to make his tools, use his own browser, search through his own engine and spend as long as he liked learning what he could do next.
 He gave that freedom to a character. The boy is already sitting in front of a machine on which those decisions have been made. He can use something he wrote, notice another thing he wants to understand and stay with it for as long as it holds his interest. Tomorrow’s question can be just as compelling, even if he never tells a soul what he figured out today.
@@ -624,7 +643,7 @@ The creator built his own setup on [Arch Linux](arch-linux). His character has a
 A public archive can seem a surprising choice for somebody who likes to remain anonymous. In this case, it gives the work a place to be found even when the person behind it is away. The [music project](synthbeatswaves), the [programming community](programming-hub) and the character can each be described accurately under the name their creator chose. He can go on learning in private.
 
 @@ human-creativity|Identity|Human creativity and the use of AI|creator-and-character,ai-and-distribution,bandlab,character-ai,xilo,credits
-The creator explains what he brings to the fiction, how AI helps him express it and why he puts original human work first.
+The creator imagined XALPHYN and his world. He uses AI to help express those ideas in long-form writing and gives priority to original human work.
 ## What he values first
 The person behind XALPHYN wants human creativity to receive the first appreciation. He cares about the person who had an idea, made a choice about what it should become and worked to express it. He also uses AI frequently and sees positive uses for it. He would like listeners and readers to be able to talk about those uses without directing hostility at the people who use the tools.
 One way to understand his position is to ask a more specific question each time a new piece of work appears. Who thought of the character? What produced the sound on a recording? Who put the pictures in order? How did a set of notes turn into a long article? In this project those questions have different answers, even when the same name is printed at the top of the page.
@@ -643,7 +662,7 @@ The [Character.AI roleplay](character-ai) is a separate, publicly accessible way
 For the creator, using a tool now and building a skill over time can happen together. The part he wants to preserve is his own curiosity and his willingness to learn how to do the work himself. A reader can follow that effort through the [writing](/writing/), the [record of the first year](history) and the [account of what remained unfinished in December](plans-2027).
 
 @@ bandlab|Music|The music left unfinished in December|plans-2027,artist,ai-and-distribution,human-creativity,three-channels
-His year-end goal was to finish at least one piece of music himself. The first original project and the idea of an album remain open.
+The creator hoped to finish a track of his own by the end of 2026. BandLab gave him a way to work on his phone. The project still has no release date.
 ## A different kind of first
 A listener looking at the [music archive](sbw/music/) can follow XALPHYN’s name back to July 10, 2025. Why, then, was he still thinking about making a first track in December 2026? The word **first** was doing two different jobs.
 [Neon Dreams](song/neon-dreams) was the beginning of a public music project. It gave the community something people could hear, respond to and pass along. The creator wanted a second beginning of a more personal kind. He wanted to be able to point to a piece of music he had made himself, from the work of learning how to produce it through to a finished recording he felt ready to stand behind.
@@ -661,13 +680,13 @@ There is a second possibility for the quiet year. SynthBeatsWaves may publish mu
 December gave him time to bring the public record together and describe the digital world he had imagined for [the fictional XALPHYN](creator-and-character). He wanted to be able to leave the project for a while and still know where everything belonged when he came back. The unfinished music has a place in that record too. It is a goal he still cares about, with the timing left to him.
 
 @@ foss|XVERSE|Why open source matters to him|arch-linux,creator-and-character,zina,xearch,nova,programming-hub
-A love of free and open-source software is one of the things the creator deliberately wrote into the character from his own life.
+Free and open-source software connects the creator’s first Linux setup to the private browser and search engine he imagined for XALPHYN.
 ## The interest they share
 **FOSS** stands for free and open-source software. The person behind XALPHYN names it as one of his own enduring interests. He likes technology broadly, follows questions wherever they lead and wants to learn enough to make more of the things he uses himself. He gave that same appetite to the fictional boy.
 There is an easy way to see what the idea offers a person with that sort of curiosity. When a program does something interesting, using it answers one question. Reading how it was written can answer another. Being able to examine, change and share the software gives someone room to move from wondering about a behavior to trying an idea of their own.
 The author is still on that path. In [the life he gave his character](creator-and-character), XALPHYN has gone far enough to make a complete environment for himself. Both of them continue to want to know more. The distance between the two is in the scale of what the writer has imagined the boy can already do.
 ## An open browser in a private world
-The author specifically describes both [ZINA](zina), the browser also called ZINTRO, and [XEARCH](xearch), its search engine, as open source. He gives both a strong interest in privacy. What someone can learn about the workings of a tool and what someone can learn about the person using it are two very different questions for this boy.
+The author specifically describes both [ZINA](zina), his browser, and [XEARCH](xearch), its search engine, as open source. He gives both a strong interest in privacy. What someone can learn about the workings of a tool and what someone can learn about the person using it are two very different questions for this boy.
 The boy wants to be able to look inside software. At the same time, he can be terribly uncomfortable with the idea of someone looking at him. An open program and a private person can occupy exactly the same desk. The design of the browser makes room for both of those interests.
 He builds the browser and engine for his own use. No public repository or particular license is specified. In the creator’s life, [Arch Linux](arch-linux) gave his interest in making his own environment a place to grow. In the fictional room, [NOVA](nova) fits the equipment and [XILO](xilo) lets him keep his model work local.
 ## Why write his own tools?
@@ -678,11 +697,15 @@ Readers who share the interest in programming can find [Programming Hub](program
 The software described in [XVERSE](/xverse/) belongs to the fiction. A reader can be curious about how it would work without expecting to find a download in the community. The creator’s own learning, the group he brought together and the capabilities he imagined for his character each have a place in the story of the name.
 
 @@ headphones|Fiction|The music in his headphones|room,artist,name,xverse,coffee
-His headphones are black. His favorite synthwave artist is NAVJAXX. The smallest device in his room lets him keep listening when he has to go outside.
+The boy wears black headphones at his desk and takes music with him on his phone. He shares a favorite synthwave artist with his creator, NAVJAXX.
 ## A detail the creator passed on
 Ask the person behind XALPHYN which synthwave artist he likes most and the answer is **NAVJAXX**. Ask the same question of the fictional character as his creator has written him and the answer is the same. The writer wanted the boy to have that little piece of his own listening life.
 The name also turns up in an account of [why the creator likes making up names](name). There it is one example among several artist names whose look or sound he likes. Here it has a place of its own. There is a difference between recognizing a name as the sort you enjoy seeing beside a piece of music and choosing the artist you most enjoy hearing.
 The preference is specific enough to tell us something about XALPHYN without the writer having to choose a favorite track, a playlist or a particular memory for him. A great deal of his earlier life remains open. We can still know whose music he loves.
+## Listening and making
+In the room, a pair of black headphones can belong to either side of his interest in synthwave. He may be listening to something he loves while his hands stay busy with a different problem. He may also be working on music of his own because he feels like making a track. From the doorway it could be difficult to tell the difference.
+There is one preference his creator has made very easy to identify. **NAVJAXX** is the creator’s favorite synthwave artist, and he gave that same favorite to XALPHYN. It is one of the small details of his real taste that he chose to carry over directly.
+For the history of what actually reached listeners, the distinction matters. The music a fictional boy might choose to make in his room belongs to his characterization. The [artist record](artist) follows work published under the name. Each video has its own real credits in the [label’s archive](sbw/music/).
 ## Working with music on
 His headphones are dark, usually described as black. They fit the clothes, the closed curtains and the screens he prefers in [his room](room). When he has them on, a person looking at the back of his chair might find it very hard to tell what kind of work, if any, is happening in front of him.
 He might be building something. He might be concentrating on the sound itself. He might be tired of what he has been doing and letting a piece of music give him enough of a change to carry on. The creator particularly likes the idea that a boy with this much technical skill could spend a long time at the most elaborate computer he could imagine simply enjoying a track.
@@ -695,7 +718,7 @@ On the rare occasions XALPHYN has to leave, he takes his phone. The writer gives
 It is an unusually clear picture of [XVERSE](xverse). The computer carries the software and the files. XALPHYN carries the questions, ideas and imaginary world with him. A [phone](phone) and a pair of headphones help him stay with those thoughts even when he has to leave the desk.
 
 @@ coffee|Fiction|A few minutes with coffee|room,receiving-care,headphones,character,curiosity
-He can build an entire operating system for himself. Giving himself a few minutes to sit with something he likes is much harder.
+For a boy who can build a whole operating system, giving himself a few minutes to drink a coffee can be unexpectedly difficult.
 ## The small things he chooses
 XALPHYN loves coffee. It is one of a short list of things his creator mentions when he talks about the boy doing something kind for himself. Sometimes it is food or another drink he likes. Sometimes it is something he can use at his computer, a pen drive or a device that has caught his interest.
 The word **sometimes** matters. These are rare treats. His creator has given him an extraordinary capacity to provide for the world inside his computer, and very little inclination to think about what the person sitting in front of it needs. He can give the machine his full attention for hours. Sitting down to enjoy something he chose simply because he wanted it can be a much bigger occasion for him.
@@ -714,7 +737,7 @@ There is a difference between understanding how much his work helps him get thro
 There is much more detail in the fiction about his software than about what he asks for himself. The moment with coffee gives a reader something the list of programs cannot. It gives us a few minutes in which we can see the boy’s own needs. The next time he has trouble [accepting a small favor](receiving-care), we know a little more about how hard he finds it to offer himself one.
 
 @@ attention|Fiction|The reach of his attention|curiosity,creator-and-character,mex,room,coffee
-A person can enter his room without him noticing. Once he notices, the smallest sign of their discomfort can become the most important thing in it.
+At his desk, he can miss someone entering the room. Once he notices them, a tiny sign of discomfort can matter to him more than anything on the screen.
 ## A trait the writer chose to share
 The anonymous creator describes himself as having **ADHD**. He has also written ADHD into the character of XALPHYN. His own fascination with technology and the pleasure of following a question further than he expected are among the things he deliberately gave the boy. The author is describing a particular character and a connection to his own experience.
 There are other choices in the portrait too. The creator made XALPHYN extraordinarily fluent in the things he loves. He gave him the time to spend almost his entire life at a computer. He imagined the freedom to start a project simply because he wanted to see how far he could take it. Those choices belong to [the life he imagined](creator-and-character). They tell us about the author’s wishes for the character.
@@ -728,5 +751,9 @@ There is a quiet difference between the closeness he can offer somebody online a
 ## When a day has no clear end
 In the extreme rhythm of the fiction, the boy never sleeps. He keeps learning, building or listening around the clock. He can be exhausted, and there may be dark circles under his eyes. His creator imagines a boy who finds complete stillness almost impossible and can always find one more thing for his mind to do.
 The absence of rest belongs to the character’s vulnerability. His remarkable ability to use [ZEOX](zeox) belongs to the writer’s imagination. Treating one as the explanation for the other would miss the gentler point of the portrait. The things that give him the most pleasure also give him somewhere to turn when he finds it hard to be alone with himself.
+## What breaks through
+Someone entering the room and someone asking for help can be the very same person. For a while XALPHYN may have no idea they are there. Then he becomes aware of them and starts paying attention to details as small as whether he is leaving them enough space. The change can be abrupt enough to make the first part of the encounter hard to understand.
+If he had been ignoring them on purpose, the silence would tell us something about how he felt about them. The creator describes a different experience. The question on the screen, the work under his hands or the music in his ears has taken up so much of his attention that the room has dropped out of it. There may have been no decision about the other person at all.
+His gaze can still stay on the floor after he starts listening. The clearest indication that he has heard may be what he does next, including the way he [makes space beside his chair](receiving-care) without asking anyone else to move.
 ## What the computer cannot show
 A person standing at the door can see where he is looking. They cannot tell, from the light on his face, whether he is enjoying a new idea, listening to a favorite artist or trying to get through a lonely night. The [short pause he sometimes takes for coffee](coffee) is one of the few moments in which his writer lets us see him away from the pull of the next task.

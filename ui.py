@@ -166,6 +166,10 @@ SECTION_ALIASES={'gemma': {'one-language-across-two-versions': 'the-middle-of-th
           'one-program-among-many': 'the-value-of-the-pair',
           'the-name-and-its-origin': 'two-names-for-one-browser'}}
 
+SECTION_ALIASES['zina'].update({'the-name-and-its-origin':'a-closed-window-and-an-open-one',
+                                'two-names-for-one-browser':'following-a-question'})
+SECTION_ALIASES['xino']['a-name-he-shares']='the-assistant-on-his-computer'
+
 def read_stories():
     collection={}
     text='\n'.join((root/'src'/file).read_text() for file in ('stories.txt','xverse.txt'))
@@ -204,6 +208,18 @@ def historical():
     part=original.split('<div class="article-body">')[1].split('<div class="article-links">')[0].strip().rsplit('</div>',1)[0]
     part=re.sub('<section id="(.*?)"><h2>',r'<section><h2 id="\1">',part)
     part=part.replace('<h2>Official attribution','<h2 id="attribution">Official attribution').replace('<h2>Editorial note','<h2 id="note">Editorial note')
+    updates={
+        13:('The music archive at the end of December','The video catalog now matches across all three platforms.', 'three-channels'),
+        14:('Instagram has caught up','Every video on YouTube is also on Instagram and Threads.', 'three-channels'),
+        15:('Credits now','XALPHYN is the artist. SynthBeatsWaves presents the music.', 'credits'),
+        17:('Year-end update','The three video collections now match. The next step is to publish each new video on all three platforms together.', 'three-channels'),
+        24:('The 2027 break','The creator has stepped away. SBW may publish material already in reserve, with no fixed schedule.', 'plans-2027'),
+        25:('What actually happened','The video backlog is complete. The planned original release remained unfinished at the end of December.', 'bandlab')}
+    for number,(tag,detail,ref) in updates.items():
+        target=f'<h2 id="sbw-section-{number}">'
+        cut=part.index('</h2>',part.index(target))+5
+        note=f'<aside class="archive-update"><b>{tag}</b> {detail} {a(article_url(ref),"Read the update →")}</aside>'
+        part=part[:cut]+note+part[cut:]
     return '<hr><p class="eyebrow">Original feature · November 13, 2026</p>'+part
 
 def figure(img,alt,caption):
@@ -236,6 +252,68 @@ for key,story in stories.items():
     for tag,value in extras.items():story['body']=story['body'].replace(tag,value)
     story['time']=max(1,round(len(plain(story['body']).split())/210))
     for related in story['related']:assert related in stories,related
+# Only published prose goes into these records. Leave navigation and suggested
+# reading out of both the section search and the list of real incoming links.
+def text_of(html):
+    html=re.sub(r'</(?:p|blockquote|li|h[2-5]|figcaption|section)>',' ',html)
+    return ' '.join(unescape(re.sub('<[^>]+>','',html)).split())
+
+def sections_of(body):
+    result=[]
+    starts=list(re.finditer(r'<h2 id="([^"]+)">(.*?)</h2>',body))
+    edges=[0]+[m.start() for m in starts]+[len(body)]
+    for n,(a0,b0) in enumerate(zip(edges,edges[1:])):
+        part=body[a0:b0]
+        anchor=title=''
+        if n:
+            anchor,title=starts[n-1].groups()
+            part=body[starts[n-1].end():b0]
+        if text_of(part) or title:
+            links=dict.fromkeys(unescape(href) for href in re.findall(r'<a [^>]*href="([^"]+)"',part))
+            result.append(dict(id=anchor,heading=plain(title),text=text_of(part),links=list(links)))
+    return result
+
+documents={article_url(key):sections_of(story['body']) for key,story in stories.items()}
+documents['/persona/']=sections_of(persona)
+documents['/about/']=sections_of((root/'src/pages/about.html').read_text().replace('{{SBW}}',sbw))
+incoming={}
+for source,sections in documents.items():
+    for part in sections:
+        for href in part['links']:
+            dest=href.split('#')[0].split('?')[0]
+            if dest!=source and dest in documents:
+                incoming.setdefault(dest,{}).setdefault(source,part)
+def cited_in(slug):
+    dest='/'+slug+'/' if slug in ('about','persona') else article_url(slug)
+    links=[]
+    for source,part in incoming.get(dest,{}).items():
+        story=stories.get(source.rstrip('/').split('/')[-1],{})
+        title=story.get('title',{'/persona/':'The XALPHYN Persona','/about/':'About XALPHYN'}.get(source,''))
+        url=source+('#'+part['id'] if part['id'] else '')
+        links.append(f'<a href="{h(url)}">{h(title)}<span>{h(part["heading"])}</span></a>')
+    if not links:return ''
+    return f'<details class="mentions"><summary>Referenced in {len(links)} other '+('articles' if len(links)>1 else 'article')+'</summary>'+''.join(links)+'</details>'
+
+def knowledge(pages,origin):
+    export={'name':'XALPHYN Wiki','site':origin,'language':'en','format':1,
+            'collections':[dict(name=name,chapters=[article_url(item[0]) for item in items]) for name,items in world_groups],
+            'articles':[],'answers':[],'pages':[]}
+    for url,sections in documents.items():
+        key=url.rstrip('/').split('/')[-1]
+        entry=stories.get(key)
+        if entry:
+            export['articles'].append(dict(url=url,title=entry['title'],category=entry['cat'],summary=entry['desc'],
+                sections=sections,related=[article_url(k) for k in entry['related']]))
+    for url,title,kind,body in json.loads(search_data(pages)):
+        if kind=='FAQ':
+            export['answers'].append(dict(url=url,question=title,answer=body))
+        elif kind in ('Page','Medium'):
+            sections=documents.get(url,[])
+            desc=next((p['description'] for p in pages if p['slug']==url.strip('/')),body) if sections else body
+            export['pages'].append(dict(url=url,title=title,category=kind,summary=desc,sections=sections))
+    return json.dumps(export,ensure_ascii=False,separators=(',',':'))
+
+
 def reading(slug,title,dek,body,category,related,minutes):
     toc=''.join(a('#'+k,plain(v)) for k,v in re.findall('<h2 id="(.*?)">(.*?)</h2>',body))
     toc=f'<details class="contents"><summary>On this page</summary><div>{toc}</div></details>'
@@ -283,13 +361,13 @@ def reading(slug,title,dek,body,category,related,minutes):
         nextlinks+=a(chat['share'],'Meet XALPHYN on Character.AI','chat-link','out')
     trail = a('/xverse/','XVERSE') if category=='XVERSE' else (a('/articles/?topic='+category,category) if slug!='about' else h(category))
     return f"""<div class="wrap reading">
-      <div class="readhead"><div class="eyebrow">{a('/articles/','Articles')} <span>/</span> {trail}</div>
+      <div class="readhead"><div class="eyebrow">{a('/articles/','Articles')} <span>/</span> {trail}{' <span>/</span> Fiction' if category=='XVERSE' and slug!='foss' else ''}</div>
       <h1>{h(title)}</h1><p class="lead">{h(dek)}</p>
       <div class="readmeta"><img src="/assets/xalphyn-pfp.webp" width="34" height="34" alt=""><a href="/profile/">XALPHYN</a><span>{'Nov 2026 · Archived' if slug==archive else 'Jan 2027'}</span><span>{minutes} min read</span></div></div>
       {lead}<div class="readgrid"><aside>
         <div class="actions">{b('mark','Save article on this device','mark','aria-pressed="false"') if slug not in ('about','persona') else ''}{b('copy-page','Copy link','link')}{b('size','Larger text','type','aria-pressed="false"')}</div>
         {toc}</aside>
-        <article class="prose">{body}{reading_path(slug)}
+        <article class="prose">{body}{reading_path(slug)}{cited_in(slug)}
         <div class="continue"><h2>Further reading</h2>{nextlinks}{a('/articles/','All articles')}</div></article></div></div>"""
 def story_html(key):
     v=stories[key]
@@ -334,12 +412,12 @@ def writings():
     return markup
 world_groups=[
     ('The boy',[
-        ('whoami','$ WHOAMI','Who is XALPHYN XINO?','identity who'),
+        ('whoami','$ WHOAMI','Who is XALPHYN?','identity who'),
         ('xverse','XVERSE','The computer and his imagination','world'),
         ('avatar','Avatar','The face of the identity','portrait pfp'),
         ('cyber-psycho','Cyber-psycho','What the nickname means','obsession cyberpsycho'),
         ('self-reliance','Self-reliance','Why he builds everything himself','independence self build alone'),
-        ('character','The character','His life away from the keyboard','persona'),
+        ('character','The character','His character and temperament','persona'),
         ('signature','The silent era','The words he lives by','bio motto'),
     ]),
     ('His room',[
@@ -354,39 +432,39 @@ world_groups=[
     ('Hardware',[
         ('zeox','ZEOX','His entire setup','hardware setup desk'),
         ('max','MAX','The PC at the center','computer pc desktop'),
-        ('displays','Two LED displays','The screens connected to MAX','led monitors display screens'),
+        ('displays','Two LED displays','His two screens','led monitors display screens'),
         ('laptop','Laptops','The connected laptop and the spare','laptops ram storage backup'),
         ('tablet','Tablet and pen','His journal and a dedicated OS','tab pen stylus journal'),
         ('phone','Phone','His own mobile OS and music','mobile smartphone'),
     ]),
     ('The system',[
         ('nova','NOVA','The operating system','os system'),
-        ('mirox','MIROX','The kernel beneath NOVA','kernel'),
-        ('machine-code','Assembly & binary','How he wrote NOVA and MIROX','assembly binary asm'),
+        ('mirox','MIROX','The kernel','kernel'),
+        ('machine-code','Assembly & binary','Writing the system by hand','assembly binary asm'),
         ('mex','MEX','His favorite terminal','terminal cli shell'),
         ('everyday-tools','Everyday tools','Software he writes for himself','tools software apps'),
     ]),
     ('The web',[
         ('one-search','One search','From a question to the kernel','walkthrough journey'),
-        ('zina','ZINA','His browser, also called ZINTRO','browser zintro z-internet'),
-        ('xearch','XEARCH','X-Search, his private search engine','x-search search engine'),
+        ('zina','ZINA','Private web browser','browser zintro z-internet'),
+        ('xearch','XEARCH','Private search engine','x-search search engine'),
         ('anonymity','Anonymity','Why he wants to leave no trace','privacy'),
     ]),
     ('His language',[
         ('language','Three versions','The history of his programming language','code programming languages'),
-        ('neo','NEO','01 · A first attempt','v1'),
-        ('gemma','GEMMA','02 · The work of debugging','v2'),
-        ('vexa','VEXA','03 · The language he uses now','v3'),
+        ('neo','NEO','First version','v1'),
+        ('gemma','GEMMA','Second version','v2'),
+        ('vexa','VEXA','Final version','v3'),
     ]),
     ('Local AI',[
         ('xino','XINO','His personal AI assistant','assistant voice'),
         ('xilo','XILO','His family of language models','llm models ai'),
-        ('agents','Agents','The work XINO coordinates','agent reports tasks'),
+        ('agents','Agents','Coordinating work in the background','agent reports tasks'),
     ]),
     ('Origins',[
         ('story-world','The fiction','The boundary between stories and roles','fiction'),
-        ('name','XALPHYN XINO','How he got his name','xalphyn surname'),
-        ('creator-and-character','The creator','The life he imagines for the boy','creator writer'),
+        ('name','The name','How he got his name','xalphyn surname'),
+        ('creator-and-character','The creator','The person behind the fiction','creator writer'),
         ('arch-linux','Arch Linux','What inspired NOVA','arch linux'),
         ('foss','FOSS','Free and open-source software','opensource'),
         ('human-creativity','Human creativity','The author’s approach to AI','creativity'),
@@ -424,7 +502,10 @@ def guide_panel(slug):
 def reading_path(slug):
     for i,(key,label,number,group) in enumerate(atlas):
         if slug==key:
-            nav=a('/xverse/#group-'+str(number),f'XVERSE / {group}')
+            nav=a('/xverse/#group-'+str(number),f'{i+1} of {len(atlas)} · {group}')
+            if i:
+                prev,prev_title,_,_=atlas[i-1]
+                nav+=a(article_url(prev),'← '+prev_title)
             nav+=a('/xverse/?entry='+key+'#console','Open in MEX')
             if i+1<len(atlas):
                 after,title,_,_=atlas[i+1]
@@ -433,16 +514,53 @@ def reading_path(slug):
             return f'<nav class="chapter-path" aria-label="XVERSE reading order">{nav}</nav>'
     return ''
 
+def signal():
+    # A small, motion-optional landscape of interpolated Bézier curves.
+    curves=[]
+    for n in range(33):
+        t=n/32
+        points=[(0,84),(65,84),(89,60+80*t),(151,77-19*t),
+                (226,98-59*t),(251,-34+217*t),(343,69+20*t),
+                (402,135-24*t),(437,101-105*t),(515,91-45*t),
+                (562,85-7*t),(590,77),(654,77)]
+        path='M'+' '.join(f'{x} {y:.1f}' for x,y in points[:1])+'C'+' '.join(f'{x} {y:.1f}' for x,y in points[1:])
+        curves.append(f'<path opacity="{.25+.60*(1-t):.2f}" d="{path}"/>')
+    return '<svg viewBox="0 0 654 157" class="verse-signal" fill="none" stroke="currentColor" aria-hidden="true">'+''.join(curves)+'</svg>'
+
 def world_index():
-    links=''.join(a('#group-'+str(i),group) for i,(group,_) in enumerate(world_groups,1))
-    result=f'<nav class="world-jump" aria-label="World index sections">{links}</nav>'
+    symbols=[
+        'M16 7a4 4 0 1 1-8 0 4 4 0 1 1 8 0zM4 21v-2a6 6 0 0 1 6-5.5h4A6 6 0 0 1 20 19v2',
+        'M3 21V4h18v17M1 21h22M8 21V8h8v13M13 14h.1',
+        'M3 4h18v13H3zM12 17v4M8 21h8',
+        'M3 7l9-5 9 5-9 5zM3 12l9 5 9-5M3 17l9 5 9-5',
+        'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M2 12h20M12 2q-8 10 0 20 8-10 0-20',
+        'M6 7l-5 5 5 5M18 7l5 5-5 5M15 3 9 21',
+        'M5 5h14v14H5zM9 9h6v6H9zM9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3',
+        'M3 11a9 9 0 1 1 2 7M3 5v6h6M12 7v5l3 2']
+    links=sections=options=''
     for number,(group,items) in enumerate(world_groups,1):
-        result+=f'<section class="world-part" id="group-{number}"><h3><span>{number:02}</span>{h(group)}</h3><div>'
-        for key,label,detail,aliases in items:
-            url=article_url(key)
-            result+=(f'<a href="{url}" data-subject="{key}" data-alias="{h(aliases)}" data-description="{h(stories[key]["desc"])}">'
-                     f'<strong>{h(label)}</strong><span>{h(detail)}</span>{icon("arrow")}</a>')
-        result+='</div></section>'
+        label=h(group)
+        anchor='group-'+str(number)
+        options+=f'<option value="{anchor}">{label}</option>'
+        links+=f'<a href="#{anchor}"><span>{number:02}</span>{label}<small>{len(items)}</small></a>'
+        glyph=f'<svg class="icon" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="{symbols[number-1]}"/></svg>'
+        sections+=f'<section class="chapter-set" id="{anchor}"><h3>{glyph}{label}<small>{number:02}</small></h3><div>'
+        for key,name,detail,aliases in items:
+            story=stories[key]
+            sections+=(f'<a href="{article_url(key)}" data-subject="{key}" data-alias="{h(aliases)}" data-description="{h(story["desc"])}" data-title="{h(story["title"])}">'
+                       f'<strong>{h(name)}</strong><span>{h(detail)}</span>{icon("arrow")}</a>')
+        sections+='</div></section>'
+    result=f"""<div class="chapter-layout">
+       <nav class="chapter-topics" aria-label="World index sections">
+          <div class="eyebrow">Collections</div>{links}
+          <a class="under" href="/articles/one-search/">Follow one search {icon('arrow')}</a>
+          <select hidden aria-label="Jump to collection"><option value="">Jump to collection</option>{options}</select>
+       </nav>
+       <div class="chapter-list">{sections}
+       <div class="no-chapters" hidden><p>No matching chapter. Try a different name or search the entire wiki.</p>
+       <button class="btn small" id="all-chapters">Reset filter</button> <a class="under" href="/articles/">All articles →</a></div></div>
+    </div>"""
+
     result+=f'''<div class="offline-edition" id="offline">
        <img alt="" src="{avatar}" width="90" height="90" loading="lazy">
        <div><span class="eyebrow">Offline edition · EPUB</span><h2>Take XVERSE with you</h2>
@@ -453,7 +571,7 @@ def world_index():
 
 def menu_pages():
     return {
-     '{{WORLD}}':world_index(),
+     '{{WORLD}}':world_index(), '{{TOTAL}}':str(len(atlas)), '{{SIGNAL}}':signal(), '{{SEARCH}}':icon('search'),
      '{{SOCIALS}}':profile_links(['YouTube','Instagram','Threads','Discord','Linktree']),
      '{{BIO}}':'\n'.join(f'<span>{h(line)}</span>' for line in bio),
      '{{DESTINATIONS}}':destinations(),
@@ -468,7 +586,7 @@ def fragment(page,host):
     if slug.startswith('articles/'):return story_html(slug.split('/')[1])
     s=(root/'src/pages'/page['src']).read_text()
     if slug=='persona':
-        return reading('persona','The XALPHYN Persona','At fifteen, XALPHYN XINO lives in a room lit only by his screens. His world reaches from the computer in front of him to the storm of ideas in his head.',persona,'Fiction',['character','creator-and-character','attention','coffee','room','private-world','story-world'],max(1,round(len(plain(persona).split())/210)))
+        return reading('persona','The XALPHYN Persona','At fifteen, XALPHYN lives in a room lit only by his screens. His world reaches from the computer in front of him to the storm of ideas in his head.',persona,'Fiction',['character','creator-and-character','attention','coffee','room','private-world','story-world'],max(1,round(len(plain(persona).split())/210)))
     if slug=='about':
         s=s.replace('{{SBW}}',sbw)
         return reading('about','About XALPHYN','A digital identity, a fictional boy and a music project that began with one video in July 2025.',s,'About me',['digital-identity','artist','character','person-behind-xalphyn','plans-2027'],max(1,round(len(plain(s).split())/210)))
@@ -478,7 +596,7 @@ def fragment(page,host):
     return s
 def make_pages(base):
     base=[p for p in base if not p['slug'].startswith('articles/')]
-    return base+[dict(slug=article_url(k).strip('/'),title=v['title']+' | XALPHYN',description=v['desc']) for k,v in stories.items()]
+    return base+[dict(slug=article_url(k).strip('/'),title=(v['title'] if k!='whoami' else '$ WHOAMI · The boy at the keyboard')+' | XALPHYN',description=v['desc']) for k,v in stories.items()]
 def search_data(pages):
     rows=[]
     for p in pages:
@@ -487,7 +605,7 @@ def search_data(pages):
         story=stories.get(k.split('/')[-1]) if k.startswith('articles/') else None
         link='/'+k+'/' if k else '/'
         if story:
-            body=plain(re.sub(r'<details class="spoiler".*?</details>', '', story['body'], flags=re.S))
+            body=text_of(re.sub(r'<details class="spoiler".*?</details>', '', story['body'], flags=re.S))
             rows.append([link,story['title'],story['cat'],story['desc']+' '+body])
         else:
             body=p['description']

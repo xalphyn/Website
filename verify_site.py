@@ -118,6 +118,31 @@ def main():
     for url, title, kind, body in rows:
         check('/', url)
         assert title and kind and body, url
+    export=json.loads((OUT/'wiki.json').read_text())
+    assert len(export['articles'])==len(ui.stories)
+    assert len(export['answers'])==len(ui.faq)
+    assert len(export['answers'])+len(export['pages'])+len(export['articles'])==len(rows)
+    assert [u for c in export['collections'] for u in c['chapters']]==[ui.article_url(row[0]) for row in ui.atlas]
+    for record in export['articles']+export['pages']+export['answers']:
+        url=record['url']
+        check('/',url)
+        for section in record.get('sections',[]):
+            if section['id']:check('/',url+'#'+section['id'])
+            for target in section['links']:check(url,target)
+        for target in record.get('related',[]):check('/',target)
+    for url in ui.documents:
+        entry=next(x for x in pages[url].schema if x['@type']=='Article')
+        assert {part['url'].split('#')[-1] for part in entry['hasPart']}=={p['id'] for p in ui.documents[url] if p['id']}
+        assert entry['wordCount']>0 and ui.incoming.get(url),url
+    for url,count in [('/xverse/',len(ui.atlas)),('/articles/',len(ui.stories))]:
+        schema=next(x for x in pages[url].schema if x['@type']=='CollectionPage')
+        assert len(schema['mainEntity']['itemListElement'])==count
+    world=ui.plain((OUT/'xverse/index.html').read_text().split('<main')[1].split('</main>')[0])
+    assert not re.search(r'ZINTRO|XALPHYN XINO|X-Search|ZEOX / MAX|NOVA / MIROX',world,re.I)
+    assert [slug for slug,v in ui.stories.items() if 'ZINTRO' in ui.plain(v['body'])]==['zina']
+    assert set(ui.SECTION_ALIASES['zina'].values())<=set(pages['/articles/zina/'].ids)
+    print('PASS searchable sections, legacy anchors, collection metadata and',sum(map(len,ui.incoming.values())),'internal references')
+
     entities = next(x for x in pages['/qa/'].schema if x['@type'] == 'FAQPage')['mainEntity']
     assert len(entities) == len(ui.faq) == sum(r[2] == 'FAQ' for r in rows)
     assert (OUT / 'favicon.ico').read_bytes() == (OUT / 'assets/favicon.ico').read_bytes()

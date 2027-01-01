@@ -1,137 +1,178 @@
-// Reader for the local XVERSE index. Only the links rendered by the builder are navigable.
+// MEX only reads the chapter links in this document. It never executes user input.
 (() => {
-  const shell = document.getElementById('console');
-  if (!shell) return;
-  const form = shell.querySelector('form'), input = form.querySelector('input');
-  const log = shell.querySelector('[role=log]'), samples = shell.querySelector('.samples');
-  const entries = [...document.querySelectorAll('[data-subject]')].map(link => ({
-    key: link.dataset.subject, label: link.querySelector('strong').textContent,
-    summary: link.dataset.description, note: link.querySelector('span').textContent,
-    names: [link.dataset.subject, ...link.dataset.alias.split(' ')], url: link.href,
-    title: link.querySelector('strong').textContent.toLowerCase()
-  }));
-  const history = [];
-  let pointer = 0, draft = '';
-  const report = log.querySelector('.report').cloneNode(true);
-  function line(text, style = '') {
-    const el = document.createElement('div');
-    el.className = style;
-    el.textContent = text;
-    log.append(el);
+  const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+  const shell = $('#console'), form = $('.mex-input'), input = $('#command');
+  const log = $('.shell-log'), home = [...log.children].map(n => n.cloneNode(true));
+  const normalize = x => x.toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+  const old = new Map(Object.entries({xinx:'zeox', zix:'mirox', zixen:'mirox', zintro:'zina', 'x search':'xearch', 'z internet':'zina', 'xalphyn xino':'name', 'xalphyn':'whoami', 'llm':'xilo', 'terminal':'mex', 'assistant':'xino'}));
+  const chapters = $$('.chapter-set'), topics = $$('.chapter-topics a[href^="#group-"]');
+  const entries = $$('[data-subject]').map(link => {
+    const {subject:key, alias, description:summary, title} = link.dataset;
+    const label = link.querySelector('strong').textContent;
+    const note = link.querySelector('span').textContent;
+    const terms = [key, label, alias, note, title, summary, ...[...old].filter(p=>p[1]===key).map(p=>p[0])];
+    return {key, label, summary, note, aliases:alias.split(' '), url:link.href, link, text:normalize(terms.join(' '))};
+  });
+  const index = new Map(entries.map(e=>[e.key,e]));
+  function resolve(q) {
+    const k = normalize(q);
+    return index.get(old.get(k) || k.replaceAll(' ','-')) || entries.find(e=>normalize(e.label)===k) || entries.find(e=>e.aliases.includes(k));
+  }
+  function find(q) {
+    const words = normalize(q).split(' '), first = resolve(q);
+    return entries.filter(e=>e===first || words.every(w=>e.text.includes(w)))
+      .sort((a,b)=>Number(b===first)-Number(a===first));
+  }
+  const filter = $('.chapter-filter input'), jump = $('.chapter-topics select');
+  function highlight(id) {
+    for (const link of topics) {
+      if (link.hash==='#'+id) link.setAttribute('aria-current','location');
+      else link.removeAttribute('aria-current');
+    }
+  }
+  function activeGroup() {
+    const visible = chapters.filter(c=>!c.hidden);
+    const group = visible.filter(c=>c.getBoundingClientRect().top < innerHeight*.32).at(-1);
+    highlight((group||visible[0])?.id);
+  }
+  function narrow() {
+    const found = new Set(find(filter.value));
+    for (const e of entries) e.link.hidden = !found.has(e);
+    let count=0;
+    chapters.forEach((group,i)=>{
+      const n=group.querySelectorAll('[data-subject]:not([hidden])').length;
+      topics[i].querySelector('small').textContent=n;
+      group.hidden=topics[i].hidden=jump.options[i+1].hidden=!n;
+      jump.options[i+1].disabled=!n;
+      if(n)count++;
+    });
+    jump.hidden=!count;
+    jump.value='';
+    $('#chapter-count').textContent=found.size+' chapter'+(found.size===1?'':'s')+(count?' in '+count+' collection'+(count===1?'':'s'):'');
+    $('.no-chapters').hidden=!!found.size;
+    activeGroup();
+  }
+  filter.addEventListener('input',narrow);
+  filter.addEventListener('keydown',e=>{
+    if(e.key==='Enter' && normalize(filter.value))find(filter.value)[0]?.link.click();
+  });
+  $('#all-chapters').onclick=()=>{filter.value='';narrow();filter.focus()};
+  jump.onchange=()=>{if(jump.value)location.hash=jump.value;jump.value=''};
+  $('.chapter-filter').hidden=false;
+  let frame=0;
+  document.addEventListener('scroll',()=>{
+    if(!frame) frame=requestAnimationFrame(()=>{activeGroup();frame=0});
+  },{passive:true});
+  const params=new URLSearchParams(location.search);
+  filter.value=(params.get('q')||'').slice(0,100);
+  narrow();
+  function node(tag, text='', cls='', parent=log) {
+    const el=document.createElement(tag);
+    el.className=cls;el.textContent=text;parent.append(el);
     return el;
   }
-  function article(entry, into, title = entry.label) {
-    const a = document.createElement('a');
-    a.href = entry.url; a.textContent = title;
-    into.append(a);
+  function link(href,label,parent=log,cls='mex-read') {
+    const a=node('a',label,cls,parent);a.href=href;return a;
   }
-  function list(all) {
-    const box = line('', 'result-links');
-    for (const entry of all) article(entry, box);
-    if (!all.length) box.textContent = 'No entries found. Try ls for a list of names.';
+  function row(note,key,custom) {
+    const entry=index.get(key);
+    const item=link(entry.url,'',log,'mex-row');
+    node('span',note,'',item);node('strong',custom||entry.label,'',item);
   }
-  const subjects = new Map(entries.map(e => [e.key,e]));
-  const previous = {xinx:'zeox',zix:'mirox',zixen:'mirox'};
-  // Select a subject from the static chapter index. Never resolve user input as a URL.
-  function resolve(name) {
-    if (Object.hasOwn(previous,name)) return subjects.get(previous[name]);
-    return subjects.get(name) || entries.find(e => e.names.includes(name) || e.title===name);
-  }
-  const views = {
-    status: [
-      ['Setup','zeox',' / ','max'], ['Displays','displays'], ['Linked','laptop',' · ~128 GB / 10 TB'], ['Backup','Stored laptop'],
-      ['Mobile','tablet',' + ','phone'], ['System','nova',' / ','mirox'], ['Terminal','mex']
-    ],
-    stack: [
-      ['PC','max',' in ','zeox'], ['Kernel','mirox'], ['OS','nova'], ['Terminal','mex'],
-      ['Web','zina',' + ','xearch'], ['Tools','vexa',' · ','everyday-tools'], ['Local AI','xilo',' → ','xino']
-    ],
-    versions: [
-      ['01','neo','    First version'], ['02','gemma','  Debugging'], ['03','vexa','   Final version'],
-      ['Built','zina',' + ','xearch'], ['OS / core','machine-code'], ['Read','language',' →']
-    ],
-    agents: [
-      ['Input','xino',' · voice or text'], ['Models','xilo',' · local'], ['Tasks','agents'],
-      ['Reports','xino',' → XALPHYN'], ['System','nova'], ['Read','whoami',' →']
-    ]
+  const views={
+    status:[['Setup','zeox'],['Main PC','max'],['Screens','displays','2 LED displays'],['Laptop','laptop','≈128 GB RAM · 10 TB'],['Backup','laptop','Spare laptop'],['Journal','tablet'],['Music','phone','Phone']],
+    stack:[['OS','nova'],['Kernel','mirox'],['Terminal','mex'],['Language','vexa'],['Browser','zina'],['Search','xearch'],['AI','xino']],
+    versions:[['01 · First','neo'],['02 · Revision','gemma'],['03 · Final','vexa'],['Overview','language','Language history'],['Exceptions','machine-code','Assembly & binary']],
+    agents:[['Assistant','xino'],['Models','xilo'],['Tasks','agents','Background agents'],['Runs on','nova'],['Main PC','max']]
   };
-  const quick = ['whoami','ls','map','book','help',...Object.keys(views)];
-  function show(rows) {
-    const box = line('', 'report');
-    for (const [label,...parts] of rows) {
-      if (box.childNodes.length) box.append(document.createElement('br'));
-      box.append(label.padEnd(10,' '));
-      for (const item of parts) {
-        if (item==='laptop') article(subjects.get(item),box,'Laptop');
-        else if (subjects.has(item)) article(subjects.get(item),box);
-        else box.append(item);
-      }
+  const commands = new Map(Object.entries({whoami:'Character profile', status:'Hardware',stack:'System and tools',versions:'Language history',agents:'Local AI',map:'Collections',ls:'List all chapters',book:'Read offline','cat nova':'Preview a chapter','open nova':'Read a chapter','find web':'Search chapters',clear:'Clear history'}));
+  const shortcuts = $$('.mex-shortcuts button');
+  function showHelp(){
+    node('p','Tap a command or type it below. Use ↑ and ↓ to recall commands.','mex-hint');
+    for (const [key,detail] of commands) {
+      const btn=node('button','','mex-row');
+      btn.dataset.run=key;
+      node('strong',key,'',btn);node('span',detail,'',btn);
     }
   }
-  function run(raw) {
-    const value = raw.trim().replace(/^\$\s*/, '').replace(/\s+/g, ' ');
-    if (!value) { input.focus(); return; }
-    const [verb, ...words] = value.toLowerCase().split(' ');
-    const name = words.join(' ');
-    if (verb === 'clear') {
-      log.replaceChildren();
-      history.length = 0;
-    } else {
-      if (history.at(-1) !== value) history.push(value);
-      if (history.length > 40) history.shift();
-      const command = line('xalphyn@max ~ $ ' + (verb==='whoami'?'WHOAMI':value), 'cmdline');
-      if (verb === 'help' || verb === '?') {
-        line('whoami      Character profile\nstatus      Setup and devices\nstack       System and software\nversions    NEO to VEXA\nagents      XINO and XILO\nls          All subjects\nmap         Chapter groups\nbook        Offline edition\ncat max     Preview a subject\nopen nova   Read an article\nfind web    Search the index\nclear       Clear this session\n↑ / ↓       Recall commands');
-      } else if (verb === 'neofetch') show(views.status);
-      else if (Object.hasOwn(views,verb)) show(views[verb]);
-      else if (verb === 'ls') list(entries);
-      else if (verb === 'map' || verb === 'tree') {
-        const links = line('', 'result-links');
-        for (const link of document.querySelectorAll('.world-jump a')) links.append(link.cloneNode(true));
-        article(subjects.get('one-search'),line(''), 'One search through XVERSE →');
-      } else if (verb === 'book') {
-        article({url:'#offline'},line(''), 'Read offline · XVERSE.epub →');
-      }
-      else if (verb === 'find' || verb === 'search') {
-        if (!name) line('Try find browser or find kernel.');
-        else list(entries.filter(e => [e.label,e.note,e.summary,...e.names].join(' ').toLowerCase().includes(name)));
-      } else if (verb === 'whoami') {
-        log.append(report.cloneNode(true));
-      } else {
-        const target = ['cat','open','man'].includes(verb) ? name : value.toLowerCase();
-        const item = resolve(target);
-        if (!item) line('Unknown entry. Type ls to see the index or help for commands.');
-        else if (verb === 'open') { location.assign(item.url); return; }
-        else {
-          line(item.summary);
-          article(item, line(''), 'Read ' + item.label + ' →');
-        }
-      }
-      while (log.children.length > 100) log.firstElementChild.remove();
-      // Keep the top of long results in view on a phone.
-      log.scrollTop += command.getBoundingClientRect().top - log.getBoundingClientRect().top - 16;
+  function results(matches){
+    if(!matches.length){
+      node('p','No matching chapter. Try “find computer” or “help”.');
+      link('#index','Browse chapters →');return;
     }
-    pointer = history.length; draft = ''; input.value = '';
+    for(const e of matches) {
+      const a=link(e.url,'',log,'mex-row');
+      node('strong',e.label,'',a);node('span',e.note,'',a);
+    }
   }
-  form.addEventListener('submit', e => {
-    e.preventDefault(); run(input.value); input.focus({preventScroll:true});
-  });
-  input.addEventListener('keydown', e => {
-    if (e.isComposing || !['ArrowUp','ArrowDown'].includes(e.key)) return;
-    e.preventDefault();
-    if (pointer === history.length) draft = input.value;
-    pointer = Math.max(0, Math.min(history.length, pointer + (e.key === 'ArrowUp' ? -1 : 1)));
-    input.value = history[pointer] ?? draft;
-    input.setSelectionRange(input.value.length,input.value.length);
-  });
-  for (const btn of samples.querySelectorAll('button')) btn.addEventListener('click', () => run(btn.textContent));
-  form.hidden = samples.hidden = false;
-  const params = new URLSearchParams(location.search);
-  const cmd = (params.get('cmd') || '').toLowerCase();
-  const subject = params.get('entry');
-  const entry = subject && resolve(subject.toLowerCase());
-  if (entry || quick.includes(cmd)) {
+  const past=[];
+  let cursor=0,draft='';
+  function run(raw){
+    const value=raw.trim().replace(/^\$\s*/,'').replace(/\s+/g,' ').slice(0,80);
+    if(!value){input.focus();return}
+    const [verb,...args]=value.toLowerCase().split(' ');
+    const word=args.join(' ');
+    const key=({neofetch:'status',tree:'map','?':'help',search:'find',man:'cat',aliases:'help'})[verb];
+    const cmd=typeof key==='string'?key:verb;
+    const target=resolve(['cat','open'].includes(cmd)?word:value);
+    if(cmd==='open' && target){location.assign(target.url);return}
     log.replaceChildren();
-    run(entry ? 'cat ' + entry.key : cmd);
+    if(cmd==='clear'){
+      past.length=0;
+      node('p','History cleared. Choose a command below or type help.','mex-hint');
+    } else {
+      if(past.at(-1)!==value)past.push(value);
+      if(past.length>40)past.shift();
+      if(cmd==='whoami')log.append(...home.map(el=>el.cloneNode(true)));
+      else {
+        const isTopic = target && !Object.hasOwn(views,cmd) && !['map','book','find','ls','help'].includes(cmd);
+        const label = isTopic?'cat '+target.key:(cmd==='find'?'find '+word:cmd);
+        node('div','$ '+label,'mex-command');
+        if(Object.hasOwn(views,cmd)){
+          for(const parts of views[cmd])row(...parts);
+          if(cmd==='agents')node('p','Voice or text in. Task reports back to XALPHYN.','mex-hint');
+        }else if(cmd==='help')showHelp();
+        else if(cmd==='ls')results(entries);
+        else if(cmd==='find')word?results(find(word)):node('p','Add a search term after find. Try “find web”.');
+        else if(cmd==='map'){
+          for(const a of topics){
+            const item=link(a.hash,a.childNodes[1].textContent,log,'mex-row');
+            item.onclick=()=>{filter.value='';narrow()};
+          }
+        }else if(cmd==='book'){
+          node('p','The persona and all '+entries.length+' chapters in a single EPUB.');
+          link('#offline','Read offline →');
+        }else if(target){
+          node('p',target.summary);
+          link(target.url,'Read '+target.label+' →');
+        }else results(find(word||value));
+      }
+    }
+    cursor=past.length;draft=input.value='';
+    for(const btn of shortcuts)btn.setAttribute('aria-pressed',String(cmd===btn.dataset.run));
+    log.scrollTop=0;
+    if(!matchMedia('(prefers-reduced-motion: reduce)').matches && log.animate)
+      log.animate([{opacity:.35,transform:'translateY(3px)'},{opacity:1,transform:'none'}],{duration:185,easing:'ease-out'});
   }
+  form.onsubmit=e=>{e.preventDefault();run(input.value);input.focus({preventScroll:true})};
+  input.onkeydown=e=>{
+    if(e.key==='ArrowUp'||e.key==='ArrowDown'){
+      e.preventDefault();
+      if(cursor===past.length)draft=input.value;
+      cursor=Math.min(past.length,Math.max(0,cursor+(e.key==='ArrowUp'?-1:1)));
+      input.value=past[cursor]??draft;
+    }else if(e.key==='Escape'){input.value='';input.blur()}
+    else if(e.key==='Tab'&&!e.shiftKey && input.value.trim()){
+      const s=input.value.toLowerCase();
+      const matches=[...new Set([...commands.keys(),...index.keys(),'help'])].filter(k=>k.startsWith(s));
+      if(matches.length===1&&s!==matches[0]){e.preventDefault();input.value=matches[0]}
+    }
+  };
+  shell.onclick=e=>{
+    const button=e.target.closest('[data-run]');
+    if(button){const wasHelp=log.contains(button);run(button.dataset.run);if(wasHelp)log.focus({preventScroll:true})}
+  };
+  for(const el of shell.querySelectorAll('[hidden]'))el.hidden=false;
+  const cmd=(params.get('cmd')||'').toLowerCase(),entry=resolve(params.get('entry')||'');
+  run(entry?'cat '+entry.key:([...commands.keys(),'help','tree','neofetch'].includes(cmd)&&!cmd.includes(' ')?cmd:'whoami'));
 })();
