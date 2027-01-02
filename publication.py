@@ -92,6 +92,10 @@ section{{padding:3rem 0;border-top:1px solid #888;break-before:page}}nav{{margin
         write('EPUB/contents.xhtml',book.page('Contents',f'<nav epub:type="toc" id="toc"><h1>Contents</h1><ol>{toc}</ol></nav>'))
         write('EPUB/content.opf',book.XML+f'''<package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="uid"><metadata xmlns:dc="http://purl.org/dc/elements/1.1/"><dc:identifier id="uid">https://xalphyn.netlify.app/book/</dc:identifier><dc:title>XALPHYN · {title}</dc:title><dc:creator>XALPHYN</dc:creator><dc:language>en</dc:language><meta property="dcterms:modified">2027-01-02T00:00:00Z</meta></metadata>
 <manifest><item id="cover" href="cover.xhtml" media-type="application/xhtml+xml"/><item id="picture" href="cover.jpg" media-type="image/jpeg" properties="cover-image"/><item id="toc" href="contents.xhtml" media-type="application/xhtml+xml" properties="nav"/><item id="style" href="style.css" media-type="text/css"/>{manifest}</manifest><spine><itemref idref="cover"/><itemref idref="toc"/>{spine}</spine></package>''')
+    with ZipFile(folder/'XALPHYN-Digital-Editions.zip','w',compression=ZIP_DEFLATED) as bundle:
+        for filename in ('XALPHYN.epub','XALPHYN.html','XALPHYN.md','XALPHYN.txt','XALPHYN.json','XVERSE.epub','XALPHYN-Encyclopedia.md'):
+            bundle.write(folder/filename,filename)
+
 def schema(base):
     url=base+'/book/'
     return {'@context':'https://schema.org','@type':'Book','@id':url+'#book','url':url,'author':{'@id':base+'/profile/#artist','name':'XALPHYN','@type':'Person'},'name':'XALPHYN · '+title,'inLanguage':'en','image':base+'/assets/book.jpg','isPartOf':{'@id':base+'/#website'},
@@ -107,7 +111,7 @@ def html():
         im='<img class="reading-avatar" src="/assets/xalphyn-pfp.webp" width="138" height="138" alt="XALPHYN" loading="lazy">' if k in ('portrait','profile') else ''
         body+=f'<section id="{k}" class="leaf{" compact" if k in ["profile","mex","portrait"] or i>items.index(next(j for j in items if j["id"]=="epilogue")) else ""}"><div class="eyebrow">{tag}<a aria-label="Permalink to {t}" href="#{k}">#</a></div><h2>{t}</h2>{im}{paragraphs(e)}</section>'
     options=[('XALPHYN-Hardcover.pdf','Hardcover','PDF · 170 pages'),('XALPHYN-Paperback.pdf','Paperback','PDF · 180 pages'),('XALPHYN.epub','Ebook','EPUB · Reflowable'),('XALPHYN.html','Offline reader','HTML · Single file'),('XALPHYN.md','Markdown','MD · Linked text'),('XALPHYN.txt','Plain text','TXT · Full text'),('XALPHYN.json','Structured text','JSON · Chapters'),('XALPHYN-Print-Kit.zip','Print kit','ZIP · Covers and interiors'),('XVERSE.epub','XVERSE','EPUB · Fiction companion')]
-    downloads=''.join(f'<a href="/downloads/{f}" download><span>{n}<small>{info}</small></span>{ui.icon("download")}</a>' for f,n,info in options)
+    downloads=''.join(f'<a href="/downloads/{f}" download="{f}"><span>{n}<small>{info}</small></span>{ui.icon("download")}</a>' for f,n,info in options)
     return f'''<div class="wrap library-page"><div class="book-intro">
     <div class="binding"><a href="#prologue" aria-label="Start reading"><img src="/assets/book.jpg" alt="XALPHYN, the personal profile book" width="720" height="1080"></a></div>
     <div><div class="eyebrow rule">XALPHYN · A personal profile</div><h1>My Existence is<br> <i>My Silent Era</i></h1>
@@ -115,7 +119,7 @@ def html():
     <p class="underlink"><a href="/articles/xalphyn/">Read the complete wiki overview {ui.icon('arrow')}</a> · <a href="/articles/original-encyclopedia/">Original article</a></p>
     <div class="row"><a class="btn white" href="#prologue" id="begin-book">{ui.icon('book')} Read the book</a><a class="btn" href="#downloads">{ui.icon('download')} Download</a></div>
     <div class="paperlinks">Preview the print layout <a target="_blank" rel="noopener" href="/downloads/XALPHYN-Hardcover.pdf">Hardcover ↗</a> <a target="_blank" rel="noopener" href="/downloads/XALPHYN-Paperback.pdf">Paperback ↗</a></div></div></div>
-    <section id="downloads"><h2>Choose an edition</h2><div class="formats">{downloads}</div><p class="note">The print kit includes both cover wraps and interiors. Confirm the spine width with your printer. <a href="/xverse/">XVERSE</a> is the companion volume of fiction and reference articles.</p></section></div>
+    <section id="downloads"><h2>Choose an edition</h2><div class="formats">{downloads}</div><p class="note"><a download="XALPHYN-Digital-Editions.zip" href="/downloads/XALPHYN-Digital-Editions.zip">Get all seven digital files in one ZIP ↓</a></p><p class="note">The print kit includes both cover wraps and interiors. Confirm the spine width with your printer. <a href="/xverse/">XVERSE</a> is the companion volume of fiction and reference articles.</p></section></div>
     <div class="book-body" id="read"><div class="readbar"><div class="wrap"><span>Contents</span><select aria-label="Go to chapter">{opts}</select>
     <button data-font aria-label="Larger book text" aria-pressed="false">Aa</button><button data-light aria-label="Light reading mode" aria-pressed="false">{ui.icon('sun')}</button><a href="#main">Top ↑</a></div></div>
     <div class="wrap folio"><nav aria-label="Book contents">{toc}</nav>

@@ -94,3 +94,35 @@
   for = "/downloads/*.epub"
   [headers.values]
     Content-Type = "application/epub+zip"
+
+# Keep the browser reader at /book/ and save the portable versions as files.
+
+[[headers]]
+  for = "/downloads/XALPHYN.html"
+  [headers.values]
+    Content-Disposition = 'attachment; filename="XALPHYN.html"'
+
+[[headers]]
+  for = "/downloads/xalphyn"
+  [headers.values]
+    Content-Disposition = 'attachment; filename="XALPHYN.html"'
+
+[[headers]]
+  for = "/downloads/XALPHYN.txt"
+  [headers.values]
+    Content-Disposition = 'attachment; filename="XALPHYN.txt"'
+
+[[headers]]
+  for = "/downloads/XALPHYN.json"
+  [headers.values]
+    Content-Disposition = 'attachment; filename="XALPHYN.json"'
+
+[[headers]]
+  for = "/downloads/XALPHYN.md"
+  [headers.values]
+    Content-Disposition = 'attachment; filename="XALPHYN.md"'
+
+[[headers]]
+  for = "/downloads/XALPHYN-Encyclopedia.md"
+  [headers.values]
+    Content-Disposition = 'attachment; filename="XALPHYN-Encyclopedia.md"'

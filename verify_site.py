@@ -244,6 +244,13 @@ def main():
             for link in ElementTree.fromstring(epub).findall('.//{*}a'):
                 target=link.get('href')
                 assert target.startswith('https://') or ('EPUB/'+target) in names,target
+    with ZipFile(downloads/'XALPHYN-Digital-Editions.zip') as bundle:
+        assert len(bundle.namelist())==7 and bundle.testzip() is None
+        for filename in bundle.namelist():
+            assert bundle.read(filename)==(downloads/filename).read_bytes()
+    for file in downloads.iterdir():
+        if file.name!='XALPHYN-Encyclopedia.md':
+            assert f'download="{file.name}"' in book_html,file.name
     with ZipFile(downloads/'XALPHYN-Print-Kit.zip') as z:
         assert z.testzip() is None
         for version in ('Paperback','Hardcover'):
