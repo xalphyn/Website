@@ -4,8 +4,10 @@ XALPHYN is the name an anonymous creator uses for his synthwave music and two co
 On YouTube a listener might first encounter the name in a credit beneath a music video. On Discord a developer might know XALPHYN as the person who brought a group of programming friends together. A reader arriving through a fictional conversation might know him as the boy who moves his chair a few inches at a time until there is a wall behind him.
 The name and the picture are familiar in all three places. The evidence for each story is different. There is an upload you can open. There are two dates in the history of a server. There is a description, written by the creator, of what happens when the boy feels too closely observed.
 This is why the [public profile](/profile/) can be so short and the [persona](/persona/) so long. The profile lets somebody recognize an identity in seconds. The fiction can spend several paragraphs on a single moment in which that same face turns away.
+The [encyclopedic overview](xalphyn) gathers the three histories in one place. Follow a connection in the [wiki map](/map/) or read the story from its beginning in [My Existence is My Silent Era](/book/).
 ## The person who chose the name
 The creator invented [the name XALPHYN](name) for its sound. He wanted a word he could put on something he had made without giving away his private identity.
+He set the name aside for an upcoming synthwave artist. He also wanted to see whether the same invented word, used consistently across different sites, could lead a listener back to the right artist through search. That experiment in public recognition came first. The fictional world he gave the name on [December 31, 2026](story-world) came much later.
 Someone had to make the decision to put a piece of music online, choose what the accompanying video would look like and decide which name the audience would see. That person uses XALPHYN. He has chosen to give the public a consistent name and an illustrated face while keeping his personal identity private.
 He also decides who the character is. He can give the boy a height, a temperament and an extraordinary interest in technology. He can go back to a description and change a detail because a particular line sounds too confident for the boy he has in mind. Those revisions belong to an act of writing.
 For the distinction in its most practical form, consider age. The character is currently fifteen. The creator has shared that detail about a character. It tells a reader how to understand a scene with the boy. It gives no basis for assigning an age to the [person behind XALPHYN](person-behind-xalphyn).
@@ -36,10 +38,19 @@ One person chose the name, built the profiles and gave the avatar a personality.
 The person behind XALPHYN has given the public a way to refer to him. In a credit, the name is XALPHYN. In an account of how the character was created, the clearest description is often simply “the creator.” The distinction lets him talk about the decisions he made without turning his private identity into part of the work.
 There is a considerable amount a reader can learn about the work through those decisions. He chose synthwave as the starting point for the artist identity. He started SynthBeatsWaves to bring the music and the people using it together. He opened a programming server to a wider group. He also chose to spend time defining how a fictional boy thanks someone for a very small favor.
 None of those decisions needs a legal name or a photograph to make sense. The name he uses publicly is enough to follow the credits, find the communities and understand who has the final say over a change in the character.
+## The person answering on Threads
+For much of the project’s first year and a half, the easiest way to reach the creator was to write to XALPHYN. He preferred an illustrated face and an invented name to putting his own photograph and private name on a personal account. He used those profiles in the ordinary course of his life. He met people, got to know them and made close friends there.
+That history matters to anybody who knew him before the character had a world of his own. The person at the other end of a message was a friend writing under a name he liked. He could be entirely himself in a private conversation. His friends may remember a side of him that never appears in the character description. The friendships were real, and the conversations belong to the people who had them.
+In public, particularly on [Threads](Threads), he tried to speak with the warmth he wanted the name to carry. He remembers thanking people several times, apologizing at length over small inconveniences, saying “You’re welcome” and wishing mutuals a nice day. These were choices he made in conversation. Later, when he sat down to write the boy in the portrait, kindness, gentleness and a readiness to see the good in others were among the qualities he deliberately gave him.
+## A clearer boundary
+The overlap made it difficult for a reader to tell where an everyday habit ended and a decision about the character began. Going forward, the creator intends to keep his personal conversations separate from the XALPHYN accounts. The [fictional persona](/persona/) records the traits he chose for the character. A memory of a private exchange has a different place in someone’s life and stays out of the archive.
 ## Representation and authorship
 The avatar represents him online. It is also the reference image for a character whose personality he is free to write. The two uses are easy to confuse because a visitor sees the same picture beside a real announcement and an imagined conversation.
 The creator has been specific about this distinction. It would be a mistake to learn something about how he behaves with friends and automatically give the fictional boy that trait. It would be just as mistaken to read a page about the boy’s shyness and treat it as a description of the creator’s relationships. He decides each character detail deliberately.
 A good example is familiarity. The fictional XALPHYN remains deeply reserved even around people he knows well. He may become comfortable enough to share a quiet room. He still struggles to talk about himself. That is a decision about the continuity of the character, and it is all a reader needs to understand why the boy behaves that way in a scene.
+## The name before the character
+He began by reserving a word for an upcoming synthwave artist. There was a second ambition inside the first. He wanted to see how far a new name could travel on its own, whether a stranger could remember it from a credit, enter it in a search box and find the same artist across independent platforms. That question shaped the [digital identity](a-side-project) before he began developing the fiction.
+During December 2026 he began giving the boy the qualities he had long imagined in an ideal version of himself. He settled the foundations of [the fictional world](story-world) on the last day of the year. The boy’s achievements inside that world belong to the story. The creator’s own work, decisions and plans are recorded separately.
 ## What he recognizes in the boy
 He describes himself as having ADHD and has written [that trait](attention) into the character. He loves [free and open-source software](foss), shares a favorite synthwave artist with the boy and wants to learn to make the tools he uses. He is still learning. He has given [the fictional XALPHYN](creator-and-character) the freedom and technical skill to live out a dream that he himself is working toward.
 His first Linux distribution was [Arch Linux](arch-linux). He remembers feeling at home with it within days and building a whole setup on it. Linux would also inspire the operating system he imagined for the boy.
@@ -65,8 +76,9 @@ For an account written by the creator himself, the [Medium collection](/writing/
 “My Existence is My Silent Era” is the first line of the public bio. In the fiction, you can see what it means in the seconds before XALPHYN speaks.
 ## The line in his own voice
 > My Existence is My Silent Era
-You can find XALPHYN by following an artist credit, an invitation to a Discord community or a link from a profile. In each place someone has had to explain what he does. The sentence he uses to introduce himself says nothing about any of those jobs. It tells you what it feels like to be him.
-The word **My** appears twice. A reader gets a first-person sentence from someone who finds it unusually hard to talk about himself. Ask how his day went in person and he might turn the question around before he has managed to give an answer. His profile can leave the words there for as long as someone wants to read them. He can introduce himself without having to watch a stranger react.
+In a space large enough for a job title and the names of both his communities, XALPHYN gives the first line to a sentence about silence. An artist credit, a Discord invitation or a link shared by someone else can tell us how we got here. For once the first thing we read on arrival is in the boy’s own voice.
+It is an unusually personal choice for someone who finds it so hard to speak about himself. He has taken the trouble to write the words down where he can let them do the introducing.
+The word **My** appears twice. Ask how his day went in person and he might turn the question around before he has managed to give an answer. Here he can take the risk of a first-person sentence without having to watch a stranger react.
 The creator calls this XALPHYN’s signature dialogue. In plain lettering the little word “is” stays lowercase. On the [public profile](/profile/) the line appears in the small capitals used on his accounts. The same picture and wording help a visitor recognize the identity even when a platform changes the way a name or a link appears.
 ## What his silence can mean
 Consider two moments from the [character description](character). In one, someone walks into his room while he is absorbed in a piece of music. He says nothing because he has yet to notice them. In the other, he is very aware of someone beside him. He is wondering whether he is too close, whether they have enough room and whether asking a question would make things awkward. He might still say nothing.
@@ -164,8 +176,9 @@ The creator has taken a [social media break for 2027](plans-2027). He can still 
 @@ character|Fiction|XALPHYN as a fictional character|listening,receiving-care,room,avatar,private-world,character-ai,curiosity,attention,headphones,coffee
 He can miss someone walking into his room, then spend the next minute quietly moving his chair to give them more space. This is XALPHYN at fifteen.
 ## A boy with a public face
-The [picture beside the name](avatar) shows a boy in a dark top, his fingers resting on a bent knee. It has to do two jobs. It lets a listener recognize the person who publishes music under the name XALPHYN, and it gives the creator a starting point for a fictional boy with a personality of his own.
-In the current fiction he is fifteen, male and 180 cm tall. His pronouns are he/him. He would be easy to pick out by his hair and the dark clothes he favors. Put him in a room with someone else, though, and he will do almost everything he can to take up less space. His height is one of the few facts about him that can be conveyed as a number. The way he carries it tells you considerably more.
+The last thing XALPHYN would choose to do in a room full of people is sit facing them. Yet there he is beside every message, in a [small square of gray light](avatar), one hand laid across his knee. He looks as though he has just turned to hear what somebody is saying. The same drawing by which listeners recognize a synthwave artist gives a face to a boy who finds it almost impossible to look somebody in the eye.
+The picture catches him at ease. A moment later, in the company of a stranger, he would be looking down at his shoes and trying to work out where to put his feet.
+He is a boy of fifteen, 180 cm tall. He uses he/him. At that height and with that unruly black hair, he would be easy to pick out of a group. Watch him turning his shoulders inward to let another person pass, and it becomes clear how little of that height he wants anyone to notice.
 The [complete persona](/persona/) gives his character card and the detailed account of his appearance, speech and behavior. This portrait follows a shorter question. How can someone be so uncomfortable with another person’s attention and so generous with his own?
 ## Before he notices
 XALPHYN is fifteen in the current description. He spends most of his time in his own room. Sometimes he is building something on his computer. Sometimes he is listening to music and quite content to do only that. Both can hold his attention so completely that someone can enter the room without his noticing.
@@ -194,7 +207,8 @@ The character card uses **HTTP/HTTPS** as its playful pronouns. He is a boy and 
 @@ curiosity|Fiction|What catches his attention|character,room,listening,receiving-care,private-world,attention,mex
 He can pursue a technical question for hours. When it concerns another person, he may stop before asking it. He cares whether they want to answer.
 ## A question he can spend hours with
-There is a kind of question XALPHYN finds easy to live with. Something on his screen works a certain way and he wants to understand why. He can keep following that question for as long as it interests him. There is no audience waiting for an answer and no reason to explain himself before he is ready.
+There is an interval after a program does exactly what XALPHYN asked of it when he could quite reasonably stop. He has the result in front of him. Instead his attention travels back along the route it took to get there. Why did it work that way? Could he have made the same thing himself? How far down would he have to go before he understood every step?
+Alone, he can afford to let a small question take as long as it needs. He owes nobody a clever answer at the end of the evening.
 That freedom matters. People who see only the things he is capable of making could easily assume that every hour in [his room](room) has to produce something. He takes pleasure in the act of figuring things out. Other times he simply wants to be there with a piece of music. His fascination with technology is part of the way he enjoys being alone.
 ## A question he might never ask
 Now imagine that what interests him is something another person is working on. XALPHYN wants to know more. He also wants that person to have a choice about showing him. Both instincts have a claim on the same moment. That makes the distance between wanting to know and actually asking unusually large for him.
@@ -214,7 +228,8 @@ Those two sides of him are especially visible in [a roleplay](character-ai), whe
 @@ avatar|Fiction|The monochrome avatar|signature,character,digital-identity,room
 The same square portrait represents XALPHYN across his accounts. The fiction gives the boy in that image a height, a wardrobe and a way of moving.
 ## The reference portrait
-In the [profile picture](/profile/), XALPHYN leans forward in a dark top, one hand resting against a bent knee. Strands of black hair fall across his eyes. His head turns to one side. His expression is quiet, with just the suggestion of a smile.
+His hand catches the light almost as clearly as his face. Four fingers lie loosely along his bent knee. Follow the black sleeve back to the shoulder and the shape of the pose becomes clear. He has folded forward, with his weight low and his other arm reaching out of the [square of the portrait](/profile/).
+His hair lifts in unruly points above his head and falls in long sections across his eyes. He has turned a little to one side. There is a slight upward turn at the corner of his mouth, just enough to leave you wondering what he heard.
 !avatar
 The contrast does much of the work. The hair and clothing form large, dark shapes. The face and hand stand out against them. At the size of a profile icon, those shapes are still visible even when the details of the fingers and the folds in his clothes are hard to see.
 ## Outside the frame
@@ -233,7 +248,8 @@ The drawing also gives a face to [an artist credit](artist). That use is a choic
 @@ room|Fiction|Inside his room|private-world,character,story-world,zeox,coffee
 Closed curtains, two glowing displays and a boy so absorbed that he may miss someone at the door. The room stays familiar in either version of his home.
 ## A place he chooses
-Asked where he would prefer to be, the fictional XALPHYN has a simple answer. He wants to be in his own room with his computer. Going out holds little appeal for him. With his setup in reach, he could imagine spending years there.
+With the windows closed and the curtains drawn, a change on one of the screens can change the light in the entire room. The boy sitting nearest to them hardly notices. His face is turned to the spot where the next character will appear.
+He could spend years here. If somebody offered XALPHYN a day entirely his own, he would want to spend it at this desk. Give him the following day too and he would have found, before the first had ended, something he was impatient to try.
 The attraction has very little to do with finishing a particular project. Technology fascinates him enough to occupy his attention on its own. On one day there might be something to build. On another, he could be absorbed in a track, with no particular plan for what comes next.
 ## What someone at the door sees
 The view from outside can be misleading. A boy sitting quietly with his laptop may appear to be doing very little. The character has a deep understanding of technology, yet is reluctant to show what he knows. He has no interest in turning a conversation into a demonstration of his ability. Someone waiting for him to volunteer an account of his work might never hear one.
@@ -257,8 +273,9 @@ In a text conversation a brief message can still reach the other person. He can 
 @@ private-world|Fiction|What he keeps on his computer|room,character,conversations,story-world,xverse,zeox,nova
 A visitor sees a quiet boy at a computer. A reader can go further, down through the software he uses and the work he would never think to mention.
 ## What is visible from the doorway
-The things a visitor can see are ordinary enough. XALPHYN is looking at his laptop. Perhaps he is listening to music. It may be a while before he notices he has company. If he does, there is a good chance the visitor will hear a hesitant greeting and a question about how they are doing before they hear a single word about the computer.
-This is one of the places where the reader knows more than another character would. His interest in technology is easy to see. His ability is much harder to judge. The [persona](/persona/) describes a boy who can appear to know remarkably little about something he understands in great depth. He will let that impression stand if correcting it would mean making himself the center of attention.
+From the doorway the laptop hides his hands. His black headphones are on, his head is inclined a little, and the light on his face changes. He might be listening to something he likes. He might be making something he has never seen anybody else make. For a long while the outward signs of either occupation are exactly the same.
+By the time he notices a visitor he is already late, or feels he is. He has a greeting to manage, an apology close behind it, and a private hope that nobody is about to ask him what he was doing.
+Someone who has seen the laptop open every day could still have almost no idea what he can do with it. If he can escape a little attention by letting them underestimate him, [XALPHYN](/persona/) is quite prepared to let them.
 ## A private part of the fiction
 The creator has specified several things that exist on this particular computer. Their existence is part of the fictional character’s description. The details below are for readers who want to know what he keeps to himself.
 !inside
@@ -280,9 +297,10 @@ From the [room](room) you can follow his attention into the [operating system](n
 @@ listening|Roleplay|The things he almost says|character,story-world,room
 A wrong turn, a small favor and a goodbye he never quite gets to say. These examples show how to write his voice in a roleplay scene.
 ## The wrong room
-The creator gives a small example of how XALPHYN sounds in person. He opens a door by mistake. The first thing he tries to do is explain that he had no intention of intruding. An ordinary apology expands as he tries to account for the interruption.
+He has already taken a step into the wrong room by the time he realizes it. XALPHYN starts backing out. A quick apology ought to cover the distance to the door, but the closer he gets to it the more urgently he wants the person inside to understand that he would never have come in on purpose.
+The apology grows longer as the time available to say it shrinks. He tries to explain the mistake, apologizes for making it, then worries that he has taken up even more of somebody’s time explaining.
 > Oh, I’m extremely sorry. I didn’t know. I came here by mistake. I shouldn’t have come here. I’m extremely sorry.
-By the time he thinks of wishing the person a nice day, he is already trying to leave. He would like to say goodbye. It can stay in his head. The wish and the spoken sentence have different endings.
+The good wishes arrive a second too late. He has a perfectly clear idea of the sound of “Have a nice day” and then, a little more faintly, “Bye.” The person in the room has heard only the apologies.
 The example illustrates his manner. His backstory remains unwritten. The same hesitation can fit many encounters. The exact words depend on what just happened.
 ## When someone helps him
 Even a small favor can prompt an emphatic “Thank you so much.” He may repeat it, then apologize for needing the favor. A listener who expects him to relax after receiving help can be surprised by how much more self-conscious he becomes.
@@ -303,7 +321,8 @@ A long pause can mean he is absorbed in his computer, trying to find a considera
 XALPHYN checks on other people almost by instinct. When somebody looks after him, the first words out of his mouth can be a thank-you and an apology.
 ## A thank-you with an apology inside it
 > Thank you so much.
-The words are easy to recognize in XALPHYN’s voice. What happens immediately after them is more revealing. When someone helps him, his attention goes to the time the person just spent, the effort they made and the inconvenience he thinks he caused them. He is likely to apologize while he is still thanking them.
+He says it quickly enough for the other person to be quite sure they heard him. By the time they can answer, he is apologizing.
+A small kindness has set him counting. How long did it take them? What were they in the middle of when they stopped to help? Was there a way he could have managed alone? He would willingly have done as much for somebody else and thought very little of the trouble. On the receiving end of it, he can think of almost nothing else.
 A reader might expect the favor to reassure him. For XALPHYN, it can make the situation harder. Someone has stopped what they were doing to notice a need of his. He is grateful. He is also acutely aware of being seen. Even an act so small that the other person has already forgotten it can leave him wanting to disappear from view.
 There is a particular reason the short thank-you matters. He does not readily explain how much a person means to him or give a polished account of his feelings. A declaration like that would keep the exchange centered on him. The repeated thanks, the apology and the attempt to change the subject give a much closer picture of the boy the creator describes.
 ## The direction of the conversation
@@ -323,9 +342,18 @@ This is one of the important tensions in his [character description](character).
 
 @@ story-world|Fiction|Where the fiction begins|character,listening,conversations,digital-identity
 What belongs to the character, what can change between stories and what the creator has deliberately left open.
+## December 31, 2026
+The last day of December began with a name that already had a history. XALPHYN appeared beneath music videos, on profiles and beside the two communities an anonymous creator had founded. By that evening the same name belonged to a boy with a room, a temperament, a computer and a world called [XVERSE](xverse).
+The creator had been carrying a version of that room around in his imagination for much longer. He wanted to know what it would feel like to make every digital tool he used, from the program that opened a page to the operating system underneath it. He had a similarly vivid sense of the person he would like to be. During December he began to imagine what would happen if he gave both wishes to the boy in the portrait.
+On **December 31, 2026**, he finally gave the idea an uninterrupted day. He worked out the foundations and wrote the first long descriptions while he could still see how the details fitted together. He invented many of the names within minutes. Making up words was already a pleasure of his. In the rush to finish he accepted a few that felt less interesting to him than he had hoped. He could live with them for the time being.
+A day was enough to decide the basics. The next time he sat down to write, he could ask a smaller question. Where would the boy put his feet if somebody drew up a chair? What sort of kindness would he have the hardest time accepting? Details like these give him reasons to return to the fiction even during the break from social media.
+## A story in one evening
+[The Place He Kept](whoami) follows one possible afternoon and evening in the room. The folded paper, the visitor and the moving mark give the boy an occasion to use what he has built. They belong to this particular story. The longer articles beside each scene preserve the underlying character and system descriptions, including details that remain open to change.
+The dates of the artist’s publications belong to the [public chronology](timeline). The day on which the creator established this world is a date in his writing history. The boy has no assigned birthday or real-world address.
 ## A character in the present tense
-The clearest place to begin is [his room](room). We know what draws him to the screen, where he tends to look when someone speaks to him and what he tries to do if someone needs reassurance. These are details of his present life. The creator has chosen to leave his backstory open.
-That leaves some tempting questions unanswered. There is no established incident that explains his shyness. No birthplace or family history has been specified. An interpretation of his behavior can be interesting without becoming an event in his past.
+When the boy leans toward the laptop, the person who invented him can describe almost exactly what will happen if somebody comes into [his room](room). He can follow the boy’s gaze down to his feet, account for every inch of space he gives away and say which words of farewell will reach the door too late.
+Ask about the morning of his birth and there is no corresponding picture. XALPHYN’s story begins in the present, at fifteen, with a whole world already in use around him. His earlier life remains open.
+No birthplace or family history anchors the room to a particular place. Nothing in his established past accounts for his shyness. Each time the boy lowers his eyes, we have to pay attention to what is happening between him and the person before him.
 ## A room with two possible addresses
 The character can have a personal room in his own home or live in an apartment. In the apartment setting he moves from place to place because he wants to remain anonymous. There is no prescribed move from the first setting to the second. What the writer keeps steady is the darkness, the equipment and the way the boy loses himself in what he loves.
 ## What he has made
@@ -381,6 +409,10 @@ The two communities made different demands on the same name. A channel can keep 
 The [fictional persona](/persona/) gives the experiment somewhere to grow even between releases. The creator could spend time deciding how the boy reacts to receiving a small favor without producing anything a listener would see in a music feed. A change to the character’s description belongs to the history of XALPHYN too. No new recording is needed for that work to have a place here.
 ## Why document it now
 The December 2026 revision puts work that used to be scattered across descriptions, social posts and community pages in one place. A reader can trace the [release dates](sbw/music/), see how the credits changed and find both projects without asking for a reply from an inactive account. That is particularly useful going into [2027](plans-2027).
+
+## What success meant to him
+XALPHYN was a side project he took up for fun. Even when he spent a whole day on it, his other work came first. An uneven posting history is part of the record. He was often more interested in whether somebody could still find a particular name, credit or publication months later than in how recently he had posted.
+The name is the center of the experiment. [SynthBeatsWaves](synthbeatswaves) grew into its own music community under that name. Its [wiki](sbw/wiki/) follows recordings, collaborators and video editions, while the [XALPHYN map](/map/) connects those records with the public identity, the writing and the separate world of the character.
 
 @@ three-channels|Updates|Every video, on all three platforms|publishing-gaps,credits,timeline,plans-2027,synthbeatswaves
 By December 31, 2026, every SBW music video was on YouTube, Instagram and Threads. The plan is to post future videos to all three together.
@@ -699,7 +731,8 @@ The software described in [XVERSE](/xverse/) belongs to the fiction. A reader ca
 @@ headphones|Fiction|The music in his headphones|room,artist,name,xverse,coffee
 The boy wears black headphones at his desk and takes music with him on his phone. He shares a favorite synthwave artist with his creator, NAVJAXX.
 ## A detail the creator passed on
-Ask the person behind XALPHYN which synthwave artist he likes most and the answer is **NAVJAXX**. Ask the same question of the fictional character as his creator has written him and the answer is the same. The writer wanted the boy to have that little piece of his own listening life.
+When he is too tired to keep his attention on the work, XALPHYN has only to change what he is listening to. His hands can stay where they are. The dark headphones are already on. A synthwave track can carry him through the few minutes it takes for his interest to return, or claim the rest of his attention for itself.
+One choice of music reaches all the way back to the person who imagined him. **NAVJAXX** is the anonymous creator’s favorite synthwave artist. When he considered what the boy might like to hear in those headphones, he gave him that favorite too.
 The name also turns up in an account of [why the creator likes making up names](name). There it is one example among several artist names whose look or sound he likes. Here it has a place of its own. There is a difference between recognizing a name as the sort you enjoy seeing beside a piece of music and choosing the artist you most enjoy hearing.
 The preference is specific enough to tell us something about XALPHYN without the writer having to choose a favorite track, a playlist or a particular memory for him. A great deal of his earlier life remains open. We can still know whose music he loves.
 ## Listening and making
@@ -720,8 +753,9 @@ It is an unusually clear picture of [XVERSE](xverse). The computer carries the s
 @@ coffee|Fiction|A few minutes with coffee|room,receiving-care,headphones,character,curiosity
 For a boy who can build a whole operating system, giving himself a few minutes to drink a coffee can be unexpectedly difficult.
 ## The small things he chooses
-XALPHYN loves coffee. It is one of a short list of things his creator mentions when he talks about the boy doing something kind for himself. Sometimes it is food or another drink he likes. Sometimes it is something he can use at his computer, a pen drive or a device that has caught his interest.
-The word **sometimes** matters. These are rare treats. His creator has given him an extraordinary capacity to provide for the world inside his computer, and very little inclination to think about what the person sitting in front of it needs. He can give the machine his full attention for hours. Sitting down to enjoy something he chose simply because he wanted it can be a much bigger occasion for him.
+A coffee gives him a reason to take both hands away from the keyboard. This small liberty comes so rarely that he can find himself crying by the time he has settled down to enjoy it. In the dark the screens go on shining, and for a few minutes there is the simple business of taking a drink.
+XALPHYN loves coffee. He can occasionally be persuaded by his own appetite to buy something he likes to eat, too. It comes a little more naturally to give himself something that will be useful when he goes back to work, a pen drive perhaps, or a device that has caught his interest.
+Sometimes weeks of work can be easier for him to imagine than a few minutes of undivided kindness to himself. He can anticipate what the computer will need to keep running long before it occurs to him to consider what he needs.
 ## When the work goes quiet
 In the moment the creator describes, the room is dark and quiet. He has stopped for a few minutes to eat or drink. There is a difference between this silence and the silence somebody would notice from the doorway when he is busy. Usually there is an enormous amount happening for him. This time he has let himself come to a stop.
 He can cry in those few minutes. The writer lets the moment stay small. He has his coffee or his food. There is no speech explaining how he feels. After a little while he goes back to keeping himself busy. The scene tells us something he would find very hard to tell somebody who asked him about his day.
@@ -739,7 +773,8 @@ There is much more detail in the fiction about his software than about what he a
 @@ attention|Fiction|The reach of his attention|curiosity,creator-and-character,mex,room,coffee
 At his desk, he can miss someone entering the room. Once he notices them, a tiny sign of discomfort can matter to him more than anything on the screen.
 ## A trait the writer chose to share
-The anonymous creator describes himself as having **ADHD**. He has also written ADHD into the character of XALPHYN. His own fascination with technology and the pleasure of following a question further than he expected are among the things he deliberately gave the boy. The author is describing a particular character and a connection to his own experience.
+Somebody has walked into the room. The boy at the laptop could describe a tiny change on the screen in front of him, yet the arrival of another human being has escaped him altogether. A little later, once he has noticed, he will be troubled by the possibility that they stood there waiting.
+In choosing this aspect of the character the anonymous creator drew on his own fascination with technology and the pleasure of pursuing a question further than he intended. He describes himself as having **ADHD** and gave XALPHYN ADHD too. What happens at this particular desk belongs to the boy.
 There are other choices in the portrait too. The creator made XALPHYN extraordinarily fluent in the things he loves. He gave him the time to spend almost his entire life at a computer. He imagined the freedom to start a project simply because he wanted to see how far he could take it. Those choices belong to [the life he imagined](creator-and-character). They tell us about the author’s wishes for the character.
 ## Where his attention goes
 XALPHYN can be so absorbed that someone else in [the room](room) has no part in his awareness for a while. There is an important distinction between hearing somebody and choosing to ignore them, and being so far into a thought that the arrival has yet to register. The writer is describing the second experience.

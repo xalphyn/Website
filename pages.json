@@ -24,6 +24,16 @@
     "description": "Explore XVERSE, the fictional world of XALPHYN. Read about his room, hardware, software and AI, or use the interactive MEX terminal to find a chapter."
   },
   {
+    "slug": "book",
+    "title": "My Existence is My Silent Era · The book | XALPHYN",
+    "description": "Read the full XALPHYN profile book online, follow the story into XVERSE or download the hardcover, paperback, print kit, EPUB and text editions."
+  },
+  {
+    "slug": "map",
+    "title": "Wiki map | XALPHYN",
+    "description": "Explore the connections between XALPHYN, his fiction, social profiles, book, Programming Hub and the complete SynthBeatsWaves archive."
+  },
+  {
     "slug": "about",
     "src": "about.html",
     "title": "About me | XALPHYN",

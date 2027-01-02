@@ -6,7 +6,7 @@ from urllib.parse import urlparse
 import json
 import shutil
 import os
-import ui, hashlib, book
+import ui, hashlib, book, publication, graph
 
 ROOT = Path(__file__).resolve().parent
 config = json.loads((ROOT / 'site.config.json').read_text(encoding='utf-8'))
@@ -28,12 +28,16 @@ OUT.mkdir()
 shutil.copytree(ROOT / 'src' / 'assets', OUT / 'assets')
 shutil.copy2(OUT/'assets/favicon.ico', OUT/'favicon.ico')
 book.build(OUT)
+publication.journal(OUT)
+ui.map_page=graph.build(OUT,pages,IS_PREVIEW)
 
-nav_items = [('', 'Home'), ('profile', 'Profile'), ('persona', 'Persona'), ('xverse', 'XVERSE'), ('about', 'About'), ('articles', 'Articles'), ('writing', 'Writing'), ('communities', 'Communities'), ('qa', 'FAQ')]
+nav_items = [('', 'Home'), ('profile', 'Profile'), ('xverse','XVERSE'), ('articles', 'Articles'), ('book','Book'), ('map','Wiki map')]
+more_items = [('about','About'),('persona','Persona'),('writing','Writing'),('communities','Communities'),('qa','FAQ')]
 assets=OUT/'assets'
 (assets/'search.json').write_text(ui.search_data(pages))
 (OUT/'wiki.json').write_text(ui.knowledge(pages,SITE_URL),encoding='utf-8')
-version=hashlib.sha256((OUT/'wiki.json').read_bytes()+b''.join((assets/k).read_bytes() for k in ['site.css','site.js','terminal.js','intro.js','search.json','xalphyn-pfp.webp'])).hexdigest()[:12]
+graph.archive(OUT,SITE_URL)
+version=hashlib.sha256((OUT/'wiki.json').read_bytes()+b''.join((assets/k).read_bytes() for k in ['edition.css','edition.js','map.js','site.css','site.js','terminal.js','intro.js','search.json','xalphyn-pfp.webp'])).hexdigest()[:12]
 for file in ROOT.glob('google*.html'):
     shutil.copy2(file,OUT/file.name)
 
@@ -47,7 +51,8 @@ def nav(slug):
         classes = 'nav-link' + (' is-active' if active else '')
         aria = ' aria-current="page"' if active else ''
         elements.append(f'<a class="{classes}" href="/{href + "/" if href else ""}"{aria}>{label}</a>')
-    return '\n'.join(elements)
+    other=''.join('<a href="/'+u+'/"'+(' aria-current="page"' if slug==u else '')+'>'+label+'</a>' for u,label in more_items)
+    return '\n'.join(elements)+'<details class="more-pages"><summary class="nav-link">More</summary><div>'+other+'</div></details>'
 
 def url_of(slug):
     return SITE_URL + '/' + (slug + '/' if slug else '')
@@ -71,7 +76,7 @@ def layout(page, main):
     site_id = url_of('') + '#website'
     person_id = url_of('profile') + '#artist'
     person_data = {'@context':'https://schema.org','@type':'Person','@id':person_id,
-        'name':'XALPHYN','alternateName':['@XALPHYN','XALPHYN XINO'],'description':'Fictional digital persona, emerging synthwave artist and founder of SynthBeatsWaves and Programming Hub.',
+        'name':'XALPHYN','alternateName':['@XALPHYN','XALPHYN XINO'],'description':'Pseudonymous digital identity, emerging synthwave artist and founder of SynthBeatsWaves and Programming Hub.',
         'url':url_of('profile'),'image':SITE_URL+'/assets/xalphyn-pfp.webp',
         'knowsAbout':['synthwave','SynthBeatsWaves','Programming Hub'],
         **({'sameAs':social_json()} if social_json() else {})} if SITE_URL and slug in ('','profile') else None
@@ -84,6 +89,20 @@ def layout(page, main):
         'headline':page['title'].split(' | ')[0],'description':page['description'],
         'mainEntityOfPage':{'@type':'WebPage','@id':url_of(slug)},'inLanguage':'en',
         'author':{'@type':'Person','@id':person_id,'name':SITE_NAME,'url':url_of('profile')}} if SITE_URL and (slug.startswith('articles/') or slug in ('about', 'persona')) else None
+    if person_data:
+        person_data['subjectOf']=[{'@id':url_of('articles/xalphyn')+'#article'},{'@id':url_of('book')+'#book'}]
+        person_data['affiliation']={'@type':'Organization','@id':ui.sbw+'/#label','name':'SynthBeatsWaves','url':ui.sbw+'/'}
+    if article_data and slug.startswith('articles/'):
+        key=slug.split('/')[-1]
+        if key in ui.serial:
+            article_data['position']=list(ui.serial).index(key)+1
+        elif key in ('original-encyclopedia','xalphyn','artist','digital-identity','public-profiles'):
+            article_data['about']={'@id':person_id}
+            if key=='xalphyn':
+                article_data['isBasedOn']={'@id':url_of('articles/original-encyclopedia')+'#article'}
+
+        elif key=='synthbeatswaves':
+            article_data['about']={'@id':ui.sbw+'/#label'}
     if article_data and slug=='persona':
         article_data['about']={'@type':'Person','@id':url_of('persona')+'#character','name':'XALPHYN','description':'Fictional digital character. A fifteen-year-old boy fascinated by technology.','image':SITE_URL+'/assets/xalphyn-pfp.webp'}
     collection=None
@@ -97,10 +116,12 @@ def layout(page, main):
             'isPartOf':{'@id':site_id},
             'hasPart':[{'@type':'WebPageElement','name':part['heading'],'url':url_of(slug)+'#'+part['id']}
                        for part in sections if part['id']]})
-        if entry.get('cat') in ('Fiction','XVERSE') and slug!='articles/foss':
+        if slug.split('/')[-1] in ui.serial:
             article_data['genre']='Fiction'
             article_data['about']={'@type':'Person','name':'XALPHYN','@id':url_of('persona')+'#character',
                                    'description':'Fictional character in XVERSE'}
+            article_data['hasPart'][0]['@type']='Chapter'
+            article_data['hasPart'][0]['isPartOf']={'@type':'CreativeWork','@id':url_of('xverse')+'#story','name':'The Place He Kept','url':url_of('xverse')}
         if entry.get('related'):
             article_data['mentions']=[{'@type':'Article','url':SITE_URL+ui.article_url(key),'headline':ui.stories[key]['title']} for key in entry['related']]
     if SITE_URL and slug in ('xverse','articles'):
@@ -130,8 +151,11 @@ def layout(page, main):
         breadcrumb_data={'@context':'https://schema.org','@type':'BreadcrumbList','itemListElement':crumbs}
     if slug=='persona':
         article_data['about']['subjectOf']={'@type':'CreativeWork','name':'XALPHYN on Character.AI','url':ui.chat['details']}
+    if slug=='book':collection=publication.schema(SITE_URL)
+    if slug=='map':collection=graph.schema(SITE_URL)
     ld = '\n'.join('<script type="application/ld+json">'+json.dumps(d,ensure_ascii=False).replace('<','\\u003c')+'</script>' for d in (site_data,person_data,profile_data,article_data,collection,writings,faq_data,breadcrumb_data) if d)
     extra_script=f'<script defer src="/assets/terminal.js?v={version}"></script>' if slug=='xverse' else ''
+    if slug=='map':extra_script=f'<script defer src="/assets/map.js?v={version}"></script>'
     preload = '<link rel="preload" href="/assets/xalphyn-pfp.webp" as="image" fetchpriority="high">' if slug in ('','profile','persona') else ''
     return f'''<!doctype html>
 <html lang="en">
@@ -162,7 +186,10 @@ def layout(page, main):
 <link rel="manifest" href="/site.webmanifest">
 {preload}
 <link rel="stylesheet" href="/assets/site.css?v={version}">
+<link rel="stylesheet" href="/assets/edition.css?v={version}">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="Archive index">
 {ld}
+<script defer src="/assets/edition.js?v={version}"></script>
 <script defer src="/assets/site.js?v={version}"></script>{extra_script}
 </head>
 <body data-section="{slug.split('/')[0] or 'home'}">

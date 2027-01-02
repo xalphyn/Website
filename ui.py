@@ -34,6 +34,10 @@ paths={
  'note':'<path d="M9 17V5l11-2v12M9 9l11-2"/><ellipse cx="5.8" cy="17.6" rx="3.2" ry="2.6"/><ellipse cx="16.8" cy="15.6" rx="3.2" ry="2.6"/>',
  'mark':'<path d="M6 3h12v18l-6-4-6 4Z"/>',
  'type':'<path d="M5 7V4h14v3m-7-3v16m-4 0h8"/>',
+ 'sun':'<circle cx="12" cy="12" r="4"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/>',
+ 'download':'<path d="M12 3v12m-5-5 5 5 5-5M3 16v5h18v-5"/>',
+ 'network':'<circle cx="11" cy="11" r="3"/><circle cx="4" cy="4" r="2"/><circle cx="20" cy="5" r="2"/><circle cx="6" cy="20" r="2"/><circle cx="19" cy="18" r="2"/><path d="M5.5 5.5 9 9m4.5 0 5-3M7 18l2.5-4.5m4-.5 4 4"/>',
+ 'cube':'<path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5m-9 5v10"/>',
  'wave':'<path stroke-width="2" d="M2 10v4m4-7v10m4-15v20m4-16v12m4-10v8m4-6v4"/>',
 }
 def icon(k):
@@ -113,7 +117,7 @@ def footer():
     <div class="foot"><a href="/profile/" class="foot-name"><img src="/assets/xalphyn-pfp.webp" width="44" height="44" loading="lazy" alt="">XALPHYN</a>
     <div class="socials" id="social-links">{profile_links(['YouTube','Instagram','Threads','Discord','Linktree'])}</div></div>
     <div class="fine"><span>© <span data-year>2027</span> XALPHYN</span>
-    <a href="/profile/#links">All profiles</a><a href="/xverse/">XVERSE</a><a href="/writing/">Writing</a><a href="{sbw}/">SynthBeatsWaves</a><a href="/communities/#programming-hub">Programming Hub</a><a href="/privacy/">Privacy</a><a href="#main">Back to top</a></div></div></footer>
+    <a href="/profile/#links">All profiles</a><a href="/articles/xalphyn/">Overview</a><a href="/book/">Book</a><a href="/map/">Wiki map</a><a href="/xverse/">XVERSE</a><a href="/writing/">Writing</a><a href="{sbw}/">SynthBeatsWaves</a><a href="/communities/#programming-hub">Programming Hub</a><a href="/privacy/">Privacy</a><a href="#main">Back to top</a></div></div></footer>
     <dialog id="finder" aria-label="Search site"><div class="dialogtop">{icon('search')}<input type="search" aria-label="Search site" placeholder="Search the XALPHYN wiki" autocomplete="off">{b("close","Close search","close")}</div><div class="hits"></div></dialog>
     <div class="copy-toast" role="status" aria-live="polite"></div>"""
 
@@ -172,14 +176,45 @@ SECTION_ALIASES['xino']['a-name-he-shares']='the-assistant-on-his-computer'
 
 def read_stories():
     collection={}
-    text='\n'.join((root/'src'/file).read_text() for file in ('stories.txt','xverse.txt'))
+    text='\n'.join((root/'src'/file).read_text() for file in ('overview.txt','stories.txt','xverse.txt'))
+    # Preserve the supplied version as a separate archival text alongside the maintained article.
+    source=(root/'src/encyclopedia.md').read_text().splitlines()
+    assert source[0]=='# XALPHYN'
+    lines=[]
+    for row in source[1:]:
+        if row=='|---|---|':continue
+        if row.startswith('|'):row=row.rstrip('|')
+        if row.startswith('https://'):row='['+row+']('+row+')'
+        lines.append(row)
+    text+='\n@@ original-encyclopedia|History|XALPHYN · Original encyclopedia article|xalphyn,person-behind-xalphyn,credits,timeline\n'
+    text+='The original 24-section text, including the preliminary discography and early project descriptions. The linked edition includes later clarifications.\n'
+    text+='!<p class="edition-choice"><a href="/articles/xalphyn/">Current edition →</a> <a href="/downloads/XALPHYN-Encyclopedia.md" download>Original Markdown ↓</a></p>\n'
+    text+='\n'.join(lines)
     for entry in text.strip().split('@@ ')[1:]:
         head,desc,*lines=entry.strip().splitlines()
         slug,cat,title,related=head.split('|')
         assert slug not in collection
         parts=[]
-        for line in lines:
+        block=''
+        for line in lines+['']:
             line=line.strip()
+            kind='table' if line.startswith('|') else 'ul' if line.startswith('- ') else ''
+            if block!=kind:
+                if block:parts.append('</'+block+'>')
+                if kind:parts.append('<'+kind+'>')
+                block=kind
+                first=True
+            if kind=='ul':
+                parts.append('<li>'+fmt(line[2:])+'</li>')
+                continue
+            if kind=='table':
+                tag='th' if first else 'td'
+                parts.append('<tr>'+''.join(f'<{tag}>{fmt(c)}</{tag}>' for c in line[1:].split('|'))+'</tr>')
+                first=False
+                continue
+            if line.startswith('### '):
+                parts.append(f'<h3 id="{slugify(line[4:])}">{h(line[4:])}</h3>')
+                continue
             if not line:continue
             if line.startswith('## '):
                 text=line[3:]
@@ -248,6 +283,21 @@ def longform(path):
     return '\n'.join(parts)
 persona=longform('src/persona.txt')
 
+# The narrative can be followed on its own. The original headings remain addressable.
+serial={}
+for entry in (root/'src/serial.txt').read_text().split('@@ ')[1:]:
+    label,*lines=entry.strip().splitlines()
+    key,heading=label.split('|')
+    assert key in stories and key not in serial
+    serial[key]=heading
+    prose=[]
+    for line in lines:
+        if not line:continue
+        prose.append('<blockquote>'+fmt(line[2:])+'</blockquote>' if line.startswith('> ') else '<p>'+fmt(line)+'</p>')
+    scene='<h2 id="scene">'+h(heading)+'</h2>'+'\n'.join(prose)
+    stories[key]['scene']=scene
+    stories[key]['body']=scene+'\n'+stories[key]['body']
+
 for key,story in stories.items():
     for tag,value in extras.items():story['body']=story['body'].replace(tag,value)
     story['time']=max(1,round(len(plain(story['body']).split())/210))
@@ -255,7 +305,7 @@ for key,story in stories.items():
 # Only published prose goes into these records. Leave navigation and suggested
 # reading out of both the section search and the list of real incoming links.
 def text_of(html):
-    html=re.sub(r'</(?:p|blockquote|li|h[2-5]|figcaption|section)>',' ',html)
+    html=re.sub(r'</(?:p|blockquote|li|td|th|h[2-5]|figcaption|section)>',' ',html)
     return ' '.join(unescape(re.sub('<[^>]+>','',html)).split())
 
 def sections_of(body):
@@ -309,6 +359,9 @@ def knowledge(pages,origin):
             export['answers'].append(dict(url=url,question=title,answer=body))
         elif kind in ('Page','Medium'):
             sections=documents.get(url,[])
+            if url=='/book/':
+                import publication
+                sections=publication.sections()
             desc=next((p['description'] for p in pages if p['slug']==url.strip('/')),body) if sections else body
             export['pages'].append(dict(url=url,title=title,category=kind,summary=desc,sections=sections))
     return json.dumps(export,ensure_ascii=False,separators=(',',':'))
@@ -336,6 +389,11 @@ def reading(slug,title,dek,body,category,related,minutes):
         body = body.replace(tag, tag+f'<span id="{prior}"></span>')
     if slug=='story-world':
         nextlinks+='<a id="two-ways-to-speak-with-the-persona" href="/articles/conversations/#entering-a-scene">Roleplay and fictional scenes</a>'
+    if slug in serial:
+        scene,body=body.split('</h2>',1)
+        cut=body.index('<h2 ')
+        scene+='</h2>'+body[:cut]
+        body=body[cut:]
     panel=guide_panel(slug)
     if panel:
         if slug=='mex':
@@ -343,6 +401,19 @@ def reading(slug,title,dek,body,category,related,minutes):
         # Pause after the opening paragraphs, before the second section.
         cut=body.find('<h2 ',body.find('<h2 ')+1)
         if cut>0: body=body[:cut]+panel+body[cut:]
+    if slug in serial:
+        keys=list(serial)
+        pos=keys.index(slug)
+        prev=keys[pos-1] if pos else ''
+        nxt=keys[pos+1] if pos+1<len(keys) else ''
+        path=a(article_url(prev)+'#scene','Previous · '+serial[prev]) if prev else a('/xverse/','Chapter index')
+        path+=a(article_url(nxt)+'#scene','Next · '+serial[nxt]) if nxt else a('/articles/story-world/','Afterword · Where the fiction begins')
+        stamp=f'<div class="serial-num">The Place He Kept · Fiction · {pos+1} of {len(keys)}</div>'
+        body=(f'<section class="scene">{stamp}{scene}</section><nav class="serial-path" aria-label="Story navigation">{path}</nav>'
+              f'<details class="reference" id="reference"><summary>{icon("book")} Read the full article and notes</summary>{body}</details>')
+        toc=toc.replace('<div>','<div>'+a('#reference','Article and notes'),1)
+    if slug=='xalphyn':
+        body+='<div class="serial-path">'+a('/book/','Read the profile book')+a('/map/','Explore the wiki map')+'</div>'
     lead=''
     if slug=='persona':
         lead=(root/'src/pages/persona.html').read_text()
@@ -366,7 +437,7 @@ def reading(slug,title,dek,body,category,related,minutes):
       <div class="readmeta"><img src="/assets/xalphyn-pfp.webp" width="34" height="34" alt=""><a href="/profile/">XALPHYN</a><span>{'Nov 2026 · Archived' if slug==archive else 'Jan 2027'}</span><span>{minutes} min read</span></div></div>
       {lead}<div class="readgrid"><aside>
         <div class="actions">{b('mark','Save article on this device','mark','aria-pressed="false"') if slug not in ('about','persona') else ''}{b('copy-page','Copy link','link')}{b('size','Larger text','type','aria-pressed="false"')}</div>
-        {toc}</aside>
+        <a href="/map/?node={('a-'+slug) if slug not in ('about','persona') else ('persona' if slug=='persona' else 'identity')}" class="graph-link">{icon("network")}View connections</a>{toc}</aside>
         <article class="prose">{body}{reading_path(slug)}{cited_in(slug)}
         <div class="continue"><h2>Further reading</h2>{nextlinks}{a('/articles/','All articles')}</div></article></div></div>"""
 def story_html(key):
@@ -483,6 +554,7 @@ guide=[
     ('agents','Local AI',('xilo','xino','agents')),
     ('ls','Inspiration',('arch-linux','foss','creator-and-character')),
 ]
+assert list(serial)==[k for k,*_ in atlas[:len(serial)]]
 def guide_panel(slug):
     matches=[r for r in guide if slug in r[2]]
     if not matches:return ''
@@ -577,12 +649,16 @@ def menu_pages():
      '{{DESTINATIONS}}':destinations(),
      '{{SBW}}':sbw,'{{SBW_CHAT}}':invitations[0],'{{HUB_CHAT}}':invitations[1],
      '{{NGL_URL}}':config['ngl_url'],'{{COPY}}':icon('copy'),'{{PERSON}}':icon('person'),'{{BOOK}}':icon('book'),
-     '{{ARROW}}':icon('arrow'),'{{OUT}}':icon('out'),
+     '{{NETWORK}}':icon('network'),'{{CUBE}}':icon('cube'),'{{WAVE}}':icon('wave'),'{{ARROW}}':icon('arrow'),'{{OUT}}':icon('out'),
      '{{CHAT}}':chat['share'],'{{WRITING}}':writings(),'{{MEDIUM}}':accounts['Medium'],'{{INDEX}}':index(),'{{FAQ}}':faqs(),
     }
 tokens=menu_pages()
 def fragment(page,host):
     slug=page['slug']
+    if slug=='book':
+        import publication
+        return publication.html()
+    if slug=='map':return map_page
     if slug.startswith('articles/'):return story_html(slug.split('/')[1])
     s=(root/'src/pages'/page['src']).read_text()
     if slug=='persona':

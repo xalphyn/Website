@@ -219,6 +219,69 @@ def main():
     assert contact.form[0]['name'] == 'xalphyn-enquiry' and contact.form[0]['data-netlify'] == 'true'
     assert contact.form[0]['method'].lower() == 'post' and contact.form[0]['action'] == '/contact/thank-you/'
     assert (OUT / '404.html').read_bytes() == (OUT / '404/index.html').read_bytes()
+    # Publication parity across the main reader, downloads and machine-readable archive.
+    import publication
+    from zipfile import ZipFile
+    book_html=(OUT/'book/index.html').read_text()
+    downloads=OUT/'downloads'
+    portable=(downloads/'XALPHYN.html').read_text()
+    raw=json.loads((downloads/'XALPHYN.json').read_text())
+    indexed=next(x['sections'] for x in export['pages'] if x['url']=='/book/')
+    assert indexed==publication.sections() and raw['sections']==publication.items
+    assert len([e for e in indexed if e['id'].startswith('chapter-')])==30
+    assert (downloads/'XALPHYN.txt').read_text()==publication.plain()
+    long=(OUT/'llms-full.txt').read_text()
+    with ZipFile(downloads/'XALPHYN.epub') as z:
+        assert z.testzip() is None and z.read('mimetype')==b'application/epub+zip'
+        names=set(z.namelist())
+        for e,section in zip(publication.items,indexed):
+            key=e['id']
+            assert key in pages['/book/'].ids and section['text'] in long
+            body=publication.paragraphs(e)
+            assert body in book_html and body in portable,key
+            epub=z.read('EPUB/'+key+'.xhtml').decode()
+            assert ui.text_of(body) in ui.text_of(epub),key
+            for link in ElementTree.fromstring(epub).findall('.//{*}a'):
+                target=link.get('href')
+                assert target.startswith('https://') or ('EPUB/'+target) in names,target
+    with ZipFile(downloads/'XALPHYN-Print-Kit.zip') as z:
+        assert z.testzip() is None
+        for version in ('Paperback','Hardcover'):
+            assert (downloads/f'XALPHYN-{version}.pdf').read_bytes().startswith(b'%PDF-')
+            for part in ('Cover','Interior'):
+                assert z.read(f'{version}/XALPHYN-{version}-{part}.pdf').startswith(b'%PDF-')
+    print('PASS profile book,',len(indexed),'sections, 30 chapters, reader, EPUB, print kit and full-text index')
+    # Check tree coverage, typed edges, downloadable data and the SBW recording leaves.
+    graph=json.loads((OUT/'graph.json').read_text())
+    nodes={n['id']:n for n in graph['nodes']}
+    graph_urls={n['url'] for n in nodes.values()}
+    assert len(nodes)==len(graph['nodes'])
+    assert all(v in graph_urls for v,p in pages.items() if p.canon)
+    assert all('/downloads/'+f.name in graph_urls for f in downloads.iterdir())
+    assert len([k for k in nodes if k.startswith('q-')])==len(ui.faq)
+    assert len([k for k in nodes if k.startswith('video-')])==81
+    assert {n['id'] for n in nodes.values() if n['parent']=='communities'}=={'a-programming-hub','a-synthbeatswaves'}
+    label=json.loads((ROOT/'src/sbw.json').read_text())
+    assert set(label)<=graph_urls
+    assert all(e['source'] in nodes and e['target'] in nodes for e in graph['edges'])
+    tree={(e['source'],e['target']) for e in graph['edges'] if e['relation']=='contains'}
+    for key in nodes:
+        seen=set()
+        while key!=graph['root']:
+            assert key not in seen,key
+            seen.add(key)
+            parent=nodes[key]['parent']
+            assert (parent,key) in tree
+            key=parent
+    for slug in ('xalphyn','original-encyclopedia'):
+        ids=[s['heading'] for s in ui.documents[ui.article_url(slug)] if re.match(r'^\d+\.',s['heading'])]
+        assert [int(title.split('.')[0]) for title in ids]==list(range(1,25)),slug
+    assert (downloads/'XALPHYN-Encyclopedia.md').read_bytes()==(ROOT/'src/encyclopedia.md').read_bytes()
+    assert len(ui.serial)==36
+    for k in ui.serial:
+        body=(OUT/'articles'/k/'index.html').read_text()
+        assert 'id="scene"' in body and 'class="reference"' in body,k
+    print('PASS graph,',len(nodes),'nodes,',len(graph['edges']),'connections,',len(label),'SBW pages and all fiction scenes')
     print('PASS', len(files), 'pages,', len(ui.stories), 'articles,', len(ui.faq), 'answers,',
           len(rows), 'search results. Local links, anchors, assets, forms and metadata checked.')
 

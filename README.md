@@ -47,3 +47,19 @@ The builder extracts sections directly from the public prose. Each section keeps
 The site downloads `/wiki.json` on demand for search. This versioned format contains public articles, page records, questions and answers, and the ordered XVERSE collections. The legacy `/assets/search.json` remains available. Canonical names are displayed in MEX. Older lookup terms are accepted by the search and terminal scripts. When changing a name, keep the introduction and its alternate in the subject’s own article and check older links.
 
 To review a change, search the full site and check both an exact heading and a term buried in a paragraph. Try the MEX help, status, stack and clear controls at a phone width. Check a shared section address and follow the links in both directions. The verifier also checks the JSON export and the structured data against the generated HTML.
+
+## Books, fiction and linked archives
+
+The [current encyclopedia](https://xalphyn.netlify.app/articles/xalphyn/) is maintained in `src/overview.txt`. Keep the [original article](https://xalphyn.netlify.app/articles/original-encyclopedia/) in `src/encyclopedia.md` as an archival source. The first 36 entries of the XVERSE reading order pair each scene in `src/serial.txt` with its full article. The story and its reference material share stable links and the companion EPUB.
+
+The [reader](https://xalphyn.netlify.app/book/) and its offline HTML, Markdown, TXT, EPUB and JSON editions come from `src/library/manuscript.json`. Print files are separate editions with their own trim sizes. Keep the two PDFs and the cover and interior kit together when updating the print edition.
+
+The [wiki map](https://xalphyn.netlify.app/map/) uses the static page links in `src/sbw.json` plus `src/wiki-links.json`. When SBW publishes a release, build its site, then run the following in the XALPHYN repository using the path to that build.
+
+```sh
+python3 sync_label.py ../sbw/dist
+python3 build.py
+python3 verify_site.py
+```
+
+Visitors can use the directory without scripting. The rendered HTML carries the full book, all questions and each article. The public exports are `/wiki.json`, `/graph.json`, `/llms.txt` and `/llms-full.txt`. Keep correspondence, unpublished plans and personal identifiers outside these sources.

@@ -82,7 +82,17 @@ def build(out):
             s=ui.stories[key]
             title=s['title']
             toc+=f'<li><a href="{key}.xhtml">{h(title)}</a></li>'
-            spine.append((key,chapter(key,f'{number:02} / {section}',title,s['desc'],s['body'])))
+            body=s['body']
+            if key in ui.serial:
+                order=list(ui.serial)
+                next_index=order.index(key)+1
+                destination=order[next_index] if next_index<len(order) else 'story-world'
+                ref=ui.article_url(destination)+('#scene' if destination in ui.serial else '')
+                label='Next scene · '+ui.serial[destination] if destination in ui.serial else 'Afterword · Origins of the fiction'
+                scene=s['scene']
+                assert body.startswith(scene)
+                body=scene+'<p class="back"><a href="'+ref+'">'+h(label)+' →</a></p><h2>From the XVERSE archive</h2>'+body[len(scene):]
+            spine.append((key,chapter(key,f'{number:02} / {section}',title,s['desc'],body)))
         toc+='</ol></li>'
     spine[1]=('contents',page('Contents',f"""<h1>Contents</h1>
 <p>Read the portrait first, or begin at <a href="whoami.xhtml">$ WHOAMI</a>. The last section returns to the anonymous creator and the real experiences behind his fiction.</p>

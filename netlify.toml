@@ -79,3 +79,18 @@
   to = "/articles/mex/"
   status = 301
   force = true
+
+[[redirects]]
+  from = "/books/"
+  to = "/book/"
+  status = 301
+
+[[redirects]]
+  from = "/brain/"
+  to = "/map/"
+  status = 301
+
+[[headers]]
+  for = "/downloads/*.epub"
+  [headers.values]
+    Content-Type = "application/epub+zip"

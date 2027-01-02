@@ -239,7 +239,10 @@
       h.append(btn);
     }
     function highlight(){
-      const current=links.filter(a=>document.getElementById(a.hash.slice(1))?.getBoundingClientRect().top<innerHeight*.33).at(-1);
+      const current=links.filter(a=>{
+        const section=document.getElementById(a.hash.slice(1));
+        return section?.getClientRects().length && section.getBoundingClientRect().top<innerHeight*.33;
+      }).at(-1);
       links.forEach(a=>{if(a===current)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')});
     }
     window.addEventListener('scroll',highlight,{passive:true});highlight();
@@ -265,7 +268,8 @@
     if(el.matches('.writing-entry') && el.hidden){
       topic='All';filterInput.value='';apply();el.scrollIntoView();
     }
-    if(el.matches('details.spoiler'))el.open=true;
+    for(let parent=el.closest('details');parent;parent=parent.parentElement.closest('details'))parent.open=true;
+    if(el.closest('.reference'))requestAnimationFrame(()=>el.scrollIntoView());
     if(el.matches('.question,.prose h2,.prose details'))requestAnimationFrame(()=>el.scrollIntoView());
   }
   window.addEventListener('hashchange',deepLink);deepLink();
@@ -300,7 +304,7 @@
       else if(r.parts.some(p=>p.headingKey.includes(phrase)))number=Math.min(number,2.5);
       return number+(r.text.includes(phrase)?0:0.5)+(r.slug.startsWith('the-complete-story')?1:0);
     };
-    const rows=query.length?library.filter(r=>searchIn(r.text,query)).map(r=>({r,score:score(r)})).sort((a,b)=>a.score-b.score).map(pair=>pair.r):library.filter(r=>['/profile/','/xverse/','/writing/','/articles/three-channels/','/articles/character-ai/','/articles/plans-2027/','/persona/','/qa/','/communities/'].includes(r.url));
+    const rows=query.length?library.filter(r=>searchIn(r.text,query)).map(r=>({r,score:score(r)})).sort((a,b)=>a.score-b.score).map(pair=>pair.r):library.filter(r=>['/profile/','/xverse/','/book/','/map/','/articles/xalphyn/','/writing/','/articles/three-channels/','/articles/character-ai/','/articles/plans-2027/','/persona/','/qa/','/communities/'].includes(r.url));
     hits.replaceChildren();
     if(rows.length){
       const count=document.createElement('div');
